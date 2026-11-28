@@ -21,23 +21,23 @@
     AS36925  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 12       | 97%    | Orange Maroc
     AS36884  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 10       | 98%    | Wana Corporate
     AS6713   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 8        | 99%    | Maroc Telecom
-    AS328867 | PASSIVE (Clean Pipe)           | -                              | 2        | -      | Corebach Backbone SARL
     AS36956  | PASSIVE (Clean Pipe)           | -                              | 2        | -      | Office National des Postes et Telecommun
+    AS328867 | PASSIVE (Clean Pipe)           | -                              | 2        | -      | Corebach Backbone SARL
     AS201129 | STUB: VULNERABLE               | -                              | 0        | -      | Linceris International Cloud Solutions -
-    AS329691 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | AFRIQUIA S.M.D.C.
     AS329461 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Maroc Datacenter MDC
     AS329442 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | L'Agence Nationale de Réglementation des
-    AS329605 | STUB: VULNERABLE               | -                              | 0        | -      | ATTIJARIWAFABANK
+    AS329691 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | AFRIQUIA S.M.D.C.
     AS329612 | STUB: VULNERABLE               | -                              | 0        | -      | MTDS
+    AS329605 | STUB: VULNERABLE               | -                              | 0        | -      | ATTIJARIWAFABANK
     AS329628 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | AL BARID BANK
-    AS328541 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Direction Générale des Impôts - Minister
-    AS328577 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Enterprise Services CDG
-    AS328671 | NOT ROUTED                     | -                              | 0        | -      | Datapacket Maroc SARL
-    AS328709 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Universite Mohammed VI POLYTECHNIQUE - U
-    AS328272 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0        | -      | CIE NATIONALE ROYAL AIR MAROC
-    AS328280 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | L'Agence Nationale de Réglementation des
-    AS328493 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Societe d'Amenagement et de Developpemen
     AS329280 | STUB: VULNERABLE               | -                              | 0        | -      | Centre Royal de Télédétection Spatiale
+    AS328493 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Societe d'Amenagement et de Developpemen
+    AS328541 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Direction Générale des Impôts - Minister
+    AS328066 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0        | -      | MEDAFRICA SYSTEMS
+    AS328055 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | NPONE
+    AS328280 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | L'Agence Nationale de Réglementation des
+    AS328268 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | INSTITUT NATIONAL DES POSTES ET TELECOMM
+    AS328272 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0        | -      | CIE NATIONALE ROYAL AIR MAROC
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to MA?)
@@ -67,5 +67,5 @@
     ASN      | Verdict                        | IPv6 Verdict                   | v6 dirty/feeds | Name
     ------------------------------------------------------------------------------------------------------------------------
     AS329461 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Maroc Datacenter MDC
-    AS328272 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | CIE NATIONALE ROYAL AIR MAROC
     AS328066 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | MEDAFRICA SYSTEMS
+    AS328272 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | CIE NATIONALE ROYAL AIR MAROC

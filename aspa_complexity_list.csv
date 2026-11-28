@@ -1,87 +1,89 @@
 asn,count,cone,name
-14789,232,1517,"Cloudflare, Inc."
-54994,93,276,Meteverse Limited
-3573,89,97,Accenture LLP
-139341,79,308,WeChat/QQ CDN
-63293,75,108,Meta (CDN Network)
-21433,75,36,Accenture UK Limited
-24429,71,243,Alibaba Cloud
-139057,60,96,Legend Dynasty Pte. Ltd.
-271493,60,57,SPEED NET PEDRA
-262663,59,180,METROFLEX TELECOMUNICACOES LTDA
+14789,234,1615,"Cloudflare, Inc."
+54994,92,270,Meteverse Limited
+3573,91,111,Accenture LLP
+139341,79,305,WeChat/QQ CDN
+63293,77,107,Meta (CDN Network)
+21433,74,25,Accenture UK Limited
+24429,70,245,Alibaba Cloud
+139057,63,100,Legend Dynasty Pte. Ltd.
+262663,61,184,METROFLEX TELECOMUNICACOES LTDA
+271493,60,70,SPEED NET PEDRA
 55256,57,28,Netskope Inc
-136907,56,19,Huawei Cloud
-54113,54,61,"Fastly, Inc."
-20940,51,253,Akamai International B.V.
+136907,57,24,Huawei Cloud
+54113,53,61,"Fastly, Inc."
+20940,51,250,Akamai International B.V.
 13150,51,12,CATO NETWORKS LTD
-12654,47,22,RIPE NCC - RIS
 396986,46,32,"Bytedance, Inc. (TikTok)"
-31898,39,94,Oracle Cloud
-14593,39,52,SpaceX Starlink
-45102,37,2,"Alibaba (US) Technology Co., Ltd."
+12654,46,23,RIPE NCC - RIS
+31898,39,100,Oracle Cloud
+14593,39,57,SpaceX Starlink
 23154,36,3,Sanmina-SCI Corporation
-138915,35,99,Kaopu Cloud HK Limited
-36040,35,4,Google (Global Cache)
+45102,36,2,"Alibaba (US) Technology Co., Ltd."
+138915,35,74,Kaopu Cloud HK Limited
 136258,34,11,"BrainStorm Network, Inc"
 40934,34,6,Fortinet Inc.
+36040,34,4,Google (Global Cache)
 205080,34,0,SITA
+273443,33,9,CONEXAO IPV4
 35928,33,2,"BECKMAN COULTER, INC."
 54253,33,0,Oracle Corporation
-19551,32,298,Incapsula Inc
-42473,32,59,Anexia Cloud Solutions GmbH
-273443,32,9,Canal ISP - Soluções em Tecnologia LTDA
+19551,32,263,Incapsula Inc
+42473,32,65,Anexia Cloud Solutions GmbH
+16839,32,0,"SERVICENOW, INC."
 205563,31,2,Marc Gomez
-16839,31,0,"SERVICENOW, INC."
 30012,30,8,"Universal Music Group, INC."
 72,30,1,Schlumberger Limited
 12222,30,0,"Akamai Technologies, Inc."
-15695,29,21,Expereo International BV
-28590,29,15,Directnet Prestacao de Servicos Ltda.
-19637,28,0,Avago Technologies U.S. Inc.
-21859,27,1312,Zenlayer Inc
-212085,27,4,Alexander Bruegmann
-10798,27,3,The Standard Bank of South Africa (Proprietary) Limited
-268314,26,90,SUPORTI TELECOM
+15695,29,22,Expereo International BV
+28590,29,13,Directnet Prestacao de Servicos Ltda.
+21859,28,1229,Zenlayer Inc
+268314,27,82,SUPORTI TELECOM
+212085,27,6,Alexander Bruegmann
+10798,27,2,The Standard Bank of South Africa (Proprietary) Limited
+19637,27,0,Avago Technologies U.S. Inc.
+36224,26,7,HCL AMERICA INC
 30103,26,1,"Zoom Video Communications, Inc"
 132203,26,1,Tencent
 22379,26,0,Manifold Services Inc
-199524,25,237,Gcore S.A.
-57629,25,6,LLC IVI.RU
-36224,25,5,HCL AMERICA INC
-262727,24,9,AtualNet Provedor de Internet Ltda
+57629,25,5,LLC IVI.RU
+199524,24,237,Gcore S.A.
+262727,24,4,AtualNet Provedor de Internet Ltda
 36692,24,3,"Cisco OpenDNS, LLC"
-152179,24,2,GLOBAL COMMUNICATION NETWORK LIMITED
 43009,24,2,Infobip Limited
 11179,24,0,"Aryaka Networks, Inc."
-47583,23,0,Hostinger Operations UAB
+47583,24,0,Hostinger Operations UAB
+272218,23,1,Luiz Henrique Rocha Maciel
 25818,22,7,CMC NETWORK (PTY) LTD
-272218,22,1,Luiz Henrique Rocha Maciel
+152179,22,3,GLOBAL COMMUNICATION NETWORK LIMITED
 200107,22,0,Kaspersky Lab Switzerland GmbH
 54201,22,0,We Link Networks LLC
 15084,22,0,Concentrix CVG Corporation
 200596,22,0,Adyen N.V.
 3360,21,6,DXC US Latin America Corporation
-263320,21,3,Sansara Telecom
 5091,21,1,"Stripe, Inc."
 39855,21,1,Mod Mission Critical LLC
-60068,20,727,Datacamp Limited (CDN77 / DataPacket)
+10361,21,0,"Bloomberg, LP"
+60068,20,813,Datacamp Limited (CDN77 / DataPacket)
+36236,20,189,"NetActuate, Inc"
 398465,20,28,Rackdog LLC
 10122,20,20,NETSTAR (SG) PTE. LTD.
-197000,20,1,RIPE NCC - Anycast DNS
+263320,20,3,Sansara Telecom
+263508,20,2,SIMNET TELECOMUNICACOES LTDA
 32590,20,0,Valve Corporation
 21245,20,0,MEDIANOVA INTERNET HIZMETLERI VE TICARET ANONIM SIRKETI
 10780,20,0,"Pure Storage, INC."
-36236,19,206,"NetActuate, Inc"
 208414,19,15,"WEDOS Internet, a.s."
-62044,19,9,Zscaler Switzerland GmbH
-263508,19,2,SIMNET TELECOMUNICACOES LTDA
 16921,19,2,"Inteliglobe USA, Inc."
-394977,19,1,"TAKE-TWO INTERACTIVE SOFTWARE, INC."
+197000,19,1,RIPE NCC - Anycast DNS
+62044,19,1,Zscaler Switzerland GmbH
 14010,19,0,"Jack Henry & Associates, Inc."
-10361,19,0,"Bloomberg, LP"
+26383,19,0,Baxet Group Inc.
 20249,19,0,Jefferies LLC
 6220,19,0,inContact Inc.
-45430,18,58,SBN-IIG/AWN-IIG transit provider
+394977,19,0,"TAKE-TWO INTERACTIVE SOFTWARE, INC."
+45430,18,69,SBN-IIG/AWN-IIG transit provider
+63199,18,17,"CDS Global Cloud Co., Ltd"
 13445,18,4,Cisco Webex LLC
 213607,18,1,WORLD FIRST COMMUNICATION LTD
 10794,18,1,"Bank of America, National Association"
@@ -93,14 +95,11 @@ asn,count,cone,name
 26380,18,0,MasterCard Technologies LLC
 400696,18,0,"MIBURA, INC."
 42385,18,0,"Join-stock company ""Internet Exchange""MSK-IX"""
-26383,18,0,Baxet Group Inc.
 14630,18,0,"Invesco Group Services, Inc."
 53813,18,0,"ZSCALER, INC."
 22768,18,0,SYNERGY BROADBAND
-198949,17,241,Radware
-63199,17,28,"CDS Global Cloud Co., Ltd"
 37963,17,4,"Hangzhou Alibaba Advertising Co.,Ltd."
-206804,17,1,Realcloud OU
+30081,17,3,CacheFly
 21734,17,1,"Trading Technologies Intl, Inc."
 53766,17,1,Arista VeloCloud
 61625,17,1,Grupo We Dev LTDA
@@ -108,65 +107,68 @@ asn,count,cone,name
 11414,17,0,Nvidia Corporation
 46071,17,0,Pioneer Elabs Ltd.
 3614,17,0,"Dell, Inc."
-13335,16,17025,"Cloudflare, Inc."
-49915,16,386,Megaport Global Access
+13335,16,17318,"Cloudflare, Inc."
+49915,16,403,Megaport Global Access
+198949,16,212,Radware
 4775,16,132,Globe Telecoms
-8529,16,81,Zain Omantel International FZ-LLC
-17072,16,35,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V."
+8529,16,64,Zain Omantel International FZ-LLC
+396356,16,33,Latitude.sh
 28910,16,32,"""Uzbektelekom"" Joint Stock Company"
 136897,16,6,Enjoyvc Cloud Group Limited.
-30081,16,3,CacheFly
+52924,16,4,Voxxen
 22689,16,3,SERCOMTEL S/A TELECOMUNICACOES
 53225,16,2,IPGLOBE INTERNET LTDA
 214731,16,2,ETO Networks Limited
 132647,16,1,Pengelola Nama Domain Internet Indonesia
 19527,16,1,Google LLC (Google Cloud)
-136787,16,1,PacketHub S.A.
+206804,16,1,Realcloud OU
 16477,16,0,Nielsen Consumer LLC
+268546,16,0,Global Live
 137922,16,0,IBOSS Inc.
 33619,16,0,"Advanced Micro Devices, Inc."
-28572,16,0,Apoiocom Digital Ltda - EPP
+398987,16,0,PhirePhly Design
 52890,16,0,Centro Integrado de Telemática do Exército
-16276,15,580,OVH SAS
+16276,15,593,OVH SAS
 63473,15,62,"HostHatch, LLC"
-396356,15,31,Latitude.sh
-33182,15,13,"HostDime.com, Inc."
-52924,15,4,Voxxen
+17072,15,37,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V."
 57363,15,2,CDNvideo LLC
+714,15,1,Apple Inc.
 206042,15,1,Suhail Haris
+136787,15,1,PacketHub S.A.
 147049,15,1,PacketHub S.A.
-268546,15,0,Global Live
 149440,15,0,Evoxt Sdn. Bhd.
 52580,15,0,Azion Technologies Ltda.
 63399,15,0,"Dialpad, Inc."
 26450,15,0,CTDI
 13821,15,0,AllianceBernstein L.P.
+46784,15,0,"Davis Polk & Wardwell, LLP"
 18880,15,0,Lam Research Corporation
-398987,15,0,PhirePhly Design
+28572,15,0,Apoiocom Digital Ltda - EPP
 26793,15,0,ICS Advanced Technologies
-14907,14,1473,Wikimedia Foundation Inc.
+14907,14,1577,Wikimedia Foundation Inc.
+17557,14,221,Pakistan Telecommunication Company Limited
 29049,14,69,Delta Telecom Ltd
-8849,14,57,Melbikomas UAB
+8849,14,58,Melbikomas UAB
 23352,14,29,DEFT.COM
 14230,14,20,ARK Data Centers LLC
-12684,14,13,SES ASTRA S.A.
+33182,14,15,"HostDime.com, Inc."
 36351,14,10,IBM Cloud
+34879,14,6,"OOO ""Sovremennye setevye tekhnologii"""
 6619,14,4,SamsungSDS Inc.
 55990,14,4,Huawei Cloud Service data center
-34879,14,3,"OOO ""Sovremennye setevye tekhnologii"""
 45090,14,3,Tencent Cloud
 30536,14,3,"Circle Computer Resources, Inc."
-273168,14,3,INFRAESTRUCTURA Y REDES SAS
+263812,14,3,SONDATECH S.A.S.
+204720,14,3,GLOBAL CLOUD NETWORK LLC
 6507,14,2,"Riot Games, Inc"
-204720,14,2,GLOBAL CLOUD NETWORK LLC
 262388,14,2,Via Rede Sul Serviço de Informatica Ltda
 23344,14,1,"Disney Worldwide Services, Inc."
-714,14,1,Apple Inc.
 400318,14,1,"Versa Networks, Inc."
 44444,14,1,Forcepoint UK Limited
 39063,14,1,Leitwert GmbH
-59449,14,0,Mitja Herbaj
+28135,14,1,ASSOCIAÇÃO NACIONAL PARA INCLUSÃO DIGITAL - ANID
 205398,14,0,Tyler OBrien
+54148,14,0,Dynamic Quantum Networks
 4983,14,0,Intel Corporation
 395359,14,0,InTouch Health
 400097,14,0,National Wi-Fi
@@ -175,77 +177,81 @@ asn,count,cone,name
 26395,14,0,Johnson Controls Inc
 40339,14,0,Jump Trading LLC
 19197,14,0,"Stefanini, Inc."
-15830,13,3352,"Equinix, Inc."
-9304,13,2293,HGC Global Communications Limited
-17557,13,214,Pakistan Telecommunication Company Limited
+15830,13,3345,"Equinix, Inc."
+23764,13,1558,China Telecom Global
+16509,13,194,"Amazon.com, Inc."
 57344,13,186,Telehouse AD
-45903,13,162,CMC Telecom Infrastructure Company
-45629,13,30,JasTel Network International Gateway
+9009,13,180,M247 Europe SRL
+45629,13,29,JasTel Network International Gateway
 135377,13,29,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
-137831,13,17,SEA IX
-138995,13,8,Antbox Networks Limited
+137831,13,16,SEA IX
+12684,13,13,SES ASTRA S.A.
+200019,13,8,ALEXHOST S.R.L.
+138995,13,7,Antbox Networks Limited
 931,13,6,Hyonix
+263290,13,5,IMUNIDADE DIGITAL SERVICOS EM COMUNICACAO LTDA
 29457,13,2,Options Technology Ltd
 28188,13,2,Pronto Net Ltda.
+27983,13,2,Red Intercable Digital S.A.
 10100,13,1,UBS Group AG
 7734,13,1,Toronto Dominion Bank
 402931,13,1,AdaptGroup LLC
 22612,13,1,"Namecheap, Inc."
+273168,13,1,INFRAESTRUCTURA Y REDES SAS
 63981,13,1,Nova Technology Development (Hong Kong) Limited
 395753,13,1,KKR
-28135,13,1,ASSOCIAÇÃO NACIONAL PARA INCLUSÃO DIGITAL - ANID
-54148,13,0,Dynamic Quantum Networks
+59449,13,0,Mitja Herbaj
 36184,13,0,Virtu Financial Operating LLC
 13431,13,0,"Millennium Partners, L.P."
-46784,13,0,"Davis Polk & Wardwell, LLP"
+35052,13,0,ACONET
+17903,13,0,"Cognizant Technology Solutions India Pvt Ltd,"
 202756,13,0,Radio Free Europe/Radio Liberty
 208223,13,0,SHU-HAO TUNG
 22283,13,0,Sidley Austin LLP
+52931,13,0,Netvip Telecomunicações Ltda
 9269,13,0,Hong Kong Broadband Network Ltd.
 25820,13,0,IT7 Networks Inc
 394161,13,0,"Tesla Motors, Inc."
 211609,13,0,OKKO LLC
 12257,13,0,"Dell, Inc."
+199670,13,0,DNS-Belgium VZW
+38166,13,0,Standard Chartered Bank (Hong Kong) Limited.Banking and
 52766,13,0,Printnet telecomunicaçoes
 16758,13,0,"Ricoh USA, Inc."
+202939,13,0,Chimon Technology Ltd
 17044,13,0,"THE INTERPUBLIC GROUP OF COMPANIES, INC."
-32787,12,3625,Akamai (Prolexic)
-60171,12,212,AFR-IX TELECOM S.A.
-9009,12,184,M247 Europe SRL
-9829,12,84,BSNL (Bharat Sanchar Nigam Ltd)
-4651,12,63,The Communications Authority of Thailand (CAT)
+32787,12,3518,Akamai (Prolexic)
+60171,12,214,AFR-IX TELECOM S.A.
+45903,12,164,CMC Telecom Infrastructure Company
+4651,12,64,The Communications Authority of Thailand (CAT)
 18106,12,25,Viewqwest Pte Ltd
 264562,12,21,Texnet
-25192,12,17,"CZ.NIC, z.s.p.o."
-984,12,15,Octopus Web Solution Inc.
 57043,12,15,HOSTKEY B.V.
-211826,12,13,Stability for Integrated Server Hosting Ltd
 200449,12,12,Qrator Labs CZ s.r.o.
+211826,12,12,Stability for Integrated Server Hosting Ltd
 7979,12,11,"Servers.com, Inc."
 12418,12,11,Quantum CJSC
 25467,12,11,Akton d.o.o.
-50340,12,10,Selectel - Moscow
-54801,12,7,Zillion Network Inc.
-263290,12,5,IMUNIDADE DIGITAL SERVICOS EM COMUNICACAO LTDA
+50340,12,9,Selectel - Moscow
+54801,12,8,Zillion Network Inc.
+6621,12,5,"Hughes Network Systems, LLC"
 64096,12,4,"Internet Harbor International Co., Ltd."
 14114,12,3,SAP NIE
 63741,12,3,DCNET TELECOM
-263812,12,3,SONDATECH S.A.S.
 61112,12,2,AKILE LTD
-27983,12,2,Red Intercable Digital S.A.
-215540,12,2,GLOBAL CONNECTIVITY SOLUTIONS LLP
+12198,12,2,JSMSR Network
 57073,12,2,LLC Wildberries
-35052,12,1,ACONET
-34939,12,1,NextDNS
 63150,12,1,Bage Cloud LLC
+215540,12,1,GLOBAL CONNECTIVITY SOLUTIONS LLP
+207353,12,1,Ruform LLC
 23576,12,1,NAVER Cloud Corp.
 10879,12,0,Unitedhealthcare
 202448,12,0,MVPS LTD
+44358,12,0,Kauno Technologijos Universitetas
 396253,12,0,"iboss,inc"
 206614,12,0,Taboola.com ltd
 41745,12,0,Ilia Baikov
 2134,12,0,"Santander Global Technology and Operations, S.L."
-17903,12,0,"Cognizant Technology Solutions India Pvt Ltd,"
 13684,12,0,"Medtronic, Incorporated"
 28409,12,0,ENI NETWORKS SAPI de CV
 209854,12,0,Cyberzone S.A.
@@ -258,70 +264,65 @@ asn,count,cone,name
 199518,12,0,Gregory Shapiro
 28138,12,0,WN INTERNET
 11031,12,0,Orbis Investments (Canada) Limited
-52931,12,0,Netvip Telecomunicações Ltda
 14689,12,0,Enfusion LTD. LLC
-20258,12,0,"Analog Devices, Inc."
-199670,12,0,DNS-Belgium VZW
 30383,12,0,General Motors LLC
 393559,12,0,"WEBBING USA, INC."
-38166,12,0,Standard Chartered Bank (Hong Kong) Limited.Banking and
 6404,12,0,"FactSet Research Systems, Inc."
 4195,12,0,D. E. Shaw & Co. LP
 54538,12,0,PALO ALTO NETWORKS
-202939,12,0,Chimon Technology Ltd
 19679,12,0,"Dropbox, Inc."
-37721,11,60627,Virtual Technologies & Solutions
-17639,11,42701,Converge ICT Solutions Inc.
-52025,11,1704,ParadoxNetworks Limited
-23764,11,1529,China Telecom Global
-55720,11,319,Gigabit Hosting Sdn Bhd
-16509,11,201,"Amazon.com, Inc."
-9198,11,121,JSC Kazakhtelecom
-52320,11,110,V.tal (GlobeNet)
-9658,11,54,"Eastern Telecommunications Philippines, Inc."
+17639,11,42418,Converge ICT Solutions Inc.
+52025,11,2391,ParadoxNetworks Limited
+9304,11,2380,HGC Global Communications Limited
+55720,11,292,Gigabit Hosting Sdn Bhd
+9198,11,120,JSC Kazakhtelecom
+9829,11,82,BSNL (Bharat Sanchar Nigam Ltd)
 134823,11,45,"Sky Digital Co., Ltd."
 4809,11,44,China Telecom Next Generation Carrier Network
-45474,11,32,Nexusguard Pte. Ltd.
-38082,11,28,"True International Gateway Co., Ltd."
+45474,11,26,Nexusguard Pte. Ltd.
+38082,11,25,"True International Gateway Co., Ltd."
 4538,11,22,China Education and Research Network Center
-49121,11,17,"Infinity Telecom, s.r.o."
+25192,11,19,"CZ.NIC, z.s.p.o."
+61461,11,19,Airtek Solutions C.A.
+14537,11,17,Continent 8 LLC
+49121,11,16,"Infinity Telecom, s.r.o."
+9123,11,15,"JSC ""TIMEWEB"""
+984,11,15,Octopus Web Solution Inc.
 42156,11,15,GNX B.V.
 4058,11,13,CITIC Telecom International CPC Limited
-9123,11,11,"JSC ""TIMEWEB"""
 18186,11,9,Nebula Global LLC
-50131,11,7,Spartan Host Ltd
-31529,11,7,DENIC eG
+31529,11,8,DENIC eG
 197695,11,6,"""Domain names registrar REG.RU"", Ltd"
-6621,11,5,"Hughes Network Systems, LLC"
+50131,11,5,Spartan Host Ltd
+274672,11,5,INOVANOC SOLUCOES EM SUPORTE LTDA
 133847,11,5,Anpple Tech Enterprise
 60900,11,5,Adrian Trifonov trading as Ssmidge Technologies
-1547,11,5,Interdnestrcom SZAO
-2635,11,4,"Automattic, Inc"
 11158,11,4,"NTT America, Inc."
-274672,11,4,INOVANOC SOLUCOES EM SUPORTE LTDA
 27712,11,3,Paulo Dias de Araujo Filho
-38623,11,3,Metfone (Viettel Cambodia)
+209604,11,3,2E TELEKOMUNIKASYON LTD STI
 16552,11,3,Tiggee LLC
+1921,11,2,ipcom GmbH
 50837,11,2,CLOUDSIGMA AG
 204957,11,2,ROUTE 95 LLC
+2635,11,2,"Automattic, Inc"
 22697,11,2,Roblox
 263584,11,2,WanHouse Solucoes em Tecnologia LTDA - EPP
 22604,11,1,Disney Streaming Services
+34939,11,1,NextDNS
+208753,11,1,Marco d'Angelo
 12041,11,1,"Afilias, Inc."
+64049,11,1,Reliance Jio Infocomm Pte. Ltd.
 11228,11,1,ARINC INCORPORATED
 22317,11,1,"F5, Inc."
-207353,11,1,Ruform LLC
 50414,11,0,ThousandEyes LLC
-42909,11,0,Community DNS Limited
 17158,11,0,"Datto, LLC"
-44358,11,0,Kauno Technologijos Universitetas
-203391,11,0,Cloud DNS Ltd
 205638,11,0,T-Bank (Mobile)
 137718,11,0,"Beijing Volcano Engine Technology Co., Ltd."
 150436,11,0,Byteplus Pte. Ltd.
-62597,11,0,IBM
+62597,11,0,IBM NS1 Connect
 12888,11,0,Amadeus GmbH
 13105,11,0,INFORM LLC
+216056,11,0,Jingqiu Xu
 136041,11,0,"Singapore Telecom, ConnectPlus"
 56683,11,0,EXNESS LIMITED
 393226,11,0,"Intercontinental Exchange, Inc."
@@ -333,6 +334,7 @@ asn,count,cone,name
 208393,11,0,Dedcloud Network Ltd
 397074,11,0,Marshalls
 7483,11,0,"Skycloud Computing co., Ltd."
+262792,11,0,GRUPO VESC
 215887,11,0,Serhiy Bobrov
 396922,11,0,"Cisco Systems, Inc."
 13631,11,0,CITADEL ENTERPRISE AMERICAS LLC
@@ -341,70 +343,71 @@ asn,count,cone,name
 262568,11,0,Netvia Telecom Provedor de Internet Ltda.
 212238,11,0,Datacamp Limited
 399275,11,0,Solid Systems LLC
+20258,11,0,"Analog Devices, Inc."
 397468,11,0,"Think On, Inc."
 32537,11,0,Xilinx Incorporated
-38191,11,0,Infosys Technologies Ltd
 50889,11,0,NVIDIA Ltd
 28136,11,0,SPACnet - Projetos Avançados em Computação
 62382,11,0,LLC KDV Grupp
 202196,11,0,Booking.com BV
-18403,10,301,FPT Telecom Company
-44324,10,239,MoeDove LLC
-45147,10,144,PT NAP Info Lintas Nusa
-38193,10,121,Transworld Associates (Pvt.) Ltd.
-8151,10,115,Telmex (Uninet)
-10099,10,101,China Unicom Global
-56630,10,101,Melbikomas UAB
+37721,10,62450,Virtual Technologies & Solutions
+52468,10,6727,UFINET PANAMA S.A.
+18403,10,319,FPT Telecom Company
+9299,10,204,PLDT (Philippine Long Distance Telephone Company)
+45147,10,143,PT NAP Info Lintas Nusa
+38193,10,123,Transworld Associates (Pvt.) Ltd.
+11172,10,118,"Alestra, S. de R.L. de C.V."
+8151,10,117,Telmex (Uninet)
+52320,10,115,V.tal (GlobeNet)
+56630,10,108,Melbikomas UAB
+10099,10,98,China Unicom Global
 29802,10,82,"HIVELOCITY, Inc."
-6774,10,57,BICS (Belgacom)
+6774,10,59,BICS (Belgacom)
 202984,10,55,Team-Host (Chernyshov Aleksandr Aleksandrovich)
-9924,10,53,"Taiwan Fixed Network, Telco and Network Service Provider."
-35104,10,51,QMOBILE JSC
-10753,10,49,"Level 3 Parent, LLC"
+9658,10,54,"Eastern Telecommunications Philippines, Inc."
 49063,10,49,Data Storage Center JSC
-45352,10,36,IP ServerOne Solutions Sdn. Bhd.
-17497,10,32,Liasail Global Hongkong Limited
-49666,10,24,Telecommunication Infrastructure Company
-18450,10,22,"WebNX, Inc."
-14537,10,17,Continent 8 LLC
+35104,10,45,QMOBILE JSC
+45352,10,35,IP ServerOne Solutions Sdn. Bhd.
+17497,10,29,Liasail Global Hongkong Limited
+24637,10,24,WEBDISCOUNT GmbH & Co. KG
+49666,10,23,Telecommunication Infrastructure Company
+18450,10,20,"WebNX, Inc."
 48314,10,17,IP-Projects GmbH & Co. KG
-262287,10,14,Latitude.sh LTDA
 58061,10,12,Scalaxy B.V.
 131429,10,11,MOBIFONE Corporation
 38040,10,11,TOT Public Company Limited
 51178,10,11,"JSC ""ER-Telecom Holding"""
-8674,10,11,Netnod AB
-10111,10,9,Zeofast Network
-200019,10,8,ALEXHOST S.R.L.
+8674,10,10,Netnod AB
+5416,10,8,BEYON B.S.C.
+10111,10,8,Zeofast Network
+6653,10,7,Vero Broadband
 398704,10,7,STACKS INC
-5416,10,6,BEYON B.S.C.
 56038,10,5,RackCorp
 393954,10,5,CFN Services Inc.
+14127,10,5,Iland Internet Solutions Corporation
 266602,10,5,ODATA S.A.
+1547,10,5,Interdnestrcom SZAO
 979,10,4,NetLab Global
-14127,10,4,Iland Internet Solutions Corporation
-209604,10,3,2E TELEKOMUNIKASYON LTD STI
 212628,10,2,ARTRUBY PTE. LTD.
-12198,10,2,JSMSR Network
-1921,10,2,ipcom GmbH
 271612,10,2,LOGO Telecom
-64049,10,2,Reliance Jio Infocomm Pte. Ltd.
-208753,10,1,Marco d'Angelo
-29067,10,1,Hostmaster LLC
+57976,10,2,"Blizzard Entertainment, Inc"
+207043,10,2,DEDIK SERVICES LIMITED
 62731,10,1,247RACK.com
 4913,10,1,"Speedcast Communications, Inc"
 60486,10,1,Swiss Networking Solutions AG
 33127,10,1,Integrated Systems Corp
 207137,10,1,PacketHub S.A.
+200936,10,1,Chengjie Guo
+54103,10,1,"MOD Mission Critical, LLC"
 20340,10,1,"CallTower, Inc."
-40703,10,1,"Turner Broadcasting System, Inc."
-204921,10,1,zhenyun sun
 263267,10,1,VIUNET PROVIMENTO DE ACESSO A INTERNET LTDA - ME
 209710,10,0,SNRD NETWORKS LIMITED
+42909,10,0,Community DNS Limited
 26685,10,0,Franklin Resources
+203391,10,0,Cloud DNS Ltd
 32575,10,0,"DigiCert, Inc."
 7602,10,0,Sai gon Postel Corporation
-216056,10,0,Jingqiu Xu
+60592,10,0,Gransy s.r.o.
 14969,10,0,JANE STREET
 214483,10,0,FiberPower LLC
 52556,10,0,Ribeironet Informática
@@ -421,96 +424,102 @@ asn,count,cone,name
 63402,10,0,Universal Orlando
 31747,10,0,"BlackRock Financial Management, Inc."
 197482,10,0,DoubleGIS LLC
-262792,10,0,GRUPO VESC
-13360,10,0,Triton Digital
-216299,10,0,Yang Liuchang
 45432,10,0,Tech Mahindra Limited
 15347,10,0,IBEX Global Solutions
 59437,10,0,Northern Data AG
-200936,10,0,Chengjie Guo
 2631,10,0,Discovery Communications
+55547,10,0,WoodsDale Ventures INC
 215595,10,0,SparkTech LTD
 50069,10,0,"Misaka Network, Inc."
 35777,10,0,LTN Global Communications Inc
 7361,10,0,DataZone Networks LLC
 21057,10,0,Servicios Audiovisuales Overon S.L.
+38191,10,0,Infosys Technologies Ltd
 26464,10,0,"Joyent, Inc."
 22135,10,0,Skechers USA
 200325,10,0,Bunny.net
-398833,10,0,Bombardier Inc.
-9498,9,7510,Bharti Airtel Ltd.
-52468,9,6653,UFINET PANAMA S.A.
-4800,9,649,PT Aplikanusa Lintasarta
-29119,9,338,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL
-29226,9,248,MasterTel
-9299,9,208,PLDT (Philippine Long Distance Telephone Company)
-8641,9,188,"LLC ""Nauka-Svyaz"""
-45899,9,167,VNPT Corp
-34224,9,162,Neterra Ltd.
+9498,9,7750,Bharti Airtel Ltd.
+8966,9,6130,Etisalat (E&)
+4800,9,642,PT Aplikanusa Lintasarta
+29119,9,335,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL
+44324,9,242,MoeDove LLC
+8641,9,185,"LLC ""Nauka-Svyaz"""
+58715,9,172,EARTH TELECOMMUNICATION (Pvt) LTD.
+34224,9,168,Neterra Ltd.
+45899,9,161,VNPT Corp
 4761,9,139,PT Indosat Tbk
-11172,9,121,"Alestra, S. de R.L. de C.V."
-196695,9,67,NetOne Rus JSC
+55685,9,124,PT Jala Lintas Media
+45305,9,75,PT Lintas Data Prima
 6789,9,61,CRELCOM LLC
-6849,9,56,"JSC ""Ukrtelecom"""
+6849,9,57,"JSC ""Ukrtelecom"""
+10753,9,49,"Level 3 Parent, LLC"
 24940,9,45,Hetzner Online GmbH
+9924,9,44,"Taiwan Fixed Network, Telco and Network Service Provider."
 12722,9,39,RECONN LLC
+35133,9,36,Eranium B.V.
 208293,9,35,AlSalam State Company
+46475,9,35,"Limestone Networks, Inc."
+140570,9,33,Hong Kong Beecloud System Technology Services Limited
 38235,9,33,ANGKOR DATA COMMUNICATION
-140570,9,30,Hong Kong Beecloud System Technology Services Limited
-8492,9,30,"""OBIT"" Ltd."
-46475,9,29,"Limestone Networks, Inc."
+23470,9,32,ReliableSite.Net LLC
+8492,9,29,"""OBIT"" Ltd."
+273478,9,29,Sage Networks
+18013,9,27,ASLINE LIMITED
 983,9,26,Akari Networks LLC
-18013,9,25,ASLINE LIMITED
-24637,9,25,WEBDISCOUNT GmbH & Co. KG
 12189,9,23,PhoenixNAP LLC
-8781,9,21,Ooredoo Q.S.C.
-24812,9,19,RPC HomeNet Ltd.
-61461,9,19,Airtek Solutions C.A.
-205941,9,18,Lungu Stefan Gabriel
+8781,9,20,Ooredoo Q.S.C.
+31257,9,13,Orion Telecom LLC
+262287,9,12,Latitude.sh LTDA
+153371,9,12,BACK WAVES LIMITED
 49505,9,12,JSC Selectel
-199310,9,11,XIN BING XIAN
-56694,9,10,LLC Smart Ape
-153371,9,10,BACK WAVES LIMITED
+205941,9,11,Lungu Stefan Gabriel
+20278,9,10,"Nexeon Technologies, Inc."
 21453,9,10,Flex Ltd.
+56694,9,9,LLC Smart Ape
+199310,9,9,XIN BING XIAN
 13984,9,9,SD Data Center
-135477,9,9,PT Java Digital Nusantara
-6653,9,7,Vero Broadband
+265171,9,7,SITELBRA LTDA
 27715,9,5,Locaweb Serviços de Internet S/A
 206264,9,5,Amarutu Technology Ltd
-5065,9,4,Bunny Communications
 21723,9,4,GOCO TECHNOLOGY LIMITED PARTNERSHIP
+272809,9,3,"THUNDERNET, C.A."
+38623,9,3,Metfone (Viettel Cambodia)
+47065,9,3,USC / UFMG PEERING Research Testbed
 7155,9,3,"ViaSat,Inc."
 14061,9,3,DigitalOcean LLC
 22351,9,3,INTELSAT GLOBAL SERVICE CORPORATION
 9584,9,2,Diyixian.com Limited
 47764,9,2,LLC VK (Mail.ru)
-20598,9,2,Cybercloud Platform Limited
 203724,9,2,Musarubra Germany GmbH
 21030,9,2,Cluster LLC
 397032,9,2,SPARKED HOST LLC
 198651,9,2,"HOSTLINE, UAB"
 53845,9,2,"Broadband Dynamics, LLC"
-57976,9,2,"Blizzard Entertainment, Inc"
 60771,9,2,Comiten Corp LLC
 262590,9,1,NET ON LINE LTDA
 52778,9,1,VILANET INFORMÁTICA
 29357,9,1,OOredOO Kuwait NMTC
 22216,9,1,Siemens Corporation
-25145,9,1,Teknotel Telekomunikasyon Sanayi Ve Ticaret A.S.
+270350,9,1,RDS TECNOLOGIA-ME
 1766,9,1,Exxon Mobil Corporation
 56971,9,1,CGI GLOBAL LIMITED
+29067,9,1,Hostmaster LLC
+20598,9,1,Cybercloud Platform Limited
 48158,9,1,DigitalOne AG
 400317,9,1,Orchest Technologies
-54103,9,1,"MOD Mission Critical, LLC"
+268188,9,1,ATIVA TELECOM LTDA
 28613,9,1,HUGHES TELECOMUNICACOES DO BRASIL LTDA.
+40703,9,1,"Turner Broadcasting System, Inc."
+204921,9,1,zhenyun sun
 265447,9,1,ROMÃO E CARVALHO COMUNICAÇÃO E MULTIMÍDIA LTDA ME
 57898,9,1,DNS Retail Ltd.
+4749,9,0,WiseTechGlobal Pty Ltd
 197196,9,0,PANSTAR CLOUD LIMITED
-135392,9,0,MillenialHost Limited
 21504,9,0,"The Bessemer Group, Inc."
 46829,9,0,Lamhosting LLC
 12701,9,0,Barclays Bank plc
 54896,9,0,SMC Corporation of America
+203314,9,0,HATS NETWORK INC.
 25122,9,0,GULFSATCOMMUNICATIONS COMPANY K.S.C.
 40663,9,0,IncogNet LLC
 53168,9,0,Equatorial Energia
@@ -523,31 +532,35 @@ asn,count,cone,name
 132046,9,0,Sunbridge worldwide LTD
 54535,9,0,"Nike, Inc."
 26931,9,0,"Schonfeld Strategic Techworx, LLC."
-60592,9,0,Gransy s.r.o.
 40627,9,0,RingCentral Inc
 201119,9,0,Icewood LLC
 399885,9,0,Evans & Sutherland Computer Corporation
 38365,9,0,"Beijing Baidu Netcom Science and Technology Co., Ltd."
-214585,9,0,IBM Deutschland GmbH
 1288,9,0,"Packet Clearing House, Inc."
 263210,9,0,HV TELEVISION S.A.S
-213576,9,0,Robert Weir
 399768,9,0,Verition Group LLC
 209650,9,0,Wu Zhiyuan
 211575,9,0,Rui Feng
+212532,9,0,XIAO YANG WEN RUI
+25350,9,0,Nuovo Pignone International S.r.l
 12211,9,0,Operations & Compliance Network LLC
+17466,9,0,Genpact India Private Limited
+206980,9,0,AntiDDoS Solutions LLC
 50144,9,0,Unimatrix IT Solutions Kft.
-205848,9,0,Dominik Pohl
+200790,9,0,BYTEFIZZ LLC
 205394,9,0,CSL (DualCom) Limited
 210558,9,0,1337 Services GmbH
+263511,9,0,Saveincloud Hospedagem na Internet Ltda
 262579,9,0,GE Network Provedor de Internet LTDA
 14203,9,0,"Juniper Networks, Inc."
 205111,9,0,ZOHO Corporation B.V
+49106,9,0,Opticom Group AO
 51154,9,0,pCloud AG
 6810,9,0,"""Bezeq""- THE ISRAEL TELECOMMUNICATION CORP. LTD."
 212336,9,0,ByteVirt LLC
 13778,9,0,Johnson & Johnson
 210667,9,0,Adam Goodenough
+262805,9,0,REDE MINAS TELECOM LTDA
 46269,9,0,"UKG Kronos Systems, LLC"
 397849,9,0,ZOHO
 142005,9,0,"NC Taiwan Co., Ltd."
@@ -560,7 +573,7 @@ asn,count,cone,name
 61098,9,0,Exoscale (Akenes SA)
 269502,9,0,TECHNET COMUNICACAO MULTIMIDIA LTDA
 36671,9,0,"TWO SIGMA INVESTMENTS, LP"
-39753,9,0,Kai Liu
+13360,9,0,Triton Digital
 26651,9,0,CareFusion Corporation
 399122,9,0,VPS House Technology Group LLC
 17073,9,0,Allegis Group
@@ -570,16 +583,14 @@ asn,count,cone,name
 16875,9,0,AON Corporation
 211612,9,0,Datacamp Limited
 25773,9,0,RADWARE INC.
-41625,9,0,Express Teleservice Corp
 268786,9,0,LINE FIBRA TELECOM LTDA
 14148,9,0,Ex Libris (USA) Inc
-219378,9,0,ZHANG XIYUAN
 207941,9,0,JITEN PATHY
-208059,9,0,Hermann Lienstromberg
 54778,9,0,"Bloomberg, LP"
 218964,9,0,QUATTRO APPS LTD
 135530,9,0,Acronis Asia Pte. Ltd
 263283,9,0,JGNET - J G DE OLIVEIRA MATOS & CIA LTDA
+24409,9,0,China Internet Network Infomation Center
 4546,9,0,S&P Global Inc.
 54900,9,0,Alianza Inc.
 52549,9,0,NET PREMIUM LTDA - ME
@@ -588,50 +599,54 @@ asn,count,cone,name
 219147,9,0,Moskalev Georgiy
 203273,9,0,NetCrafters OU
 206805,9,0,"LLC ""T1Cloud"""
-210250,9,0,K Media Tech Ltd.
 215956,9,0,Dennis de Houx trading as All In One
 3911,9,0,"Micron Technology, Inc."
 212237,9,0,Changgong Zhang
-34927,8,33680,iFog GmbH
-20473,8,22953,"The Constant Company, LLC"
-12389,8,12304,PJSC Rostelecom
-208972,8,8980,GIBIRNet Iletisim
-8966,8,7006,Etisalat (E&)
-53062,8,1757,ACESSOLINE TELECOMUNICACOES LTDA
-23947,8,558,PT Mora Telematika Indonesia Tbk
-28283,8,459,Adyl Telecom
-55410,8,355,Vodafone Idea Ltd
-264409,8,273,Huge Networks
-3255,8,270,Ukrainian Academic and Research Network
-23106,8,229,American Tower Brasil
-199995,8,192,Omega Telecom LLC
-201706,8,180,SERVICEPIPE LLC
-58715,8,162,EARTH TELECOMMUNICATION (Pvt) LTD.
-55685,8,124,PT Jala Lintas Media
-263444,8,123,Open X Tecnologia Ltda
-4837,8,121,China Unicom Backbone
-12129,8,119,"123.Net, Inc."
-17451,8,104,Biznet Networks
-2854,8,94,LLC Orange Business Services
+398833,9,0,Bombardier Inc.
+34927,8,33993,iFog GmbH
+12389,8,12015,PJSC Rostelecom
+53062,8,1751,ACESSOLINE TELECOMUNICACOES LTDA
+267613,8,493,ELETRONET S.A.
+28283,8,464,Adyl Telecom
+55410,8,366,Vodafone Idea Ltd
+139009,8,348,Windstream Communication Limited
+29226,8,287,MasterTel
+3255,8,274,Ukrainian Academic and Research Network
+23106,8,232,American Tower Brasil
+199995,8,194,Omega Telecom LLC
+201706,8,178,SERVICEPIPE LLC
+41327,8,174,Fiber Telecom S.p.A.
+12129,8,122,"123.Net, Inc."
+263444,8,121,Open X Tecnologia Ltda
+4837,8,119,China Unicom Backbone
+17451,8,111,Biznet Networks
+2854,8,96,LLC Orange Business Services
 18734,8,93,"Operbes, S.A. de C.V."
-45305,8,74,PT Lintas Data Prima
-4229,8,69,Zenlayer Inc
-917,8,69,"Misaka Network, Inc."
-24875,8,62,NovoServe B.V.
-9848,8,60,SEJONG NETWORKS
-15802,8,56,Emirates Integrated Telecommunications Company PJSC
-216211,8,47,CYBERVERSE LLC
+139901,8,84,Apple Communication Ltd.
+917,8,70,"Misaka Network, Inc."
+26042,8,67,"FiberState, LLC"
+196695,8,66,NetOne Rus JSC
+24875,8,63,NovoServe B.V.
+9848,8,62,SEJONG NETWORKS
+15802,8,60,Emirates Integrated Telecommunications Company PJSC
+6697,8,55,Beltelecom
+4229,8,54,Zenlayer Inc
+28458,8,51,IENTC Telecom
+216211,8,48,CYBERVERSE LLC
+42,8,47,"WoodyNet, Inc."
 9381,8,47,HKBN Enterprise Solutions HK Limited
-35133,8,36,Eranium B.V.
-23470,8,31,ReliableSite.Net LLC
+11260,8,44,EastLink
+327708,8,37,Airtel Rwanda Ltd
 10310,8,31,Yahoo Holdings Inc.
-12615,8,28,Global Communication Net Plc
-47794,8,26,Etihad GO Company For communications
+24173,8,26,Netnam Company
+12615,8,25,Global Communication Net Plc
 55821,8,25,"RADIUS TELECOMS, INC."
-24173,8,25,Netnam Company
-327708,8,23,Airtel Rwanda Ltd
+215120,8,23,Evolus IT Solutions GmbH
+32217,8,22,GPIEX INC
+47794,8,22,Etihad GO Company For communications
 45250,8,21,Vocom International Telecommunications AP Area
-215120,8,20,Evolus IT Solutions GmbH
+28649,8,21,Desktop Sigmanet Comunicação Multimídia SA
+12200,8,20,Rackspace Hosting
 25549,8,18,"JSC ""ER-Telecom Holding"""
 44486,8,16,"Oliver Horscht trading as ""SYNLINQ"""
 44356,8,15,Epsilon Telecommunications Ltd
@@ -640,87 +655,82 @@ asn,count,cone,name
 19855,8,13,"Masergy Communications, Inc."
 7679,8,12,"QTnet,Inc."
 137983,8,12,TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
-31257,8,12,Orion Telecom LLC
-215467,8,11,Skhron OU
 37349,8,11,Aptus Solutions Ltd
-20278,8,10,"Nexeon Technologies, Inc."
+135477,8,10,PT Java Digital Nusantara
 11019,8,10,"HAProxy Technologies, Inc."
 60764,8,9,Telecom Samara LLC
+12491,8,9,Gilat Telecom Ltd.
 33353,8,9,Sony Interactive Entertainment LLC
+8369,8,8,Intersvyaz-2 JSC
 16143,8,8,OOO NIIR-RadioNet
-12491,8,8,Gilat Telecom Ltd.
+18001,8,8,Dialog Axiata PLC.
 48011,8,8,Turunc Smart Bilgisayar Teknoloji Ve Dis Ticaret Limited Sirketi
-265171,8,7,SITELBRA LTDA
 16524,8,7,MetTel
 41378,8,7,Kirino LLC
 10954,8,7,SERVICO FEDERAL DE PROCESSAMENTO DE DADOS - SERPRO
+214205,8,7,Cristian Tudor Marcus
+54527,8,7,Astute Internet
+34602,8,7,MEGASVYAZ LLC
 35810,8,6,Big Telecom JSC
 42291,8,6,OOO Istranet
 14713,8,6,Hosted Backbone
+23031,8,6,TELECU TELECOMUNICACIONES DEL ECUADOR TELECUSA S.A.S.
 138415,8,5,Yancy Limited
-52747,8,5,Wsp Serviços de Telecomunicações Ltda
 63731,8,5,TIEN PHAT TECHNOLOGY CORPORATION
 43278,8,5,Castles LLC
 21100,8,5,ROUTE 95 LLC
-23031,8,5,TELECU TELECOMUNICACIONES DEL ECUADOR TELECUSA S.A.S.
-932,8,4,XNNET LLC
-272809,8,3,"THUNDERNET, C.A."
-62246,8,3,WJY Limited
+61610,8,5,ELEA DATA CENTERS
+5065,8,4,Bunny Communications
 397373,8,3,H4Y Technologies LLC
-47065,8,3,USC / UFMG PEERING Research Testbed
+52747,8,3,Wsp Serviços de Telecomunicações Ltda
 24638,8,3,Rambler Internet Holding LLC
 50923,8,3,Metroset Ltd.
-214693,8,2,Fusiora OU
 201701,8,2,Freifunk Rheinland e.V.
 29386,8,2,Syrian Telecommunication Private Closed Joint Stock Company
-197817,8,2,Nyco Cloud Network LLC
 16491,8,2,"ViaSat, Inc."
-33771,8,2,Safaricom Limited
-32934,8,2,"Facebook, Inc."
+32934,8,2,"Meta Platforms, Inc."
 263650,8,2,Clicfacil Telecom
-15447,8,2,CM.com N.V.
 215439,8,2,PLAY2GO INTERNATIONAL LIMITED
 60447,8,2,I NET BULGARIA EOOD
 202053,8,1,UpCloud Ltd
-49675,8,1,SKB Kontur Production JSC
 16417,8,1,Cisco Systems Ironport Division
 41275,8,1,Lovitel LLC
 209181,8,1,Zenex 5ive Limited
-30417,8,1,BTIG LLC
-270350,8,1,RDS TECNOLOGIA-ME
+25145,8,1,Teknotel Telekomunikasyon Sanayi Ve Ticaret A.S.
 6620,8,1,"AMA Communications, LLC"
 206813,8,1,4830.org e. V.
 18434,8,1,"Fidelity National Information Services, Inc."
 48237,8,1,"Etihad Etisalat, a joint stock company"
 151332,8,1,CoinJar Pty Ltd
 141167,8,1,AgotoZ HK Limited
+150288,8,1,METAGE TECHNOLOGY PTE. LTD.
 200315,8,1,NetConnect Innovations LLC
 41560,8,1,UGMK-Telecom LLC
 23316,8,1,"Bel Air Internet, LLC"
-207043,8,1,DEDIK SERVICES LIMITED
 204818,8,1,Hosteur SAS
 42038,8,1,Krivets Sergey Sergeevich
 197537,8,1,Wisdom Cloud Internet Technology Pte. Ltd.
-4749,8,0,WiseTechGlobal Pty Ltd
 14328,8,0,"R.R. Donnelley and Sons, Co."
+135392,8,0,MillenialHost Limited
 42228,8,0,Brightstar Limited
 265691,8,0,WI-NET TELECOM S.A.C.
 30175,8,0,EPICOR
 39960,8,0,Barnes & Noble Inc.
-203314,8,0,HATS NETWORK INC.
 49362,8,0,DSV A/S
-206766,8,0,Travchis LLC
 42339,8,0,Chaika Telecom Petersburg Limited Company
 50314,8,0,QuantHouse SAS
 11251,8,0,Disney Streaming Services
 16625,8,0,"Akamai Technologies, Inc."
 11396,8,0,Williams Information Technology LLC
-268910,8,0,AGIL COMERCIAL DO BRASIL INF. E COM. LTDA
+22616,8,0,"ZSCALER, INC."
 52917,8,0,SPACE NET SERV. DE TELECOMUNICAÇÃO EM INF. LTDA-ME
 53991,8,0,Acronis
 21534,8,0,"BroadSoft, Inc."
 23058,8,0,Discovery Health
+218135,8,0,TAKEHOST SOLUTIONS SRL
 204789,8,0,BIZBETA LTD
+214585,8,0,IBM Deutschland GmbH
+213576,8,0,Robert Weir
 17428,8,0,"VNET Group, Inc."
 17561,8,0,LARUS Limited
 59930,8,0,Telegram Messenger - Americas
@@ -728,32 +738,29 @@ asn,count,cone,name
 64120,8,0,NOCPERU-LATIN TECHNOLOGIES
 11528,8,0,Photronics Inc.
 16645,8,0,"EPIQ Systems, Inc"
-212532,8,0,XIAO YANG WEN RUI
 7726,8,0,FedEx Internet Technologies Corporation
-25350,8,0,Nuovo Pignone International S.r.l
-17466,8,0,Genpact India Private Limited
+203923,8,0,HOYOVERSE NETWORK LTD
 15038,8,0,"The Cambridge Incubator, LLC"
 148000,8,0,BHARAT PUBLIC DNS (1.10.10.10)
 201188,8,0,BJT Partners SAS
-200790,8,0,BYTEFIZZ LLC
 22808,8,0,"LION RESOURCES, INC."
+22103,8,0,"Nextiva, Inc."
 40806,8,0,GrapheneOS Foundation
 26485,8,0,"Six Continents Hotels, Inc."
 395717,8,0,"Wasabi Technologies, Inc."
 212165,8,0,Alex Group LLC
 32461,8,0,"ARE-East River Science Park, LLC"
-263511,8,0,Saveincloud Hospedagem na Internet Ltda
 207104,8,0,"""BiZone"" LLC"
+213798,8,0,Jude Gabriel Powell
 23036,8,0,"Northwest Minnesota Special Access, LLC"
 133865,8,0,"Beijing IQIYI Science & Technology Co., Ltd."
-49106,8,0,Opticom Group AO
+13628,8,0,AMERISOURCEBERGEN
 13659,8,0,INTERTECH CORPORATION
 49200,8,0,Sperasoft Poland Sp. z o.o.
 212378,8,0,Aleksei Papulovskii
-262805,8,0,REDE MINAS TELECOM LTDA
-7489,8,0,HostUS
 204384,8,0,"LLC ""OTT UKRAINE"""
 18701,8,0,ConocoPhillips Company
+204889,8,0,Online Business Technologies Ltd.
 11323,8,0,"Getty Images (Seattle), Inc."
 38090,8,0,pearlabyss
 19512,8,0,Lyondell Chemical Company
@@ -762,209 +769,212 @@ asn,count,cone,name
 17350,8,0,Moody's Corp.
 55032,8,0,The Jackson Laboratory
 269038,8,0,IDX DATA CENTERS & IT SERVICES S.A.
-28852,8,0,"Aeris Communications, INC."
 2571,8,0,DHL Information Services (Europe) s.r.o
 134677,8,0,Dromatics Systems Pte Ltd
 43515,8,0,Google Ireland Limited
 14610,8,0,Integral Development Corp.
+216299,8,0,Yang Liuchang
 62005,8,0,BlueVPS OÜ
 396417,8,0,"Salesforce, Inc."
 27381,8,0,Index Exchange Inc.
 203090,8,0,BITSFLOWCLOUD LTD
-207740,8,0,Youssef Hamed
 393319,8,0,"Anduril Industries, Inc."
 13806,8,0,NCR Voyix Corporation
-268188,8,0,ATIVA TELECOM LTDA
+41625,8,0,Express Teleservice Corp
 218985,8,0,YU WANG
 6379,8,0,"A-Link Network Services, Inc."
 18608,8,0,"PALADYNE SYSTEMS, LLC"
 62041,8,0,Telegram Messenger - Europe
+208059,8,0,Hermann Lienstromberg
 20645,8,0,PurePeak Ltd.
-55547,8,0,WoodsDale Ventures INC
 32879,8,0,State of Nevada Legislature
 40391,8,0,CHS COOPERATIVES FOUNDATION
-210814,8,0,VUNIFY LTD
 59019,8,0,"Beijing Kingsoft Cloud Internet Technology Co., Ltd"
-61228,8,0,BGP NETWORKS LLC
 140227,8,0,"Hong Kong Communications International Co., Limited"
 15113,8,0,Harman International Industries Inc.
 211729,8,0,Yiming Zhang
+16920,8,0,"Wind River Systems, Inc."
 400940,8,0,Railway
 208677,8,0,"""Cloud Technologies"" LLC trading as Cloud.ru"
 132829,8,0,Nevigate Communications (S) Pte Ltd
+213799,8,0,CONHOST BILGI TEKNOLOJILERI VERI MERKEZI HIZMETLERI VE DANISMANLIK LIMITED SIRKETI
 46925,8,0,PAVLOV MEDIA INC
 203380,8,0,DA International Group Ltd.
 17978,8,0,SERVCORP AUSTRALIAN HOLDINGS LTD
 152586,8,0,Kuroit
-24409,8,0,China Internet Network Infomation Center
+4977,8,0,Peraton Services & Solutions Inc.
 22191,8,0,"Wilkes Communications, Inc."
-150288,8,0,METAGE TECHNOLOGY PTE. LTD.
 4868,8,0,"Pioneer Hi-Bred International, Inc."
 138005,8,0,LENOVO (AUSTRALIA & NEW ZEALAND) PTY LIMITED
 139138,8,0,"Gopay Information Technology Co.,Ltd"
-40776,8,0,TaoNet
+16931,8,0,"Global Payments, Inc."
+210250,8,0,K Media Tech Ltd.
+200690,8,0,Junxiao Shi
 218444,8,0,Muhammet Eren Karaman
 11054,8,0,"LivePerson, Inc."
 25878,8,0,"Quinstreet, Inc."
 43927,8,0,HOSTERION SRL
 14762,8,0,"AMGEN, Inc."
 22775,8,0,Moore Capital Management
-25091,7,16442,IP-Max SA
-7713,7,3479,PT Telkom Indonesia Tbk
-58717,7,1154,Summit Communications Ltd
-4230,7,950,Claro (Embratel)
-3223,7,726,Voxility LLP
-30844,7,600,Liquid Intelligent Technologies 
-37100,7,595,SEACOM Limited
-267613,7,494,ELETRONET S.A.
-3786,7,482,LG DACOM Corporation
-43298,7,451,Storm Networks LLC
-139009,7,356,Windstream Communication Limited
-7473,7,297,Singapore Telecommunications Ltd
-28146,7,222,MHNET TELECOM
+24482,7,67874,SG.GS
+20473,7,23149,"The Constant Company, LLC"
+25091,7,19692,IP-Max SA
+208972,7,9701,GIBIRNet Iletisim
+58057,7,4856,Securebit AG
+7713,7,3497,PT Telkom Indonesia Tbk
+58717,7,1153,Summit Communications Ltd
+9930,7,1116,TIME dotCom Bhd
+4230,7,919,Claro (Embratel)
+3223,7,728,Voxility LLP
+37100,7,610,SEACOM Limited
+30844,7,590,Liquid Intelligent Technologies 
+23947,7,565,PT Mora Telematika Indonesia Tbk
+3786,7,483,LG DACOM Corporation
+43298,7,402,Storm Networks LLC
+7473,7,334,Singapore Telecommunications Ltd
+264409,7,258,Huge Networks
+28146,7,217,MHNET TELECOM
 4657,7,182,StarHub Ltd
-41327,7,173,Fiber Telecom S.p.A.
-58495,7,158,PT Parsaoran Global Datatrans
-52925,7,156,Ascenty Data Centers e Telecomunicações S/A
-4788,7,151,TM Technology Services Sdn. Bhd.
-8551,7,142,Bezeq International Ltd.
-270735,7,131,COMPUTIZE NETWORK TELECOMUNICACOES LTDA
-53356,7,112,Free Range Cloud Hosting Inc.
-4455,7,107,IX Reach Ltd
-16637,7,93,MTN SA (Bayobab)
+58495,7,163,PT Parsaoran Global Datatrans
+52925,7,159,Ascenty Data Centers e Telecomunicações S/A
+21574,7,153,Century Telecom Ltda
+4788,7,149,TM Technology Services Sdn. Bhd.
+8551,7,144,Bezeq International Ltd.
+28126,7,123,BRISANET SERVICOS DE TELECOMUNICACOES S.A
+270735,7,121,COMPUTIZE NETWORK TELECOMUNICACOES LTDA
+4455,7,115,IX Reach Ltd
+53356,7,110,Free Range Cloud Hosting Inc.
+35168,7,93,TNS-Plus LLP
+12735,7,89,TurkNet Iletisim Hizmetleri A.S.
 28220,7,89,Alares Internet
-52863,7,88,UPX TECNOLOGIA LTDA
-12735,7,88,TurkNet Iletisim Hizmetleri A.S.
+16637,7,87,MTN SA (Bayobab)
+30058,7,86,FDCservers.net
 136557,7,83,Host Universal Pty Ltd
-30058,7,83,FDCservers.net
 56534,7,81,Comfortel Ltd.
-139901,7,79,Apple Communication Ltd.
-57866,7,75,Fusix Networks B.V.
+52863,7,79,UPX TECNOLOGIA LTDA
+57866,7,76,Fusix Networks B.V.
+62000,7,76,SERVERD SAS
 12963,7,74,"Scientific Industrial Firm ""Volz"" Ltd"
 39386,7,68,Saudi Telecom Company JSC
-262761,7,63,Sinal Br Telecom Ltda
-26042,7,63,"FiberState, LLC"
-133296,7,63,Web Werks India Pvt. Ltd.
-5391,7,59,Hrvatski Telekom d.d.
-62000,7,59,SERVERD SAS
-6697,7,55,Beltelecom
-27951,7,54,Media Commerce Partners S.A
-28458,7,50,IENTC Telecom
-28761,7,49,CrimeaCom South LLC
-36086,7,48,Digital Realty (fka. Telx)
-11260,7,44,EastLink
+133296,7,67,Web Werks India Pvt. Ltd.
+5391,7,58,Hrvatski Telekom d.d.
+27951,7,58,Media Commerce Partners S.A
+28761,7,52,CrimeaCom South LLC
+36086,7,49,Digital Realty (fka. Telx)
+7342,7,41,VeriSign Infrastructure & Operations
 25645,7,40,"Momentum Telecom, Inc."
+17476,7,38,CloudRadium (HK) Limited
 394684,7,37,GOLD DATA USA INC
-17476,7,36,CloudRadium (HK) Limited
-53427,7,35,TGLOBAL NETWORKS
-6057,7,33,Administracion Nacional de Telecomunicaciones
-42,7,33,"WoodyNet, Inc."
+53427,7,36,TGLOBAL NETWORKS
 267469,7,33,W8 Telecom Ltda - ME
-40850,7,33,UPIX NETWORKS INTERNATIONAL LLC
-273478,7,33,Sage Networks
 15958,7,31,CETIN Ltd. Belgrade
 13999,7,30,"Mega Cable, S.A. de C.V."
 397423,7,28,Tier.Net Technologies LLC
 14080,7,26,Telmex Colombia S.A.
 12337,7,25,noris network AG
-32217,7,22,GPIEX INC
+50917,7,23,Diederik Focko de Zee
+21277,7,22,Allay Nawroz Telecom Company for Communication/Ltd.
+29670,7,22,"Individual Network Berlin (""IN-Berlin"") e.V."
 53587,7,22,"AZURE TECHNOLOGY CO., LIMITED"
-43766,7,22,Zain Saudi Arabia
+43766,7,21,Zain Saudi Arabia
 136255,7,20,Mytel Myanmar
 9541,7,20,Cyber Internet Services (Pvt) Ltd.
-28649,7,20,Desktop Sigmanet Comunicação Multimídia SA
-12200,7,20,Rackspace Hosting
-50917,7,19,Diederik Focko de Zee
 15808,7,19,NTT DATA (Dimension Data)
-45489,7,18,Sri Lanka Telecom PLC
+48084,7,18,Uzhnie Magistraljnie Linii Svyazi LLC
 17547,7,17,M1 NET LTD
-199624,7,17,DK Svyaz OOO
 11320,7,17,LightEdge Solutions
-48084,7,17,Uzhnie Magistraljnie Linii Svyazi LLC
-64050,7,16,BGP Network Limited
+199624,7,16,DK Svyaz OOO
+45489,7,16,Sri Lanka Telecom PLC
 218995,7,16,Bobeica Mihaita David
 209307,7,16,LLC Cifrovie Seti Urala
-45796,7,15,UIH / BB Connect
-30990,7,15,Djibouti Telecom SA
+45796,7,14,UIH / BB Connect
+30990,7,14,Djibouti Telecom SA
 264943,7,14,VIARAPIDA TELECOMUNICAÇÕES LTDA - ME
+64050,7,14,BGP Network Limited
+61599,7,14,EAI TELECOMUNICACOES LTDA
 61468,7,14,CEDIA
 53107,7,14,EVEO Serviços de Internet Ltda.
-200010,7,14,Olfe Veri Merkezi Anonim Sirketi
 9957,7,14,KINX
+37273,7,13,Bandwidth and Cloud Services Group Ltd
+12555,7,13,Data-center IMAQLIQ Ltd.
 210021,7,12,DIL Technology Limited
 61400,7,12,Start2 LLC
-48293,7,12,Uniontel Ltd
-12555,7,12,Data-center IMAQLIQ Ltd.
+43440,7,12,Digitale Suisse AG
 51202,7,12,NUXOA GmbH
-135409,7,12,Kacific Broadband Satellites Pte Ltd
-43440,7,11,Digitale Suisse AG
-23889,7,11,Mauritius Telecom Ltd
+135409,7,11,Kacific Broadband Satellites Pte Ltd
 35487,7,10,"Misaka Network, Inc."
-214675,7,10,Hidenori Matsuo
+48293,7,10,Uniontel Ltd
+48728,7,10,Vodafone Qatar P.Q.S.C
 44217,7,10,IQ Networks for Data and Internet Services Ltd
+215467,7,9,Skhron OU
+23671,7,9,PT Sarana Insan Muda Selaras
+18046,7,9,DongFong Technology Co. Ltd.
 9929,7,9,China Unicom Industrial Internet Backbone
 29752,7,9,Zenlayer Inc
 21351,7,9,Canal + Telecom SAS
 7642,7,9,Dhivehi Raajjeyge Gulhun Public Limited Company
-33991,7,9,IGRA-SERVICE LLC
-135423,7,8,Total Information Management Corporation
-8369,7,8,Intersvyaz-2 JSC
-23671,7,8,PT Sarana Insan Muda Selaras
-135391,7,8,"Aofei Data International Co., Ltd."
+23889,7,9,Mauritius Telecom Ltd
 263553,7,8,GIGANET SERVIÇOS DE INTERNET -LTDA
-18001,7,8,Dialog Axiata PLC.
+33991,7,8,IGRA-SERVICE LLC
+50113,7,8,FIRST SERVER LIMITED
+135423,7,7,Total Information Management Corporation
 61622,7,7,VIA MS SOLUCOES DIGITAIS
+135391,7,7,"Aofei Data International Co., Ltd."
 41564,7,7,Orion Network Limited
 394625,7,7,WhiteLabel IT Solutions Corp
-214205,7,7,Cristian Tudor Marcus
 137969,7,7,HONG KONG BRIDGE INFO-TECH LIMITED
-54527,7,7,Astute Internet
-50113,7,7,FIRST SERVER LIMITED
-34602,7,7,MEGASVYAZ LLC
 47887,7,6,AL-HADATHEH LIL-ITISALAT WA AL-TECHNOLOGIA CO.
 11340,7,6,Red Universitaria Nacional
-42910,7,6,PremierDC Veri Merkezi Anonim Sirketi
+52780,7,6,MAP Piumhi Ltda - ME
+24812,7,6,RPC HomeNet Ltd.
 32475,7,5,Internap Holding LLC
 30999,7,5,Emtel
 209693,7,5,OC NETWORKS LIMITED
 48014,7,5,Albanian Hosting SH.P.K.
 5377,7,5,Marlink AS
 60388,7,5,"JSC ""Oil Transportation and Production Telecommunications"""
-37020,7,5,CELTEL DRC
 131314,7,5,CBC Tech International Limited
-61610,7,5,ELEA DATA CENTERS
+218239,7,5,AntiDDoS Networks LTD
 50187,7,5,BaikalWestCom Ltd
 7356,7,5,Sikla Tech Limited
 214432,7,4,"Zhilian Technology CO., LTD."
-51162,7,4,JSC Kazteleport - subsidiary of Halyk Bank of Kazakhstan
+932,7,4,XNNET LLC
+62246,7,4,WJY Limited
 133199,7,4,SonderCloud Limited
+9678,7,4,HostingInside LTD
 28118,7,4,ALTICE DOMINICANA S.A.
-47536,7,4,PathConnect GmbH
+42295,7,4,TBISS Ltd
 3132,7,4,Red Cientifica Peruana
-218239,7,4,AntiDDoS Networks LTD
-7162,7,3,Scala Data Centers / UNIVERSO ONLINE S/A
-53153,7,3,CINTE TELECOM COMERCIO E SERVICOS LTDA
+37020,7,4,CELTEL DRC
+60503,7,4,FNX Tecnologia LTDA
 51580,7,3,TIMENET SPA
 24811,7,3,Joint Stock Company Kuzbassenergosviaz
 48940,7,3,Link Ltd.
 5607,7,3,Sky UK
-263262,7,3,MOV TELECOM LTDA
+47536,7,3,PathConnect GmbH
 218569,7,3,Viktor Nesmeianov
-51790,7,3,"SIEL, d.o.o."
 132372,7,3,GB Network Solutions Sdn. Bhd.
 8895,7,3,King Abdul Aziz City for Science and Technology
+201398,7,3,Guwin Universal Services LLC
 213513,7,3,Computle Limited
 267056,7,3,EVEREST RIDGE DO BRASIL LTDA
+214693,7,2,Fusiora OU
 35908,7,2,Krypt Technologies
+60051,7,2,Earthlink Telecommunications Equipment Trading & Services DMCC
+36868,7,2,Rogers Capital Technology Services Ltd
 61317,7,2,Hivelocity LLC
-215899,7,2,Justas Gudynas
 213306,7,2,Comtrade System Integration doo Belgrade Serbia
 139952,7,2,PT Trisari Data Indonusa
 131219,7,2,Indosat Singapore Pte. Ltd.
+53153,7,2,CINTE TELECOM COMERCIO E SERVICOS LTDA
+272836,7,2,CALA SERVICIOS INTEGRALES E.I.R.L.
 205103,7,2,Telegraph42 Management GmbH
 272004,7,2,EGP COMUNICACIONES S.A.C
 39832,7,2,Opera Norway AS
+18723,7,2,Seagate Technology LLC
+263262,7,2,MOV TELECOM LTDA
 216334,7,2,New Hosting Technologies LLC
+33771,7,2,Safaricom Limited
 7522,7,2,"STNet, Incorporated"
 62313,7,2,Proact IT UK Limited
 211619,7,2,MAXKO d.o.o.
@@ -974,44 +984,46 @@ asn,count,cone,name
 35526,7,2,Smart Technology LLC
 43045,7,2,Svyaz-Holding Ltd.
 28469,7,2,AT&T COMUNICACIONES DIGITALES S DE RL
+15447,7,2,CM.com N.V.
 52091,7,2,Level-MSK Ltd.
 50313,7,2,TESLATEL LLC
 53334,7,2,"Total Uptime Technologies, LLC"
-36868,7,1,Rogers Capital Technology Services Ltd
+138866,7,1,PT Mitra Media Data
 13750,7,1,"Transaction Network Services, Inc."
+49675,7,1,SKB Kontur Production JSC
 44056,7,1,Trytek LLC
+219451,7,1,Justin Brugmann
 152848,7,1,asdf.hk
+30417,7,1,BTIG LLC
 31059,7,1,"SIA ""AVELACOM"""
 265605,7,1,VELOCOM SA DE CV
 206383,7,1,VOXLAN LTD.
 53205,7,1,IBSOL TELECOM LTDA
 16740,7,1,DOXX.NET CORPORATION
-24151,7,1,China Internet Network Infomation Center
+197817,7,1,Nyco Cloud Network LLC
 200000,7,1,Hosting Ukraine LTD
 196938,7,1,Krastelecom Ltd
 20648,7,1,TMN SA
 22717,7,1,Halliburton Company
 14522,7,1,SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC)
 48096,7,1,Enterprise Cloud Ltd.
+62715,7,1,CrashPlan
 11878,7,1,"tzulo, inc."
 45815,7,1,ESDS Software Solution Limited.
 215760,7,1,Adam Grazioli
 34352,7,1,MSN Telecom LLC
-216129,7,1,SEBEK sp. z o.o
 35793,7,1,Acronis International GmbH
 133929,7,1,"TWOWIN CO., LIMITED"
 57174,7,1,Nets and Services JCS
 53243,7,1,Brasil Site Informatica LTDA
 39087,7,1,P.A.K.T LLC
-263427,7,1,Grupo BitNet
 207713,7,1,GLOBAL INTERNET SOLUTIONS LLC
+38165,7,1,PT Ambhara Duta Shanti
 17088,7,1,"Currenex, Inc."
-210578,7,1,Niels Groenewegen trading as NeNet
 135300,7,1,"Myanmar Broadband Telecom Co., Ltd"
-213799,7,1,CONHOST BILGI TEKNOLOJILERI VERI MERKEZI HIZMETLERI VE DANISMANLIK LIMITED SIRKETI
+47211,7,1,OOO Kolpinskie Internet-Seti
 203410,7,1,COLOBIX LTD
 45187,7,1,Rackspace IT Hosting AS IT Hosting Provider Hong Kong
-270260,7,0,M.M.P. PROVEDOR DE ACESSO A INTERNET LTDA
 202498,7,0,T-Bank (Mobile)
 17644,7,0,ZORN TECHNOLOGIES
 49813,7,0,Innova Solutions FZ LLC
@@ -1022,42 +1034,45 @@ asn,count,cone,name
 19054,7,0,Nath Network & Telecom Inc
 263420,7,0,ACX TELECOM LTDA.
 35350,7,0,UCB Pharma S.A.
+212483,7,0,Junxia Li
 11608,7,0,Accretive Networks
 268941,7,0,PAGSEGURO INTERNET S.A.
 211273,7,0,Cloud Software - FZCO
 2639,7,0,ZOHO
 19886,7,0,"Bank of America, National Association"
 262550,7,0,LUCAS NETWORK INFORMATICA LTDA ME
-16581,7,0,Deep Infra Inc.
+206766,7,0,Travchis LLC
 53571,7,0,PRECISION CASTPARTS CORP
 201217,7,0,RADISHCLOUD TECHNOLOGY LLC
 59116,7,0,AIG Technologies KK
-22616,7,0,"ZSCALER, INC."
+268910,7,0,AGIL COMERCIAL DO BRASIL INF. E COM. LTDA
+58096,7,0,Viter Evgeniy Vasilevich
+28500,7,0,Network Information Center México
 199669,7,0,Okay-Telecom Ltd.
 29888,7,0,Unum Group
 61189,7,0,Elkdata OU
 11245,7,0,The Goodyear Tire & Rubber Company
+268812,7,0,BATISTA E SANTOS LTDA
 393330,7,0,Circana LLC
 265855,7,0,LEGON TELECOMUNICACIONES SAS
 394646,7,0,"Eagle Eye Networks, Inc"
 40513,7,0,"Edge Technology Group, LLC"
 198167,7,0,Apptc.me s.r.o.
+267978,7,0,JOTA NET TELECOMUNICACOES LTDA - ME
 216138,7,0,SKYQUANTUM TELECOM LTD.
 201616,7,0,Theo Holroyd
 264863,7,0,New Help Telecomunicaçoes Ltda-Me
 4243,7,0,"Wells Fargo Bank, N.A."
 266169,7,0,BIXNET
-215248,7,0,Bastiaan Mathijs Brink
 200242,7,0,Ember Ana
+14043,7,0,"ScanSource, Inc."
 58411,7,0,Gateway Technology Development Limited
 59253,7,0,Leaseweb Singapore Pte. Ltd.
 54681,7,0,Lucy Rose
 3738,7,0,State Street Bank and Trust Company
 44493,7,0,Chelyabinsk-Signal LLC
 10747,7,0,"Epic Hosting, LLC"
-218822,7,0,Minhyeok Park
 16728,7,0,"Mattel, Inc."
-263302,7,0,TORPEDOLINK TELECOM
 11993,7,0,BANCO DO BRASIL S.A.
 22332,7,0,Western Digital Corporation
 19115,7,0,Charter Communications LLC
@@ -1065,28 +1080,26 @@ asn,count,cone,name
 45029,7,0,"Join-stock company ""Internet Exchange""MSK-IX"""
 28492,7,0,Valores Corporativos Softtek S.A. de C.V.
 22787,7,0,"ARRIS Technology, Inc."
+219421,7,0,Jonatan Miarecki
 56201,7,0,"Zoho Corporation Pvt. Ltd,"
 10615,7,0,UBS AG
 18602,7,0,"Paul, Weiss, Rifkind, Wharton & Garrison LLP"
-399647,7,0,Rumble USA Inc.
 210352,7,0,Yijia Xu
 17210,7,0,"Everywhere Wireless, LLC"
 131386,7,0,Long Van System Solution JSC
 14956,7,0,RouterHosting LLC
-206980,7,0,AntiDDoS Solutions LLC
-267157,7,0,Provedor Ls Net
 401319,7,0,TensorWave Inc.
 398699,7,0,Cisco Systems Inc
 198408,7,0,E-Mouse Karol Urbanowicz
-328126,7,0,Orange Tunisie
+205848,7,0,Dominik Pohl
 28238,7,0,Sator Engenharia Ltda.
 26178,7,0,AtkinsRealis
-22103,7,0,"Nextiva, Inc."
 34624,7,0,Megaspace Internet Services GmbH
 32319,7,0,"Marqeta, Inc."
 42612,7,0,DinaHosting S.L.
 269107,7,0,WebNet
 60142,7,0,NXP Semiconductors Netherlands B.V.
+268490,7,0,A.I.P. INTERNET
 23028,7,0,Team Cymru Inc.
 58084,7,0,Newcontact ltd.
 269586,7,0,ARENNA FIBRA TELECOM
@@ -1100,39 +1113,44 @@ asn,count,cone,name
 214155,7,0,Saily Inc.
 22423,7,0,Altima Telecom
 7867,7,0,TECH DATA CORPORATION
-270596,7,0,Mood Provedor
 141995,7,0,Contabo Asia Private Limited
 202617,7,0,Kering Eyewear S.p.A.
 52533,7,0,TRADITIO COMPANHIA DE SEGUROS
-13628,7,0,AMERISOURCEBERGEN
+402654,7,0,LHS Networks
 136975,7,0,Global Technology
 211381,7,0,Podaon SIA
 202736,7,0,WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD.
 142002,7,0,Scloud Pte Ltd
+202335,7,0,Zhanrui Tian
+268080,7,0,JMA PROVEDOR DE INTERNET LTDA - ME
 6253,7,0,The Prudential Insurance Company of America
 132139,7,0,VECLOUD LIMITED
+7489,7,0,HostUS
 62167,7,0,Tismi BV
 2594,7,0,CSI Piemonte
 62566,7,0,Starbucks Coffee Company
-204889,7,0,Online Business Technologies Ltd.
-50427,7,0,Orion Telecom LLC
 29588,7,0,Ivstar Ltd
 268824,7,0,CONNECTMAX TELECOM
 1294,7,0,NTT DATA Services Holdings Corporation
 266364,7,0,RABELO FLORES SERVIÇOS DE MULTIMIDIA EIRELI-IGBWEB
 13729,7,0,Fidessa Corporation
-263947,7,0,VirtualSpace Telecom
 28498,7,0,Network Information Center México
+28852,7,0,"Aeris Communications, INC."
+270631,7,0,Totvs S.A.
 400342,7,0,EDGENAT CLOUD
+271353,7,0,JJ PowerNet
+39753,7,0,Kai Liu
 25934,7,0,"Syniverse Technologies, LLC"
 8069,7,0,Microsoft Corporation
 57169,7,0,EDIS GmbH
 53712,7,0,Wellington Management Company LLP
 271418,7,0,freynet telecom
+214238,7,0,HOST TELECOM LTD
+216129,7,0,SEBEK sp. z o.o
 201341,7,0,"trafficforce, UAB"
-218215,7,0,Artem Zinoviev
 53943,7,0,Paylocity Corporation
 10411,7,0,Environmental Systems Research Institute
+24109,7,0,WNS Global Services
 57573,7,0,"JSC ""Greenatom"""
 212994,7,0,MEDIA INVESTCOM LLC
 397353,7,0,Teledyne Technologies Incorporated
@@ -1146,7 +1164,10 @@ asn,count,cone,name
 2559,7,0,VISA INTERNATIONAL SERVICE ASSOCIATION
 30082,7,0,QS1 Data Systems
 52864,7,0,Fillnet Com. e Ser. LTDA
+267481,7,0,TUDONLINE SERVICOS E COMERCIO LTDA ME
 30303,7,0,"Ooma, Inc."
+10584,7,0,"TradeWeb, LLC"
+219378,7,0,ZHANG XIYUAN
 263343,7,0,PC2 TELECOM
 28075,7,0,ARLINK S.A.
 24381,7,0,BGP.Exchange
@@ -1154,17 +1175,17 @@ asn,count,cone,name
 57843,7,0,GK INTERLOGICA LLC
 206300,7,0,YUNYOO LTD
 55966,7,0,Post Savings Bank of China
+210578,7,0,Niels Groenewegen trading as NeNet
+61228,7,0,BGP NETWORKS LLC
 40410,7,0,FRIT 
-198622,7,0,Adform A/S
 327885,7,0,Viettel Tanzania PLC
 6250,7,0,"NeoNova Network Services, LLC"
 204805,7,0,Voiped Wholesale BV
-16920,7,0,"Wind River Systems, Inc."
 34164,7,0,Akamai International B.V.
 27016,7,0,United States Nuclear Regulatory Commission
+266641,7,0,Lavrasnet Servicos de Provedor de Internet Ltda
 11857,7,0,"Money Services, Inc."
 52548,7,0,tc conecta serviços de telecomunicações e provedor
-136093,7,0,PT Mitra Lintas Multimedia
 41135,7,0,Voxbone SA
 215191,7,0,Dong-Han Yang
 52903,7,0,Sglinknet Telecomunicacoes Ltda-ME
@@ -1180,179 +1201,173 @@ asn,count,cone,name
 199742,7,0,Akenai Products LTD
 26704,7,0,Open Text Corporation
 269704,7,0,GL FIBRA
-16931,7,0,"Global Payments, Inc."
 45079,7,0,GDS CHANGAN SERVICES Ltd.
 394265,7,0,Box.com
 31499,7,0,Ekaterinburg-2000 LLC
 40170,7,0,"Intermetro Communications, Inc."
 64294,7,0,Panasonic Avionics Corporation
-202396,7,0,Zeng Yukai
-200690,7,0,Junxiao Shi
+40776,7,0,TaoNet
 47168,7,0,"LLC ""Lenvendo-Soft"""
 52773,7,0,INTERMICRO INFORMATICA DE ITAPERUNA LTDA
 141109,7,0,PT Omni Cloud Indonesia
 7246,7,0,Bristol-Myers Squibb Company
 16751,7,0,Open Text Corporation
 55402,7,0,PNB Financial Center
-272426,7,0,INTERMAX SERVICOS DE COMUNICACAO LTDA
 270309,7,0,TURBONET - Provedor de Acesso a Internet
 20756,7,0,NAMESHIELD SAS
 216452,7,0,Edvin Basil Samuval
 22687,7,0,L3 NETWORKS INC
-52603,7,0,Supply Net Serviços Ltda - ME
-396856,7,0,"Sharon Networks, LLC"
 49223,7,0,EVEREST TV AND RADIO COMPANY LLC
 196674,7,0,Speedflow Communications Ltd
+206540,7,0,BEANSUMMERHOST NEXTGEN SHED HOSTING SOLUTIONS LLC
+271466,7,0,UC Telecom Ltda
 54363,7,0,Baker Hughes Holdings LLC
 30614,7,0,"Dell, Inc."
 17060,7,0,NBCUniversal
-24482,6,67664,SG.GS
-50673,6,23294,Serverius Holding B.V.
-38001,6,6033,NewMedia Express Pte. Ltd.
-20764,6,5685,CJSC RASCOM
-58057,6,5021,Securebit AG
-9930,6,1852,TIME dotCom Bhd
-50629,6,1403,LWLcom GmbH
-13786,6,942,"Seaborn (Seabras USA, LLC)"
-37468,6,934,Angola Cables
-212895,6,592,Johannes Ernst
-9583,6,531,Sify Limited
-61568,6,528,ALOO TELECOM - FSF TECNOLOGIA SA
-138840,6,430,PT Parsaoran Global Datatrans
-10075,6,413,Fiber@Home Global Limited
+50673,6,24862,Serverius Holding B.V.
+38001,6,6095,NewMedia Express Pte. Ltd.
+20764,6,5594,CJSC RASCOM
+13786,6,950,"Seaborn (Seabras USA, LLC)"
+37468,6,933,Angola Cables
+9583,6,604,Sify Limited
+61568,6,529,ALOO TELECOM - FSF TECNOLOGIA SA
+10075,6,424,Fiber@Home Global Limited
+138840,6,370,PT Parsaoran Global Datatrans
+34984,6,365,Superonline Iletisim Hizmetleri A.S.
+24785,6,324,Joint Transit (Broadband Hosting B.V.)
 812,6,306,Rogers Communications Canada Inc.
-24785,6,303,Joint Transit (Broadband Hosting B.V.)
-62081,6,277,Stowarzyszenie e-Poludnie
-2516,6,264,KDDI Corporation
-8717,6,204,A1 Bulgaria EAD
-11664,6,203,Techtel LMDS Comunicaciones Interactivas S.A.
-28598,6,187,MOB
-8881,6,184,1&1 Versatel GmbH
-137366,6,176,PT iForte Solusi Infotek
-1680,6,166,Cellcom Fixed Line Communication L.P
-21574,6,126,Century Telecom Ltda
-28126,6,124,BRISANET SERVICOS DE TELECOMUNICACOES S.A
-17378,6,122,"TierPoint, LLC"
-17408,6,115,AboveNet Communications Taiwan
-199599,6,115,"Telecom-Birzha, LLC"
-28343,6,114,Unifique Telecomunicações SA
+62081,6,276,Stowarzyszenie e-Poludnie
+2516,6,266,KDDI Corporation
+971,6,232,PureVoltage Hosting Inc.
+50629,6,217,LWLcom GmbH
+8881,6,206,1&1 Versatel GmbH
+8717,6,206,A1 Bulgaria EAD
+11664,6,202,Techtel LMDS Comunicaciones Interactivas S.A.
+52573,6,193,Une Telecom Ltda
+150178,6,193,EXABYTE LTD
+32098,6,190,Flō Networks (Transtelco Inc.)
+133095,6,185,PT Pusat Fiber Indonesia
+28598,6,181,MOB
+137366,6,178,PT iForte Solusi Infotek
+1680,6,169,Cellcom Fixed Line Communication L.P
+17378,6,123,"TierPoint, LLC"
+199599,6,116,"Telecom-Birzha, LLC"
 31287,6,112,IPACCT CABLE Ltd
-15557,6,95,SFR SA
-35168,6,95,TNS-Plus LLP
-44306,6,93,OMONIA d.o.o.
-17433,6,89,Hytron Network Services Limited
-40676,6,89,Psychz Networks
+17433,6,110,Hytron Network Services Limited
+28343,6,110,Unifique Telecomunicações SA
+33763,6,105,Paratus Telecommunications Limited
+15557,6,94,SFR SA
+40676,6,91,Psychz Networks
 44600,6,86,"""GIGATRANS UKRAINE"", LLC"
-8452,6,81,Telecom Egypt
+8452,6,84,Telecom Egypt
 35753,6,79,Etihad Salam Telecom CJSC
-262589,6,65,SAMM (Internexa)
-149765,6,61,Coronet Corporation Limited
+44306,6,73,OMONIA d.o.o.
+262589,6,64,SAMM (Internexa)
+262761,6,63,Sinal Br Telecom Ltda
 13194,6,59,"UAB ""Bite Lietuva"""
 15994,6,58,A1 Hrvatska d.o.o.
+149765,6,57,Coronet Corporation Limited
+14868,6,56,Ligga Telecomunicações S.A.
 197068,6,56,High Load Lab (Qrator)
-14868,6,55,Ligga Telecomunicações S.A.
-4780,6,52,Digital United Inc.
 11232,6,51,Midcontinent Communications
-49981,6,50,WorldStream B.V.
-8926,6,49,Moldtelecom SA
 43727,6,48,JSC KVANT-TELEKOM
-23688,6,47,Link3 Technologies Ltd.
+8926,6,47,Moldtelecom SA
 13576,6,47,SDN Communications
+23688,6,46,Link3 Technologies Ltd.
+138997,6,44,Eons Data Communications Limited
 5713,6,44,Telkom SA Ltd.
-3204,6,44,xTom OU
-7342,6,42,VeriSign Infrastructure & Operations
-27947,6,39,Telconet S.A
-28189,6,38,NOVVACORE
+9457,6,40,DREAMLINE CO.
+27947,6,38,Telconet S.A
 10010,6,38,TOKAI Communications Corporation
-28202,6,38,Master Internet
 81,6,37,MCNC
+28189,6,36,NOVVACORE
+50581,6,36,Ukrainian Telecommunication Group LLC
 21559,6,35,OSNET
 21013,6,35,eww ag
 12213,6,34,Centersquare
+6057,6,33,Administracion Nacional de Telecomunicaciones
 51847,6,33,Nearoute Limited
 29278,6,32,Rackhost Zrt.
+40850,6,32,UPIX NETWORKS INTERNATIONAL LLC
 8470,6,31,JSC Macomnet
-24088,6,29,Hanoi Telecom Joint Stock Company - HCMC Branch
 133524,6,29,"Global Technology Co., Ltd."
-21473,6,26,PFALZKOM GmbH
+21473,6,27,PFALZKOM GmbH
+265290,6,26,Uplink Telecom
 38203,6,25,ADN Telecom Ltd.
 7311,6,25,Frontier Networks Inc
-199081,6,25,Lancom Ltd.
-41039,6,23,"Timer, LLC"
+8309,6,24,SIPARTECH SAS
+199081,6,24,Lancom Ltd.
+4618,6,23,Internet Thailand Company Limited
 48347,6,22,JSC Mediasoft ekspert
-29670,6,22,"Individual Network Berlin (""IN-Berlin"") e.V."
-51964,6,22,ORANGE BUSINESS SERVICES U.S. Inc.
-4849,6,22,S3 Company Ltd
-4618,6,22,Internet Thailand Company Limited
+41039,6,22,"Timer, LLC"
+49304,6,22,SAKURA LINK LIMITED
 17625,6,22,BlazeNet's Network
 32425,6,22,Pixel Factory
 6846,6,21,"Joint Ukrainan-German Enterprise ""INFOCOM"" LLC"
-21277,6,21,Allay Nawroz Telecom Company for Communication/Ltd.
-49304,6,21,SAKURA LINK LIMITED
-55329,6,21,Telcotech Ltd.
-265290,6,21,Uplink Telecom
-8309,6,20,SIPARTECH SAS
+51964,6,21,ORANGE BUSINESS SERVICES U.S. Inc.
 8368,6,20,Dstny BE N.V.
 29614,6,20,TELECEL GHANA AS INTERNATIONAL TRANSIT
 7693,6,19,KSC Commercial Internet Co. Ltd.
 37035,6,19,MIC TANZANIA LTD
-61758,6,19,TOP NET SERVIÇOS LTDA
+55329,6,19,Telcotech Ltd.
+24342,6,19,BRACNet Limited
+8888,6,18,xTom Pty Ltd
 57,6,17,Northern Lights GigaPoP
-47122,6,17,CYBERFIRST LLC
 31430,6,17,OOO Suntel
 5078,6,17,OneNet
 14754,6,17,Claro Guatemala (Telgua)
-49434,6,16,FBW NETWORKS SAS
+61758,6,17,TOP NET SERVIÇOS LTDA
+4849,6,16,S3 Company Ltd
 16504,6,15,Granite Telecommunications LLC
-150706,6,15,"Hong Kong Zhengxing Technology Co., Ltd."
-9886,6,15,CTCSCI TECH LIMITED
-8544,6,15,Primetel PLC
+132602,6,15,Bangladesh Submarine Cable Company Limited (BSCCL)
+401322,6,15,NetO Corp
+200010,6,15,Olfe Veri Merkezi Anonim Sirketi
 2386,6,14,"AT&T Enterprises, LLC"
-61599,6,14,EAI TELECOMUNICACOES LTDA
-132602,6,14,Bangladesh Submarine Cable Company Limited (BSCCL)
-37273,6,14,Bandwidth and Cloud Services Group Ltd
-401322,6,14,NetO Corp
 28968,6,14,"JSC ""Evrasia Telecom Ru"""
+49434,6,14,FBW NETWORKS SAS
 6400,6,13,Claro Dominican Republic
 45896,6,13,Mobifone Global JSC
+139831,6,13,DITO TELECOMMUNITY CORP.
 35614,6,13,Therecom Ltd
-61884,6,13,Ollá Telecom
 17469,6,13,Access Telecom (BD) Ltd.
 13768,6,13,Aptum Technologies
+48166,6,13,FORTEX CJSC
 30742,6,12,Bremen Briteline GmbH
-31034,6,12,Aruba S.p.A.
+262725,6,12,CONECT
 263237,6,12,PowerHost Telecom SPA
 400587,6,12,"Ryamer, LLC"
-9873,6,12,"Lao Telecom Communication, LTC"
+13119,6,12,"Zachodniopomorski Uniwersytet Technologiczny w Szczecinie, Akademickie Centrum Informatyki"
+200590,6,12,NLS Kazakhstan LLC
+28663,6,12,FLYS INTERATIVA LTDA
+61884,6,12,Ollá Telecom
 48399,6,11,Svyaz VSD LLC
-28890,6,11,INSYS LLC
-200590,6,11,NLS Kazakhstan LLC
+58955,6,11,"Bangmod Enterprise Co., Ltd."
+263928,6,10,JBMNET TELECOM
+203201,6,10,INFRASTRUCTURE ITALIA COLO S.R.L.
 262427,6,10,Invista Net Provedor de Acesso Ltda
-58955,6,10,"Bangmod Enterprise Co., Ltd."
-37447,6,10,ORANGE RDC
-48728,6,10,Vodafone Qatar P.Q.S.C
+28890,6,10,INSYS LLC
+43994,6,10,SMARTNET TOO
+45804,6,10,MEGHBELA BROADBAND
+9873,6,10,"Lao Telecom Communication, LTC"
 14103,6,10,ACD.net
-48166,6,10,FORTEX CJSC
-203201,6,9,INFRASTRUCTURE ITALIA COLO S.R.L.
 15493,6,9,"""Russian company"" LLC"
 4226,6,9,Sumofiber
-45804,6,9,MEGHBELA BROADBAND
-28605,6,9,Defferrari Informatica Ltda.
+214675,6,9,Hidenori Matsuo
+37447,6,9,ORANGE RDC
+132876,6,9,Symphony Communication (Thailand) PCL.
 19366,6,9,Fibertown Data Centers
 37153,6,9,Xneelo (Pty) Ltd
 203329,6,8,NTT Global Data Centers EMEA GmbH
 48635,6,8,CLDIN B.V.
-18046,6,8,DongFong Technology Co. Ltd.
+48266,6,8,Catixs Ltd
 141126,6,8,PT Cubiespot Pilar Data Nusantara
 50049,6,8,RedSwitches
-132876,6,8,Symphony Communication (Thailand) PCL.
+267470,6,8,CX Pro
+28605,6,8,Defferrari Informatica Ltda.
 211526,6,8,Darjavna Agencia za Elektronno Upravlenie
 15699,6,7,"Adam EcoTech, S.A"
-59589,6,7,LLC KA-2
-8540,6,7,AMA netwoRX GmbH
 47957,6,7,Worldline IGSA SA
 38880,6,7,Micron21 Datacentre Pty Ltd
-266438,6,7,GNS FIBRA
 1002,6,7,Bytefilter LLC
 56382,6,7,vServer.site LTD
 209030,6,7,AO Kaspersky Lab
@@ -1362,71 +1377,70 @@ asn,count,cone,name
 37619,6,6,Broadband Systems Corporation
 35196,6,6,"FIRST SERVER, SOCIEDAD LIMITADA"
 18914,6,6,ETS TELECOM
+266438,6,6,GNS FIBRA
+26496,6,6,"GoDaddy.com, LLC"
 50867,6,6,HOSTKEY B.V.
-52780,6,6,MAP Piumhi Ltda - ME
 47478,6,6,MSTN CJSC
-140481,6,6,PT Tonggak Teknologi Netikom
 18530,6,6,"Isomedia, Inc."
+42910,6,6,PremierDC Veri Merkezi Anonim Sirketi
 60280,6,6,National Traffic Exchange Center (Belarus)
 56308,6,6,Telekomunikasi Indonesia International Pte. Ltd.
 149522,6,6,"OneCubit Co., Ltd."
 39521,6,5,TNGNET B.V.
 6660,6,5,Vodafone Enterprise Equipment Limited
-28773,6,5,Global Technologies of Ukraine LLC
+207529,6,5,NYANLOLI LTD
+59589,6,5,LLC KA-2
+8540,6,5,AMA netwoRX GmbH
 58291,6,5,ColoCenter b.v.
-211358,6,5,Patrizio Palumbo
 6823,6,5,3C1B Telekomunikasyon ve Internet Hiz. San. ve Tic. A.S.
 206446,6,5,Cloud Lease Ltd
 50254,6,5,Sky Engineering LLC
-37088,6,4,VDT COMMUNICATIONS LIMITED
 50010,6,4,Omani Qatari Telecommunication Company SAOC
 57717,6,4,FiberXpress BV
-151338,6,4,PoloNetwork Limited
-9678,6,4,HostingInside LTD
+51162,6,4,JSC Kazteleport - subsidiary of Halyk Bank of Kazakhstan
 7131,6,4,PTI Pacifica Inc.
+28773,6,4,Global Technologies of Ukraine LLC
+211358,6,4,Patrizio Palumbo
 135097,6,4,LUOGELANG (FRANCE) LIMITED
 37480,6,4,Cobranet Limited
-265335,6,4,PLANETA NET TELECOM
+63989,6,4,DE-CORP
 23884,6,4,Proen Corp Public Company Limited.
-266475,6,4,Sem Fronteiras
 208349,6,4,O2 Cloud LLC
 21766,6,4,"BEN LOMAND RURAL TELEPHONE COOPERATIVE, INC."
 52705,6,4,FRANET TELECOM
-63018,6,4,Dedicated.com
-60503,6,4,FNX Tecnologia LTDA
 55309,6,4,Minh Tu Telecom Limited Company
-263097,6,4,BRAVA INTERNET
 58821,6,4,PT Lintas Jaringan Nusantara
 205460,6,3,LLC Svyaz Invest
-263928,6,3,JBMNET TELECOM
 59238,6,3,"Innovative Extremist Co., Ltd."
-207529,6,3,NYANLOLI LTD
+7162,6,3,Scala Data Centers / UNIVERSO ONLINE S/A
+151338,6,3,PoloNetwork Limited
 29182,6,3,JSC IOT
 18260,6,3,"EHIME CATV CO.,LTD."
-150142,6,3,Wolast Technologies
 399077,6,3,Tcloudnet
-4,6,3,University of Southern California
+22995,6,3,Xplore Inc.
+265335,6,3,PLANETA NET TELECOM
+51790,6,3,"SIEL, d.o.o."
 37684,6,3,Angani Limited
 263457,6,3,Alpinet Informática Ltda
 39279,6,3,Information Technology and Cyber Security Service
 53038,6,3,IDC19 - WDI SOLUCOES EM TEC INFORMACAO LTDA
 18978,6,3,Enzu Inc
+263097,6,3,BRAVA INTERNET
 31029,6,2,M-REAL NET Ltd.
 29680,6,2,Gamma Operadora de Comunicaciones S.A.
-267788,6,2,IP TECHNOLOGIES S.A.S.
-60051,6,2,Earthlink Telecommunications Equipment Trading & Services DMCC
 135834,6,2,Multicraft Digital Technologies Private Limited
 61094,6,2,CRATIS d.o.o.
 213452,6,2,PIO LLC
-25181,6,2,Sony Europe B.V.
+25181,6,2,Sony Europe Limited
 215703,6,2,FREAKHOSTING LTD
-56286,6,2,IX Telecom
-272836,6,2,CALA SERVICIOS INTEGRALES E.I.R.L.
+397301,6,2,"Thrive Broadband, LLC"
+202520,6,2,SkyPass Solutions Sp. z o.o.
 56701,6,2,"LLC ""AVANTA TELECOM"""
 5662,6,2,Warner Bros. Discovery
+50763,6,2,Robert McKay
 207249,6,2,Icard Services EAD
-35100,6,2,Patrik Lagerman
 5539,6,2,SpaceNet GmbH
+60326,6,2,0xDEADBEEF LTD
 264010,6,2,Polli Telecom
 212567,6,2,Freie Netze Muenchen e.V.
 50469,6,2,Peer Kohlstetter trading as Hessenkom GmbH & Co. KG
@@ -1437,90 +1451,82 @@ asn,count,cone,name
 39156,6,2,First Telecom Ltd
 56864,6,2,Xeon LLC
 23487,6,2,CONECEL
+46997,6,2,Black Mesa Corporation
 23428,6,2,ServerForge LLC
 262978,6,2,Centro de Tecnologia Armazem Datacenter Ltda.
 37722,6,2,Kaldera Ltd
 136841,6,2,PT Mitra Telemedia Manunggal
+33480,6,2,Web Werks
 25220,6,2,equada network GmbH
 11888,6,2,"Television Internacional, S.A. de C.V."
 50472,6,2,Chaos Computer Club e.V.
 9729,6,2,iAdvantage Limited
 39647,6,2,Enreach Netherlands B.V.
-138866,6,1,PT Mitra Media Data
 4773,6,1,M1 Limited
 200651,6,1,FlokiNET ehf
-8241,6,1,Nets and Services JCS
 33549,6,1,Whipcord Edge Data Centers Inc.
-213641,6,1,Pascal Van der Poel
 206216,6,1,Advin Services LLC
 25374,6,1,ESCOM Ltd. - Haskovo
 46824,6,1,NameCrane LLC
-219451,6,1,Justin Brugmann
 38278,6,1,Orient Telecoms Sdn. Bhd
-44354,6,1,BROCK VOJKOVIC
 200736,6,1,MEDIANET INVEST AE
 139750,6,1,IDCServices.net Inc
-397301,6,1,"Thrive Broadband, LLC"
-59711,6,1,HZ Hosting Ltd
-50763,6,1,Robert McKay
 35032,6,1,"LLC SIP ""NIS"""
+37294,6,1,TELEKOM NETWORKS MALAWI LTD
 21965,6,1,Highmark Inc
 43545,6,1,Datum Datacentres Limited
 47388,6,1,Dante International SA
-216382,6,1,Layer Marketing Services LLC
-21412,6,1,"UAB ""Cgates"""
 199805,6,1,UGO LLC
 62217,6,1,Vinters IT Ltd
 59371,6,1,Dimension Network & Communication Limited
 262687,6,1,Screen Saver Informática LTDA
+24151,6,1,China Internet Network Infomation Center
 22611,6,1,"InMotion Hosting, Inc."
 213291,6,1,Nebius B.V.
 41714,6,1,SPOT-NET LTD
 58065,6,1,Orion Network Limited
 132337,6,1,Axclusive
-62715,6,1,CrashPlan
+271482,6,1,Mega Telecom Ltda
 205495,6,1,"OOO ""L-Telecom"""
 201401,6,1,NewVM B.V.
 154324,6,1,AltusCloud Pte. Ltd.
 399220,6,1,"Finger Lakes Communications Group, Inc"
+49040,6,1,K and G UNISAT -TV LLC
 43133,6,1,Cosmonova Broadcast LLC
 6984,6,1,Verizon Business
 53850,6,1,"GorillaServers, Inc."
 963,6,1,N963 PTE. LTD.
-38165,6,1,PT Ambhara Duta Shanti
+263427,6,1,Grupo BitNet
 58580,6,1,Fastrack Technology
-328840,6,1,ST DIGITAL
 19133,6,1,Bird Hosting Inc.
 9680,6,1,HiNet Service Center in U.S.A
 6694,6,1,"Association of financial market participants ""Nonprofit Partnership for the Development of Financial Market RTS"""
 269144,6,1,Canaã Fibra Telecom
 133504,6,1,PAOCLOUD
-47211,6,1,OOO Kolpinskie Internet-Seti
 210079,6,1,EuroByte LLC
 42893,6,1,Home Internet Ltd
 198610,6,1,Beget LLC
 139648,6,1,PacketStream Korea
+31490,6,1,NetIX Communications JSC
 206924,6,1,Ben Cartwright-Cox
 27176,6,1,DataWagon LLC
-61708,6,1,INFOCAT INFORMÁTICA LTDA
 21367,6,1,TrunkMobile JSC
 16406,6,0,"Intermedia.net, Inc."
 3653,6,0,House of Ben Avraham LLC
 43740,6,0,Secure Telecommunication LLC
 136523,6,0,"COLODEE DIGITAL NETWORK CO.,LTD."
+270260,6,0,M.M.P. PROVEDOR DE ACESSO A INTERNET LTDA
 219443,6,0,Ints Danebergs
 48305,6,0,Noraina Ltd
 39944,6,0,Telecom North America Inc.
 25687,6,0,"KVH INDUSTRIES,INC."
 28640,6,0,VIPWay Telecomunicações Ltda
 10991,6,0,"CAPGEMINI AMERICA, INC."
-31451,6,0,Thomas King
 20464,6,0,HP Inc.
 5774,6,0,United States Postal Service
 25627,6,0,Business Telecommunications Services Inc
 36306,6,0,Stanford Hospital and Clinics
 270282,6,0,SIMONE BARBOSA DO NASCIMENTO SOUZA COMUNICAÇÃO
-199183,6,0,Arjen Olaf Essink
 19881,6,0,Valley Telecommunications Company
 28753,6,0,Leaseweb Deutschland GmbH
 40551,6,0,"Activision Publishing, Inc."
@@ -1528,7 +1534,6 @@ asn,count,cone,name
 59451,6,0,Al-Bank Al-Arabi PLC. CO.
 263676,6,0,NetMG Informática Ltda.
 271608,6,0,plus internet telecom
-212483,6,0,Junxia Li
 27011,6,0,XM Satellite Radio
 61455,6,0,LACTLD - LATIN AMERICAN AND CARIBBEAN TLD ASSOCIATION
 42312,6,0,RTL Technology GmbH
@@ -1537,7 +1542,6 @@ asn,count,cone,name
 52793,6,0,Kelvyn Sat Comércio e telecomunicações Ltda
 210873,6,0,Hewlett Packard France S.A.S.
 28596,6,0,"B3 S.A. Brasil, Bolsa, Balcão"
-7524,6,0,"ITEC HANKYU HANSHIN CO.,LTD."
 268183,6,0,ATM SERVIÇOS EIRELE
 46313,6,0,Walmart Inc.
 214143,6,0,SKYDIGITAL TELECOM LTD
@@ -1546,14 +1550,15 @@ asn,count,cone,name
 271687,6,0,ICARUS NET LTDA
 16599,6,0,Bentley Systems
 132576,6,0,Worley Limited
+150447,6,0,Woofy Incorporated
 56006,6,0,"Shanghai Pudong Development Bank Co.,Ltd."
-63949,6,0,Akamai (Linode)
 203714,6,0,LLC Flex
 401215,6,0,MITCHELL PLASTICS
 59078,6,0,Yunify Technologies Inc.
 394957,6,0,"Zadara Storage, Inc."
 28110,6,0,NAVEGALO S.A.
 17802,6,0,Macquarie Bank
+16581,6,0,Deep Infra Inc.
 21595,6,0,Baxter Healthcare
 26277,6,0,ServerPoint.com
 19171,6,0,Stargate Connections Inc.
@@ -1562,25 +1567,28 @@ asn,count,cone,name
 834,6,0,IPXO LLC
 134039,6,0,Ibus Virtual Network Services Private Limited
 218750,6,0,Egor Belanov
+17290,6,0,"Austin Hadley, Sole Proprietorship"
 202917,6,0,Cigna HLA Technology Services Company Ltd
 393562,6,0,"Mobilitie, LLC"
+271673,6,0,ST NET TELECOM
 4917,6,0,AMDOCS Inc.
 52232,6,0,Telefonía Pública y Privada S.A.
+149704,6,0,PT Panglima Kamayo Media
 267500,6,0,DIGITAL LIFE
-58096,6,0,Viter Evgeniy Vasilevich
-28500,6,0,Network Information Center México
 205263,6,0,ABC arbitrage Asset Management SA
 264169,6,0,WNP INTERNET
 19254,6,0,"Koch Industries, Inc."
 270792,6,0,Link Net
 266613,6,0,COMMTEL TRANSMISSAO DE DADOS E INTERNET LTDA
+45867,6,0,Commonwealth Bank of Australia
 14297,6,0,"ACI Worldwide, Inc."
-268812,6,0,BATISTA E SANTOS LTDA
 35872,6,0,"FreedomPay, Inc."
 25694,6,0,Atomic Data LLC
+53736,6,0,Nutanix
 56443,6,0,IP WAY LLC
 63099,6,0,MADEALA TELECOM TECHNOLOGY INC
 13250,6,0,Backbone Solutions AG
+132335,6,0,Leapswitch Networks Pvt. Ltd.
 1780,6,0,Valmet Oyj
 202032,6,0,GOLINE SA
 212374,6,0,Virtuozzo International GmbH
@@ -1591,38 +1599,41 @@ asn,count,cone,name
 42600,6,0,Global Message Services Ukraine LLC
 271005,6,0,Byte Telecom
 38186,6,0,"Forewin Telecom Group Limited, ISP at HK"
-267978,6,0,JOTA NET TELECOMUNICACOES LTDA - ME
-12217,6,0,"UNITED PARCEL SERVICE, INC."
 262608,6,0,Vapt Solucoes Tecnologicas Ltda
 268817,6,0,Acelera Telecom
 10372,6,0,"Wells Fargo Bank, N.A."
 20203,6,0,First Financial Bank NA
+205019,6,0,G1SAT B.V.
+215248,6,0,Bastiaan Mathijs Brink
 51538,6,0,Lavrentyev Aleksandr Arkadievich
 19236,6,0,"Steelcase, Inc."
+209199,6,0,Cloud Unboxed Limited
 264059,6,0,D.V Comercio em Telecomunicacoes de Rede LTDA-ME
 41047,6,0,Bart Vrancken
 30320,6,0,"Kia America, Inc."
 263011,6,0,6P Telecom Ltda
-14043,6,0,"ScanSource, Inc."
-268081,6,0,CONNECT MARANHAO
 63410,6,0,PrivateSystems Networks
 203215,6,0,DATAGROUP Enterprise Services GmbH
 62958,6,0,ADT LLC
 396291,6,0,"NCH Healthcare System, Inc."
+327947,6,0,Kwame Nkrumah University of Science and Technology
 218605,6,0,Hamza Deniz Yilmaz
+19377,6,0,Cloud Carib Limited
 30060,6,0,Verisign Operations
 269108,6,0,SET BRASIL SERVIÇO DE TELECOMUNICAÇÕES LTDA
+218822,6,0,Minhyeok Park
 266082,6,0,PowerServ Internet
+17381,6,0,Williams-Sonoma
+263302,6,0,TORPEDOLINK TELECOM
 23959,6,0,Owl Limited
 965,6,0,Webhosting Holdings LLC
 262693,6,0,WCOM COM E SERV TELECOM LTDA
 34689,6,0,Castlegem SRL
 12167,6,0,LightWave Networks
+59711,6,0,HZ Hosting Ltd
 19380,6,0,"C.H. ROBINSON WORLDWIDE, INC."
 21509,6,0,"Apollo Management, L.P."
 52180,6,0,Nikolay Victorovich Kucheruk PE
-214022,6,0,Joseph Rawlings trading as Virtnet.bond
-54485,6,0,Philadelphia College of Osteopathic Medicine
 198539,6,0,Objedinennye Seti LLC
 54478,6,0,Fidelity National Financial Inc.
 53973,6,0,"Freepoint Commodities, LLC"
@@ -1630,39 +1641,42 @@ asn,count,cone,name
 151358,6,0,Finovy Pte. Ltd.
 201674,6,0,Wen ZhangYu
 41718,6,0,Vitrina TV LLC
-219421,6,0,Jonatan Miarecki
 55992,6,0,Beijing Qihu Technology Company Limited
+56923,6,0,Virtualfort OOO
 400494,6,0,Cirrascale Cloud Services LLC
 266196,6,0,BRASCOM SOLUCOES E TECNOLOGIA LTDA ME
 271616,6,0,CONEXÃO WEB - SOLUÇÕES EM REDES E TELECOMUNICAÇÕES
+399647,6,0,Rumble USA Inc.
 203483,6,0,"Garmin International, Inc."
 43832,6,0,"Join-stock company ""Internet Exchange""MSK-IX"""
 36776,6,0,Five9 Inc.
 11911,6,0,The Bank of New York Mellon Corporation
 50053,6,0,Anton Levin
-26459,6,0,"The Trade Desk, Inc."
 8739,6,0,ICDSoft Ltd.
 5537,6,0,"JSC ""RU-CENTER"""
 12,6,0,New York University
+267157,6,0,Provedor Ls Net
+266280,6,0,Saga Internet
 269030,6,0,TWSPEED TELECOM CENTRO NORTE
-266010,6,0,BOA VISTA NET SERVICOS DE COMUNICACAO LTDA
 22362,6,0,Global Tel*link Corporation
+328126,6,0,Orange Tunisie
 53779,6,0,Bomgar Corporation
 206715,6,0,UXHOST LTD
+21660,6,0,Baxalta Incorporated
+7721,6,0,Qin Cloud Networks
 210699,6,0,WEDEPLOY SAS
 267979,6,0,UP CABLE SERVIÇOS DE INTERNET LTDA
-211071,6,0,baha GmbH
+30109,6,0,Medallia Inc.
 214456,6,0,ServerSP LLC
+133712,6,0,Spectra Technologies India Private Limited
 6071,6,0,Unisys Corporation
 7138,6,0,"Encompass Digital Media, LLC"
 266065,6,0,VANGUARDA TELECOMUNICAÇÕES LTDA ME
 271068,6,0,Rede Free - Internet Wi-fi
 394749,6,0,"Equinix, Inc."
-268490,6,0,A.I.P. INTERNET
 15107,6,0,Grupo Financiero Bancomer
 22192,6,0,Pennsylvania State System of Higher Education
 270644,6,0,Lagoanet Telecomunicações
-213798,6,0,Jude Gabriel Powell
 52759,6,0,DB3 TELECOM
 14990,6,0,Avnet Inc.
 36819,6,0,MELALEUCA INC.
@@ -1679,8 +1693,8 @@ asn,count,cone,name
 13581,6,0,SHI International Corp.
 271018,6,0,Universal Net - Serviços de Comunicação Mult LTDA
 4862,6,0,Orange Business AS for Asia
-402654,6,0,LHS Networks
 6363,6,0,"Extreme Networks, Inc."
+268983,6,0,NAXOS TELECOM
 202051,6,0,NETGRID HOST LTD
 55967,6,0,"Beijing Baidu Netcom Science and Technology Co., Ltd."
 49920,6,0,FLOWBIRD SAS
@@ -1689,15 +1703,15 @@ asn,count,cone,name
 138699,6,0,TikTok Pte. Ltd.
 58385,6,0,PT Bank Syariah Mandiri
 14499,6,0,ALORICA INC
-13448,6,0,Forcepoint LLC
 39678,6,0,OOO ALL UP NET
+27281,6,0,Quantcast Corporation
 39561,6,0,"""Domain names registrar REG.RU"", Ltd"
 207986,6,0,LLC OZON BANK
 1,6,0,Unknown
-268080,6,0,JMA PROVEDOR DE INTERNET LTDA - ME
 3955,6,0,Compucom Systems
 201511,6,0,ScPA Starline LLC
 400138,6,0,"Databento, Inc."
+139327,6,0,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 262578,6,0,EASY EMBRANET SERVIÇOS DE COMUNICAÇÃO LTDA
 19701,6,0,Yodlee Inc.
 263109,6,0,Primus Solucoes em T.I. LTDA
@@ -1706,7 +1720,6 @@ asn,count,cone,name
 19936,6,0,Gordon Food Service
 53550,6,0,"NTT Cloud Communications US, Inc."
 398993,6,0,PEG TECH INC
-393731,6,0,Fusion Voice and Data Corp.
 209622,6,0,uPress Inc
 395029,6,0,STN Incorporated
 25111,6,0,Coloplast A/S
@@ -1715,24 +1728,23 @@ asn,count,cone,name
 263157,6,0,Tu Casa Inalambrica de Mexico
 45530,6,0,Agoda Company Pte. Ltd.
 196736,6,0,QUOTIX LTD
+263947,6,0,VirtualSpace Telecom
 18692,6,0,Neuberger Berman
 400110,6,0,Anuvu Operations LLC
 204463,6,0,Xin Zhao
 278,6,0,Universidad Nacional Autonoma de Mexico
-270631,6,0,Totvs S.A.
 14343,6,0,i2 Technologies Inc.
 267248,6,0,AIPEER TECNOLOGIA LTDA
 14579,6,0,"Edward D. Jones & Co., L.P."
-271353,6,0,JJ PowerNet
 219229,6,0,ImpCom International Ltd.
 138096,6,0,PT Informasi Nusantara Teknologi
-214238,6,0,HOST TELECOM LTD
+134909,6,0,THE SOUTH INDIAN BANK LTD
 22341,6,0,RTM - Rede de Telecomunicações para o Mercado Ltda
 393339,6,0,Consilio
 271049,6,0,Rede EXS Telecomunicações LTDA
 393891,6,0,Nutrien
 398549,6,0,Zero Attack Vector LLC
-264249,6,0,Lyra Network Telecomunicações LTDA
+218215,6,0,Artem Zinoviev
 214266,6,0,ZERODESK LTD
 18874,6,0,Vantor Parent Inc.
 53017,6,0,REDE NOVO TEMPO DE COMUNICAÇÃO
@@ -1742,12 +1754,14 @@ asn,count,cone,name
 214618,6,0,Hack The Box Single Member Private Company
 36180,6,0,Cisco IoT
 215212,6,0,Sander Jeurissen
-24109,6,0,WNS Global Services
 201705,6,0,Xinrun Li
 401988,6,0,5005 LLC
 17817,6,0,Concentrix Daksh Services India Private Limited
+207740,6,0,Youssef Hamed
 61776,6,0,Proserv / PROVEDOR DE ACESSO A INTERNET LTDA
 45806,6,0,Siam Commercial Bank
+264825,6,0,TELEALFACOM S.A.S.
+2484,6,0,AFNIC (Association Francaise pour le Nommage Internet en Cooperation)
 33717,6,0,HiNet (Chunghwa Telecom)
 18676,6,0,Avaya LLC
 267101,6,0,ACB Fibra
@@ -1755,6 +1769,7 @@ asn,count,cone,name
 32043,6,0,NeoFiber Communications inc.
 3917,6,0,Shell Information Technology International B.V.
 30030,6,0,Walmart Inc.
+270519,6,0,HILINK COMUNICAÇÕES
 27647,6,0,"Weebly, Inc."
 40526,6,0,"Gap, Inc. Direct"
 6364,6,0,"Atlantic.net, Inc."
@@ -1775,18 +1790,14 @@ asn,count,cone,name
 39798,6,0,MivoCloud SRL
 394984,6,0,"Fragomen, Del Rey, Bernsen & Loewy, LLP"
 216253,6,0,Interhive OU
-213169,6,0,Catixs Ltd
 53985,6,0,DODGE & COX
 59939,6,0,WIBO Baltic UAB
 132839,6,0,POWER LINE DATACENTER
 10982,6,0,"TiVo, Inc."
 16037,6,0,AB Tetra Pak
 6752,6,0,"ANDORRA TELECOM, S.A.U."
-267481,6,0,TUDONLINE SERVICOS E COMERCIO LTDA ME
 21217,6,0,Infrastructure Switzerland Colo Sarl
-270165,6,0,Servicios Best CTC S.A. de C.V.
 216047,6,0,INTECLOUD CDNK LTD
-10584,6,0,"TradeWeb, LLC"
 49941,6,0,Eurotux Informatica SA
 153913,6,0,Check Point Software Technologies India PVT LTD.
 31050,6,0,The Framestore Limited
@@ -1797,8 +1808,8 @@ asn,count,cone,name
 52016,6,0,JSC ADFACT
 329097,6,0,SI Futures (Pty) Ltd
 262194,6,0,Dese Technologies Argentina S.A.
-268085,6,0,Plusnetfoz Provedor de Internet Ltda -ME
 21639,6,0,Blue Cross Blue Shield Of Louisiana
+139216,6,0,Htroy Network Research Limited
 203346,6,0,Proper Support LLP
 5080,6,0,Aramco
 200879,6,0,John Carlo Olideles
@@ -1806,27 +1817,31 @@ asn,count,cone,name
 205369,6,0,LI YIRAN
 200478,6,0,Taboola.com ltd
 24477,6,0,"NetApp, Inc."
+42128,6,0,Horisen AG
 263539,6,0,NEW SYSTEM INTERNET
+210814,6,0,VUNIFY LTD
 8161,6,0,"Insight Direct USA, Inc."
 272022,6,0,ZAPPING SPA
 209347,6,0,FNorden e.V. - Freifunk Hannover
 31404,6,0,LYCATEL DISTRIBUTION UK LIMITED
-150289,6,0,Sun Yanzheng
 49825,6,0,Lantek LLC
+210108,6,0,Michal Polaszek trading as FIRMA KOMPUTEROWA 3 D
+198622,6,0,Adform A/S
 63311,6,0,"20C, LLC"
 262754,6,0,FLIX FIBRA
 26211,6,0,"Proofpoint, Inc."
+328840,6,0,ST DIGITAL
 395487,6,0,Accretive Networks
 19031,6,0,"CU*Answers, Inc."
 199391,6,0,One System Integration LTD
 133748,6,0,CORETEL NETWORKS (INTERNATIONAL) PTE LTD
 35030,6,0,Comfone AG
-37342,6,0,"Movitel, SA"
 38260,6,0,Transaction Network Services AS for Asia Pac
 25917,6,0,ROCKWELL AUTOMATION Inc.
 26673,6,0,"Uber Technologies, Inc"
 10000,6,0,Nagasaki Cable Media Inc.
 209974,6,0,ITGLOBAL.COM RUS Ltd
+19773,6,0,"Motorola Solutions, Inc."
 44273,6,0,Host Europe GmbH
 198018,6,0,trivago N.V.
 264403,6,0,CMTECH Com.e Serv.de Informatica Ltda
@@ -1839,19 +1854,20 @@ asn,count,cone,name
 44786,6,0,Adobe Systems Software Ireland Ltd
 198057,6,0,Flooyd Telecom LTDA
 28539,6,0,Administradora de Servicios de Internet Sandur S.A. de C.V.
-266641,6,0,Lavrasnet Servicos de Provedor de Internet Ltda
 22809,6,0,American Family Insurance
+199440,6,0,"""ATB-market"" LLC"
 17151,6,0,"Vonage Holdings, Inc."
-13745,6,0,"Ventus Networks, LLC"
 10690,6,0,NETSCOUT SYSTEMS INC.
 269283,6,0,Ismael Leonardo da Silva
+62685,6,0,OrionVM Inc
 6648,6,0,"Bayan Telecommunications, Inc."
-4977,6,0,"Vencore Services and Solutions, Inc."
 41231,6,0,Canonical Group Limited
 22056,6,0,Sitel
+136093,6,0,PT Mitra Lintas Multimedia
 133299,6,0,Yalamanchili Software Exports Ltd
 214420,6,0,Conor Lewis
 213039,6,0,MIKRAMIX LTD.
+9294,6,0,GNET INC.
 60781,6,0,LeaseWeb Netherlands B.V.
 31128,6,0,Apple Distribution International Ltd.
 24406,6,0,China Internet Network Infomation Center
@@ -1859,22 +1875,23 @@ asn,count,cone,name
 213550,6,0,Jon Radel
 22098,6,0,"The Capital Group Companies, Inc."
 55996,6,0,CYPRESS TELECOM (CHINA) LIMITED
+5,6,0,WFA Group LLC
 63182,6,0,"RapidScale, Inc"
-205201,6,0,Public Service Media Radio Television of Serbia
 31942,6,0,HyperFiber
 22024,6,0,"Splunk, Inc."
-218973,6,0,One Zero Group AB
 210562,6,0,WURZELLOS LLC
+268191,6,0,MARTINS INFORMATICA E TELECOMUNICAÇÕES LTDA-ME
 11734,6,0,Connectria
 219367,6,0,Andreas Fornberg
 48417,6,0,ITS akciova spolecnost
 272988,6,0,Hydra Soluciones Empresariales Ingeniería SAS
 393316,6,0,"Clearpool Technologies, LLC"
 270865,6,0,PW FIBRA OPTICA
-37308,6,0,Steam Broadcasting and Communications Limited
 148996,6,0,GLOBAL COMMUNICATION NETWORK LIMITED
+268071,6,0,GRUPO TDKOM
 204890,6,0,Pegasystems Inc.
 6075,6,0,Lockheed Martin Corporation
+202396,6,0,Zeng Yukai
 51444,6,0,IT Lite LLC
 398090,6,0,Lambda
 208959,6,0,SlashN Services Pte. Ltd.
@@ -1883,18 +1900,18 @@ asn,count,cone,name
 205264,6,0,RocketNet Ltd.
 23767,6,0,"Agency for Science, Technology, And Research"
 51859,6,0,Mainstream doo Beograd
+14398,6,0,"Autodesk, Inc."
 18365,6,0,PT Gramedia Asri Media
 36329,6,0,"Intrado Life & Safety, Inc."
 47952,6,0,ICT BULUT BILISIM A.S.
+272426,6,0,INTERMAX SERVICOS DE COMUNICACAO LTDA
 28959,6,0,Vitol Services Ltd
 198364,6,0,BANATSYNC SRL
 135103,6,0,Alex Neo
+52603,6,0,Supply Net Serviços Ltda - ME
 199163,6,0,DATAGROUP Operations GmbH
 14136,6,0,"PC Connection, Inc."
 265419,6,0,WA. TELECON COMERCIO E SERVICOS LTDA
 33168,6,0,INLAND IMAGING L.L.C.
-271466,6,0,UC Telecom Ltda
-264938,6,0,Online TELECOM
 22683,6,0,Koninklijke Philips N.V.
 3958,6,0,Air Canada
-22460,6,0,"PepsiCo, Inc."

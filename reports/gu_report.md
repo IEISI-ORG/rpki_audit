@@ -22,12 +22,12 @@
     AS152735 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Guam Exchange
     AS395400 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | UNIVERSITY OF GUAM
     AS23676  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Mariana Islands Internet Exchange
-    AS9548   | NOT ROUTED                     | -                              | 0        | -      | InternetPCI
-    AS9246   | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | 0%     | Teleguam Holdings, LLC
     AS17456  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Pacific Data Systems
-    AS133071 | NOT ROUTED                     | -                              | 0        | -      | DoCoMo Pacific
+    AS9246   | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | 0%     | Teleguam Holdings, LLC
+    AS9548   | NOT ROUTED                     | -                              | 0        | -      | InternetPCI
     AS55863  | NOT ROUTED                     | -                              | 0        | -      | Choice Phone LLC
     AS56200  | STUB: VULNERABLE               | -                              | 0        | -      | Guam Community College
+    AS133071 | NOT ROUTED                     | -                              | 0        | -      | DoCoMo Pacific
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to GU?)
@@ -40,6 +40,6 @@
     #4   | AS17456  | 1          | STUB: VULNERABLE               | Pacific Data Systems
     #5   | AS3605   | 1          | REGRESSED                      | Guam Cablevision, LLC.
     #6   | AS395400 | 1          | STUB: VULNERABLE               | UNIVERSITY OF GUAM
-    #7   | AS4637   | 1          | VOLATILE                       | Telstra International Limited
-    #8   | AS174    | 1          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
-    #9   | AS140627 | 1          | ACTIVE LOCAL ROV               | OneQode
+    #7   | AS140627 | 1          | ACTIVE LOCAL ROV               | OneQode
+    #8   | AS4637   | 1          | ACTIVE LOCAL ROV               | Telstra International Limited
+    #9   | AS174    | 1          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC

@@ -14,8 +14,8 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS154100 | STUB: VULNERABLE               | -                              | 0        | -      | BNL Tarawa
     AS154102 | NOT ROUTED                     | -                              | 0        | -      | Bwebwerikinet Limited
+    AS154100 | STUB: VULNERABLE               | -                              | 0        | -      | BNL Tarawa
     AS4865   | NOT ROUTED                     | -                              | 0        | -      | Amalgamated Telecom Holdings Kiribati Lt
     AS136231 | NOT ROUTED                     | -                              | 0        | -      | Digital Transformation Office
     AS132486 | STUB: VULNERABLE               | -                              | 0        | -      | OCEAN LINK LTD
@@ -29,4 +29,4 @@
     #1   | AS14593  | 1          | VULNERABLE (Atlas Verified)    | SpaceX Starlink
     #2   | AS38442  | 1          | REGRESSED                      | Vodafone Fiji Limited
     #3   | AS154100 | 1          | STUB: VULNERABLE               | BNL Tarawa
-    #4   | AS12684  | 1          | REGRESSED                      | SES ASTRA S.A.
+    #4   | AS12684  | 1          | VOLATILE                       | SES ASTRA S.A.

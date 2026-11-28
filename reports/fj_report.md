@@ -20,24 +20,24 @@
     -------------------------------------------------------------------------------------------------------------------------------------
     AS38442  | REGRESSED                      | REGRESSED                      | 6        | 0%     | Vodafone Fiji Limited
     AS45355  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 6        | 99%    | Digicel Fiji Limited
-    AS4638   | VULNERABLE                     | VULNERABLE                     | 3        | 61%    | Telecom Fiji Limited
+    AS4638   | REGRESSED                      | REGRESSED                      | 3        | 61%    | Telecom Fiji Limited
     AS9241   | PARTIAL: VULNERABLE (Mixed)    | -                              | 1        | -      | Fiji International Telecomunications Ltd
     AS140046 | NOT ROUTED                     | -                              | 0        | -      | Telecommunications Authority of Fiji
-    AS141470 | STUB: VULNERABLE               | -                              | 0        | -      | ITC Services
     AS142245 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Kastle (Fiji) Pte Ltd
+    AS141470 | STUB: VULNERABLE               | -                              | 0        | -      | ITC Services
     AS154229 | STUB: VULNERABLE               | -                              | 0        | -      | Fiji National Provident Fund
     AS153509 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Land Transport Authority of Fiji
     AS149429 | STUB: VULNERABLE               | -                              | 0        | -      | Reserve Bank of Fiji
     AS24390  | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | -      | The University of the South Pacific
-    AS37976  | NOT ROUTED                     | -                              | 0        | -      | Telecommunications Authority of Fiji
+    AS136415 | NOT ROUTED                     | -                              | 0        | -      | KIDANET Internet Service Provider
     AS136921 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Fiji National University
     AS135647 | STUB: VULNERABLE               | -                              | 0        | -      | Airports Fiji Limited
-    AS136415 | NOT ROUTED                     | -                              | 0        | -      | KIDANET Internet Service Provider
     AS137890 | STUB: VULNERABLE               | -                              | 0        | -      | Walesi Ltd
     AS132248 | STUB: VULNERABLE               | -                              | 0        | -      | Reserve Bank of Fiji
-    AS133625 | NOT ROUTED                     | -                              | 0        | -      | HFC Bank
     AS134208 | NOT ROUTED                     | -                              | 0        | -      | Bank of South Pacifc (Fiji)
+    AS133625 | NOT ROUTED                     | -                              | 0        | -      | HFC Bank
     AS45349  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Telecom Fiji Ltd
+    AS37976  | NOT ROUTED                     | -                              | 0        | -      | Telecommunications Authority of Fiji
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to FJ?)
@@ -46,14 +46,14 @@
     ----------------------------------------------------------------------------------------------------
     #1   | AS174    | 3          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
     #2   | AS6939   | 3          | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
-    #3   | AS4637   | 3          | VOLATILE                       | Telstra International Limited
-    #4   | AS4638   | 3          | VULNERABLE                     | Telecom Fiji Limited
+    #3   | AS4637   | 3          | ACTIVE LOCAL ROV               | Telstra International Limited
+    #4   | AS4638   | 3          | REGRESSED                      | Telecom Fiji Limited
     #5   | AS7474   | 2          | VULNERABLE (Atlas Verified)    | SingTel Optus Pty Ltd
     #6   | AS4648   | 2          | PASSIVE (Clean Pipe)           | Spark New Zealand
     #7   | AS38442  | 2          | REGRESSED                      | Vodafone Fiji Limited
     #8   | AS7575   | 2          | ACTIVE LOCAL ROV               | Australian Academic and Research Network
     #9   | AS2914   | 1          | CORE: ACTIVE PROTECTOR         | NTT America, Inc.
-    #10  | AS7473   | 1          | VOLATILE                       | Singapore Telecommunications Ltd
+    #10  | AS7473   | 1          | ACTIVE LOCAL ROV               | Singapore Telecommunications Ltd
     #11  | AS132528 | 1          | PARTIAL: VULNERABLE (Mixed)    | DIGICEL (AUS) PTY LTD
     #12  | AS45349  | 1          | STUB: VULNERABLE               | Telecom Fiji Ltd
     #13  | AS45355  | 1          | ACTIVE LOCAL ROV               | Digicel Fiji Limited
