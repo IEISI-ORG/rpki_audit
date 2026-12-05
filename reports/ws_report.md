@@ -3,11 +3,11 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: WS (Samoa)
     ====================================================================================================
-    Total Networks:      10
+    Total Networks:      11
     Total Cone Gravity:  1
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):     4 (40.0%) -> Protects 100.0% of Traffic
-    VULNERABLE NETWORKS:         2 (20.0%) -> Exposes  0.0% of Traffic
+    SECURE (ACTIVE/PASSIVE):     4 (36.4%) -> Protects 100.0% of Traffic
+    VULNERABLE NETWORKS:         2 (18.2%) -> Exposes  0.0% of Traffic
     ------------------------------------------------------------
     Seen in IPv6:        2 networks (verdict from IPv6 providers only, column v6_verdict)
       SECURE     main verdict     1 (50.0%)   IPv6 verdict     1 (50.0%)
@@ -18,10 +18,11 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS17993  | ACTIVE LOCAL ROV               | -                              | 1        | 99%    | Vodafone Samoa Limited
+    AS17993  | ACTIVE LOCAL ROV               | -                              | 1        | 100%   | Vodafone Samoa Limited
     AS139679 | STUB: VULNERABLE               | -                              | 0        | -      | Office of the Electoral Commission
     AS153053 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Lesamoa.net
     AS150321 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Secretariat of the Pacific Regional Envi
+    AS217905 | NOT ROUTED                     | -                              | 0        | -      | Veltrion Technologies Ltd
     AS9218   | NOT ROUTED                     | -                              | 0        | -      | WISEVAN GUARD Limited
     AS55579  | NOT ROUTED                     | -                              | 0        | -      | Computer Services Ltd
     AS138356 | NOT ROUTED                     | -                              | 0        | -      | National University of Samoa

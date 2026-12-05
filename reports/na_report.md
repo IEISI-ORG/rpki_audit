@@ -18,26 +18,26 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS37009  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 4        | 1%     | MTC - Mobile Telecommunications, Ltd.
-    AS20459  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 3        | -      | Telecom Namibia
-    AS329665 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | NamPower
+    AS20459  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 4        | -      | Telecom Namibia
+    AS37009  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 3        | 1%     | MTC - Mobile Telecommunications, Ltd.
     AS329698 | STUB: VULNERABLE               | -                              | 0        | -      | Unknown
     AS329626 | REGRESSED                      | REGRESSED                      | 0        | -      | Oryx Fibre Infrastructure (Pty) Ltd
+    AS329665 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | NamPower
     AS329400 | STUB: VULNERABLE               | -                              | 0        | -      | Loc Eight Mobile (Pty) Ltd
     AS329395 | STUB: VULNERABLE               | -                              | 0        | -      | Rocketnet Internet Namibia
     AS329802 | STUB: VULNERABLE               | -                              | 0        | -      | Unknown
     AS328506 | STUB: VULNERABLE               | -                              | 0        | -      | Radio Electronic (Proprietary) Limited
-    AS329067 | STUB: VULNERABLE               | -                              | 0        | -      | Click Cloud Hosting Services CC
     AS329115 | NOT ROUTED                     | -                              | 0        | -      | Africa Online (Africa) (Pty) Ltd
-    AS327694 | STUB: VULNERABLE               | -                              | 0        | -      | NamPower
+    AS329067 | STUB: VULNERABLE               | -                              | 0        | -      | Click Cloud Hosting Services CC
     AS327842 | NOT ROUTED                     | -                              | 0        | -      | Trustco Group Holdings
+    AS327694 | STUB: VULNERABLE               | -                              | 0        | -      | NamPower
     AS22735  | STUB: VULNERABLE               | -                              | 0        | -      | Government of the Republic of Namibia
     AS37513  | STUB: VULNERABLE               | -                              | 0        | -      | Namibia University of Science and Techno
     AS36999  | STUB: VULNERABLE               | -                              | 0        | -      | Telecom Namibia
-    AS36996  | STUB: VULNERABLE               | -                              | 0        | 2%     | Telecom Namibia
+    AS36996  | STUB: VULNERABLE               | -                              | 0        | 1%     | Telecom Namibia
+    AS37026  | STUB: VULNERABLE               | -                              | 0        | -      | Salt Essential Information Technology
     AS36877  | STUB: VULNERABLE               | -                              | 0        | -      | Africa Online (Africa) (Pty) Ltd
     AS37201  | STUB: VULNERABLE               | -                              | 0        | -      | Bank Windhoek
-    AS37026  | STUB: VULNERABLE               | -                              | 0        | -      | Salt Essential Information Technology
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to NA?)
@@ -49,9 +49,9 @@
     #3   | AS37009  | 4          | PARTIAL: VULNERABLE (Mixed)    | MTC - Mobile Telecommunications, Ltd.
     #4   | AS174    | 2          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
     #5   | AS37468  | 2          | VOLATILE                       | Angola Cables
-    #6   | AS30844  | 1          | PARTIAL: VULNERABLE (Mixed)    | Liquid Intelligent Technologies 
-    #7   | AS37100  | 1          | ACTIVE LOCAL ROV               | SEACOM Limited
-    #8   | AS3741   | 1          | VULNERABLE (Atlas Verified)    | Dimension Data
+    #6   | AS3741   | 1          | REGRESSED                      | Dimension Data
+    #7   | AS30844  | 1          | PARTIAL: VULNERABLE (Mixed)    | Liquid Intelligent Technologies 
+    #8   | AS37100  | 1          | ACTIVE LOCAL ROV               | SEACOM Limited
     #9   | AS37662  | 1          | PARTIAL: VULNERABLE (Mixed)    | West Indian Ocean Cable Company (WIOCC)
     #10  | AS329395 | 1          | STUB: VULNERABLE               | Rocketnet Internet Namibia
     #11  | AS30896  | 1          | STUB: VULNERABLE               | Afsat Communications Ltd

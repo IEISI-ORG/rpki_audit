@@ -19,7 +19,7 @@
     AS4865   | NOT ROUTED                     | -                              | 0        | -      | Amalgamated Telecom Holdings Kiribati Lt
     AS136231 | NOT ROUTED                     | -                              | 0        | -      | Digital Transformation Office
     AS132486 | STUB: VULNERABLE               | -                              | 0        | -      | OCEAN LINK LTD
-    AS134783 | STUB: UNRELIABLE               | -                              | 0        | 99%    | Amalgamated Telecom Holdings Kiribati Lt
+    AS134783 | STUB: UNRELIABLE               | -                              | 0        | 100%   | Amalgamated Telecom Holdings Kiribati Lt
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to KI?)

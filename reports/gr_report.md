@@ -3,40 +3,40 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: GR (Greece)
     ====================================================================================================
-    Total Networks:      265
-    Total Cone Gravity:  596
+    Total Networks:      266
+    Total Cone Gravity:  583
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):   126 (47.5%) -> Protects 92.8% of Traffic
-    VULNERABLE NETWORKS:        98 (37.0%) -> Exposes  3.5% of Traffic
+    SECURE (ACTIVE/PASSIVE):   127 (47.7%) -> Protects 92.6% of Traffic
+    VULNERABLE NETWORKS:        99 (37.2%) -> Exposes  3.8% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        93 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict    49 (52.7%)   IPv6 verdict    54 (58.1%)
-      VULNERABLE main verdict    38 (40.9%)   IPv6 verdict    34 (36.6%)
+    Seen in IPv6:        92 networks (verdict from IPv6 providers only, column v6_verdict)
+      SECURE     main verdict    47 (51.1%)   IPv6 verdict    52 (56.5%)
+      VULNERABLE main verdict    40 (43.5%)   IPv6 verdict    36 (39.1%)
 
     ====================================================================================================
      THE GR CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS8280   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 367      | -      | SYNAPSECOM S.A. Provider of Telecommunic
-    AS6799   | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 38       | 99%    | Ote SA (Hellenic Telecommunications Orga
+    AS8280   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 352      | -      | SYNAPSECOM S.A. Provider of Telecommunic
+    AS6799   | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 39       | 99%    | Ote SA (Hellenic Telecommunications Orga
     AS1241   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 30       | 98%    | Nova Telecommunications & Media Single M
-    AS5408   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 29       | 99%    | National Infrastructures for Research an
-    AS3329   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 28       | 99%    | Vodafone Greece
-    AS199081 | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 24       | 100%   | Lancom Ltd.
+    AS3329   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 29       | 99%    | Vodafone Greece
+    AS5408   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 28       | 99%    | National Infrastructures for Research an
+    AS199081 | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 25       | 100%   | Lancom Ltd.
     AS198477 | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 20       | -      | TI SPARKLE GREECE SA
     AS25472  | REGRESSED                      | REGRESSED                      | 19       | 0%     | Nova Telecommunications & Media Single M
     AS56910  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 14       | -      | Digital Realty Hellas Single Member S.A
     AS206735 | PASSIVE (Clean Pipe)           | PARTIAL: VULNERABLE (Mixed)    | 11       | 0%     | Novelcomm LP
     AS216285 | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 3        | -      | MYIP NETWORKS G.P.
+    AS12713  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 2        | -      | Ote SA (Hellenic Telecommunications Orga
     AS4601   | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 2        | -      | Antonios A. Chariton
     AS213835 | PARTIAL: VULNERABLE (Mixed)    | -                              | 2        | -      | Solidity Technology Services SA
-    AS12713  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 2        | -      | Ote SA (Hellenic Telecommunications Orga
-    AS215492 | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 1        | -      | BUTLER CHAT I.K.E.
-    AS50919  | REGRESSED                      | REGRESSED                      | 1        | -      | INTERWORKS Single Member S.A.
+    AS200736 | REGRESSED                      | REGRESSED                      | 1        | 0%     | MEDIANET INVEST AE
     AS196945 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 1        | -      | Microbase PC
-    AS35506  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1        | 99%    | INFORMATION SOCIETY S.A.
     AS51505  | REGRESSED                      | REGRESSED                      | 1        | 0%     | Dimosia Epicheirisi Ilektrismou Anonymi 
+    AS50919  | REGRESSED                      | REGRESSED                      | 1        | -      | INTERWORKS Single Member S.A.
+    AS215492 | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 1        | -      | BUTLER CHAT I.K.E.
     AS56457  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1        | -      | FASTPATH IKE
 
     ====================================================================================================
@@ -58,12 +58,12 @@
     #12  | AS206735 | 12         | PASSIVE (Clean Pipe)           | Novelcomm LP
     #13  | AS8280   | 10         | ACTIVE LOCAL ROV               | SYNAPSECOM S.A. Provider of Telecommunic
     #14  | AS3356   | 8          | CORE: ACTIVE PROTECTOR         | Lumen (Level 3)
-    #15  | AS3491   | 6          | INCONSISTENT                   | PCCW Global (HK) Ltd.
+    #15  | AS3491   | 6          | CORE: ACTIVE PROTECTOR         | PCCW Global (HK) Ltd.
     #16  | AS32787  | 6          | PARTIAL: VULNERABLE (Mixed)    | Akamai (Prolexic)
     #17  | AS1299   | 5          | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
     #18  | AS57463  | 5          | PARTIAL: VULNERABLE (Mixed)    | NetIX Communications JSC
     #19  | AS13335  | 4          | ACTIVE LOCAL ROV (Hardcoded)   | Cloudflare, Inc.
-    #20  | AS9002   | 4          | INCONSISTENT                   | RETN Limited
+    #20  | AS9002   | 4          | ACTIVE (Atlas Verified)        | RETN Limited
 
     ====================================================================================================
      IPv6 DIFFERENCES (GR networks whose IPv6 verdict class differs)

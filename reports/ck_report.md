@@ -19,7 +19,7 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS152093 | PROVIDER UNKNOWN (In BGP)      | STUB: PASSIVE (Clean Pipe)     | 0        | -      | VakaNet Limited
-    AS10131  | STUB: VULNERABLE               | -                              | 0        | 1%     | Telecom Cook Islands
+    AS10131  | STUB: VULNERABLE               | -                              | 0        | 2%     | Telecom Cook Islands
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to CK?)

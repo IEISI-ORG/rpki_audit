@@ -18,11 +18,11 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS139759 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | FSM Telecommunications Corporation
+    AS139759 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 1%     | FSM Telecommunications Corporation
     AS142139 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Boom! Inc.
     AS10130  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | FSM Telecommunications Corporation
     AS58524  | STUB: VULNERABLE               | -                              | 0        | 0%     | FSM Telecom
-    AS45193  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 1%     | FSM Telecommunications Corporation
+    AS45193  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | FSM Telecommunications Corporation
     AS38875  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | FSM Telecommunications Corporation
 
     ====================================================================================================

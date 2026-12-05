@@ -19,13 +19,13 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS154410 | VULNERABLE                     | -                              | 4        | -      | Marshall Telecom Ltd
-    AS201501 | STUB: VULNERABLE               | -                              | 0        | -      | ISECLAYER INC
     AS200877 | NOT ROUTED                     | -                              | 0        | -      | iSH TRANSIT LTD
+    AS201501 | STUB: VULNERABLE               | -                              | 0        | -      | ISECLAYER INC
     AS209194 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Hyper Data Transit LTD
     AS205009 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | HDM Solutions LTD
     AS204938 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | APEX NODE LTD
-    AS213846 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | NALMI LIMITED
     AS217988 | NOT ROUTED                     | -                              | 0        | -      | iTransitHost LTD
+    AS213846 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | NALMI LIMITED
     AS24439  | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | 100%   | MARSHALL ISLANDS NTA ISP AS
     AS62880  | NOT ROUTED                     | -                              | 0        | -      | Synatec LLC
     AS50183  | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | CenturyNetworks Ltd

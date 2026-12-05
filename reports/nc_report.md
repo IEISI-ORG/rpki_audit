@@ -26,17 +26,17 @@
     AS149003 | NOT ROUTED                     | -                              | 0        | -      | CAN'L
     AS149520 | NOT ROUTED                     | -                              | 0        | -      | THEMIS
     AS24053  | NOT ROUTED                     | -                              | 0        | -      | Data Services Pacific
-    AS17480  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | CANL
-    AS56055  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | Micro Logic Systems
+    AS17480  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 99%    | CANL
     AS56089  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | OFFRATEL
+    AS56055  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | Micro Logic Systems
     AS136402 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Nautile SARL
     AS137243 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | INGENIERIE DES SYSTEMES DES INFORMATIONS
     AS132079 | NOT ROUTED                     | -                              | 0        | -      | Office des Postes et Telecommunications 
-    AS131995 | STUB: VULNERABLE               | -                              | 0        | -      | XLPM
     AS131248 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | GOTV
+    AS131995 | STUB: VULNERABLE               | -                              | 0        | -      | XLPM
     AS134405 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Data Services Pacific
-    AS45461  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | TeleNet
     AS45345  | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | 100%   | Nautile
+    AS45461  | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | TeleNet
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to NC?)
