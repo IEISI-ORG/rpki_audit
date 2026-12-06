@@ -1,0 +1,423 @@
+rank,status,asn,name,cone,direct_customers,v4_slash24,v6_slash48,v4_prefixes,v6_prefixes,shortest_v4,shortest_v6,valid,invalid,notfound,unsigned_v4_slash24,unsigned_v6_slash48,verdict
+1,no ROA,18400,Xtreme Networks Limited,17,17,37,8192,5,2,/19,/36,0,0,7,37,8192,VULNERABLE
+2,no ROA,9245,COMPASS NZ,3,3,100,65536,12,1,/19,/32,0,0,13,100,65536,ACTIVE LOCAL ROV
+3,no ROA,18015,Fastcom Limited,3,3,61,65536,21,1,/19,/32,0,0,22,61,65536,UNRELIABLE
+4,no ROA,132255,PrimoWireless Ltd,1,1,31,0,15,0,/22,,0,0,15,31,0,STUB: PASSIVE (Clean Pipe)
+5,no ROA,24398,Auckland University of Technology,0,0,256,65536,3,1,/16,/32,0,0,4,256,65536,STUB: VOLATILE
+6,no ROA,45138,Christchurch Polytechnic Institute,0,0,64,0,1,0,/18,,0,0,1,64,0,STUB: VULNERABLE
+7,no ROA,45179,SiteHost New Zealand,0,0,51,65536,13,4,/20,/33,0,0,17,51,65536,STUB: VULNERABLE
+8,no ROA,4667,GNS Science New Zealand,0,0,32,0,1,0,/19,,0,0,1,32,0,STUB: VULNERABLE
+9,no ROA,2570,Spark New Zealand Trading Ltd,0,0,25,1,23,1,/23,/48,0,0,24,25,1,STUB: VULNERABLE
+10,no ROA,18353,Spark New Zealand Trading Ltd,0,0,19,7,19,7,/24,/48,0,0,26,19,7,STUB: VULNERABLE
+11,no ROA,24111,nzwireless LTD,0,0,16,0,1,0,/20,,0,0,1,16,0,STUB: VULNERABLE
+12,no ROA,55454,Two Degrees Mobile Limited,0,0,16,0,1,0,/20,,0,0,1,16,0,STUB: VULNERABLE
+13,no ROA,131272,The Open Polytechnic of New Zealand,0,0,16,0,8,0,/23,,0,0,8,16,0,STUB: VULNERABLE
+14,no ROA,133928,Manukau Institute of Technology and Unitec,0,0,12,0,2,0,/21,,0,0,2,12,0,STUB: VULNERABLE
+15,no ROA,4830,Westpac New Zealand Ltd,0,0,11,0,11,0,/24,,0,0,11,11,0,STUB: VULNERABLE
+16,no ROA,24318,Ministry of Education,0,0,11,0,11,0,/24,,0,0,11,11,0,STUB: PASSIVE (Clean Pipe)
+17,no ROA,45249,"Waikato Institute of Technology,",0,0,11,0,11,0,/24,,0,0,11,11,0,STUB: VULNERABLE
+18,no ROA,38437,Wicked Networks,0,0,10,65536,4,1,/22,/32,0,0,5,10,65536,STUB: VULNERABLE
+19,no ROA,45641,Advantage Limited,0,0,10,65536,12,1,/22,/32,0,0,13,10,65536,STUB: VULNERABLE
+20,no ROA,55936,Spark Digital New Zealand Ltd,0,0,10,0,8,0,/22,,0,0,8,10,0,STUB: VULNERABLE
+21,no ROA,133399,HI-TECH SOLUTIONS LIMITED,0,0,9,65536,3,1,/22,/32,0,0,4,9,65536,STUB: VULNERABLE
+22,no ROA,56068,Lightspeed Technology Group Limited,0,0,8,65537,3,2,/22,/32,0,0,5,8,65537,STUB: VULNERABLE
+23,no ROA,38626,NEW ZEALAND INSTITUTE FOR PUBLIC HEALTH AND FORENSIC SCIENCE LIMITED,0,0,8,0,6,0,/21,,0,0,6,8,0,STUB: VULNERABLE
+24,no ROA,38906,Otago Polytechnic.,0,0,8,0,8,0,/24,,0,0,8,8,0,STUB: VULNERABLE
+25,no ROA,45787,Whitireia and Weltec Institute of Technology,0,0,8,0,4,0,/21,,0,0,4,8,0,STUB: VULNERABLE
+26,no ROA,132744,The Virus Centre Ltd,0,0,8,0,8,0,/24,,0,0,8,8,0,STUB: VULNERABLE
+27,no ROA,132881,OmniNet Ltd,0,0,8,0,5,0,/22,,0,0,5,8,0,STUB: VULNERABLE
+28,no ROA,133887,CyberHub Ltd,0,0,8,0,2,0,/22,,0,0,2,8,0,STUB: PASSIVE (Clean Pipe)
+29,no ROA,132692,GlobiCom Limited,0,0,7,65536,7,1,/24,/32,0,0,8,7,65536,STUB: VULNERABLE
+30,no ROA,136990,Inland Revenue Department,0,0,7,0,4,0,/22,,0,0,4,7,0,STUB: PASSIVE (Clean Pipe)
+31,no ROA,134429,GREENFIELDS INTERNET (2019) LTD,0,0,5,0,3,0,/23,,0,0,3,5,0,STUB: VULNERABLE
+32,no ROA,131198,Mediatribe Limited,0,0,4,65536,3,1,/22,/32,0,0,4,4,65536,STUB: VULNERABLE
+33,no ROA,136524,Zylex Computers Limited,0,0,4,65536,3,1,/22,/32,0,0,4,4,65536,STUB: UNRELIABLE
+34,no ROA,137262,InTune Technologies Limited,0,0,4,65536,1,1,/22,/32,0,0,2,4,65536,STUB: VULNERABLE
+35,no ROA,38064,InternetNZ (.nz tld),0,0,4,9,4,9,/24,/48,0,0,13,4,9,STUB: VULNERABLE
+36,no ROA,133188,MWH Sydney POP,0,0,4,1,1,1,/22,/48,0,0,2,4,1,STUB: VULNERABLE
+37,no ROA,38294,Serverworks Content Provider,0,0,4,0,1,0,/22,,0,0,1,4,0,STUB: VULNERABLE
+38,no ROA,55524,Toi Ohomai Institute of Technology,0,0,4,0,1,0,/22,,0,0,1,4,0,STUB: VULNERABLE
+39,no ROA,55729,Pacific Technology Solutions Ltd,0,0,4,0,4,0,/24,,0,0,4,4,0,STUB: VULNERABLE
+40,no ROA,58444,Weta Digital Ltd,0,0,4,0,1,0,/22,,0,0,1,4,0,STUB: VULNERABLE
+41,no ROA,131168,Windcave Limited,0,0,4,0,2,0,/23,,0,0,2,4,0,STUB: PASSIVE (Clean Pipe)
+42,no ROA,132534,Healthlink Limited,0,0,4,0,3,0,/23,,0,0,3,4,0,STUB: VULNERABLE
+43,no ROA,132840,Neos Systems Limited,0,0,4,0,3,0,/23,,0,0,3,4,0,STUB: VULNERABLE
+44,no ROA,136595,EXCELLENT SOFTWARE LIMITED,0,0,4,0,1,0,/22,,0,0,1,4,0,STUB: VULNERABLE
+45,no ROA,138187,AYONE COMPUTERS LIMITED,0,0,4,0,4,0,/24,,0,0,4,4,0,STUB: VULNERABLE
+46,no ROA,139828,Ministry of Social Development,0,0,4,0,4,0,/24,,0,0,4,4,0,STUB: VULNERABLE
+47,no ROA,153350,Orbit Broadband Limited,0,0,4,0,2,0,/23,,0,0,2,4,0,STUB: VULNERABLE
+48,no ROA,45285,InternetNZ (.nz tld),0,0,3,9,3,9,/24,/48,0,0,12,3,9,STUB: VULNERABLE
+49,no ROA,133532,ASN for .nz InternetNZ Registry Content,0,0,3,2,3,2,/24,/48,0,0,5,3,2,STUB: VULNERABLE
+50,no ROA,10110,Manukau Institute of Technology and Unitec,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+51,no ROA,23916,House of Travel Holdings Ltd,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+52,no ROA,55516,Universal College of Learning,0,0,3,0,2,0,/23,,0,0,2,3,0,STUB: VULNERABLE
+53,no ROA,55759,Ministry of Foreign Affairs and Trade,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+54,no ROA,133636,Fisheye Limited,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+55,no ROA,134118,Beca Corporate Holdings Limited,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+56,no ROA,137920,Suncorp Group New Zealand Ltd,0,0,3,0,3,0,/24,,0,0,3,3,0,STUB: VULNERABLE
+57,no ROA,135021,TMG Cloudland Limited,0,0,2,65536,1,1,/23,/32,0,0,2,2,65536,STUB: VULNERABLE
+58,no ROA,136559,Omega Networks,0,0,2,65536,1,1,/23,/32,0,0,2,2,65536,STUB: VULNERABLE
+59,no ROA,140602,Enable Services Limited,0,0,2,65536,3,3,/23,/32,0,0,6,2,65536,STUB: PASSIVE (Clean Pipe)
+60,no ROA,23869,InternetNZ infrastructure for NZ TLD SRS and DNS servers,0,0,2,4096,2,1,/24,/36,0,0,3,2,4096,STUB: VULNERABLE
+61,no ROA,149479,TANK. Webservices Limited,0,0,2,1,3,1,/23,/48,0,0,4,2,1,STUB: VULNERABLE
+62,no ROA,4831,Melco Sales (NZ) Ltd,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+63,no ROA,55719,Reserve Bank of New Zealand,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: PASSIVE (Clean Pipe)
+64,no ROA,55746,"Western Institute of Technology at Taranaki,",0,0,2,0,1,0,/23,,0,0,1,2,0,STUB: VULNERABLE
+65,no ROA,55926,Mercury NZ Limited,0,0,2,0,3,0,/23,,0,0,3,2,0,STUB: VULNERABLE
+66,no ROA,132143,Harbour City Security Limited,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+67,no ROA,132450,New Era IT Ltd,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+68,no ROA,133857,Callaghan Innovation,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+69,no ROA,134436,The Instillery Group Limited,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+70,no ROA,134746,Z Energy Ltd,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+71,no ROA,135154,Genesis Energy Limited,0,0,2,0,3,0,/23,,0,0,3,2,0,STUB: VULNERABLE
+72,no ROA,137052,NZX Limited,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+73,no ROA,137495,Skyline Networks NZ Ltd,0,0,2,0,3,0,/23,,0,0,3,2,0,STUB: VULNERABLE
+74,no ROA,138355,Warner Telecommunication LTD,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+75,no ROA,140055,Timaru District Council,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+76,no ROA,140548,Reserve Bank of New Zealand,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: PASSIVE (Clean Pipe)
+77,no ROA,140680,NRG Automation Ltd,0,0,2,0,1,0,/23,,0,0,1,2,0,STUB: PASSIVE (Clean Pipe)
+78,no ROA,153389,Tasman District Council,0,0,2,0,2,0,/24,,0,0,2,2,0,STUB: VULNERABLE
+79,no ROA,9325,Spark New Zealand Trading Ltd,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+80,no ROA,55857,Harvest Electronics NZ Limited,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+81,no ROA,133745,InternetNZ,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+82,no ROA,134156,Cover Communications Limited,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+83,no ROA,137217,BLUE STAR GROUP (NEW ZEALAND) LIMITED,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+84,no ROA,137469,Signify Limited,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+85,no ROA,140874,Rapidweb Networks Limited,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+86,no ROA,153375,Cover Communications Limited,0,0,1,1,1,1,/24,/48,0,0,2,1,1,STUB: VULNERABLE
+87,no ROA,2756,Ernst & Young,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+88,no ROA,45140,Christ College Christchurch ASN,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+89,no ROA,45190,International Terminal,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+90,no ROA,45473,SOLNETSOLUTIONS-NZ,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+91,no ROA,45633,Slush Technologies AS V4 Transit,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+92,no ROA,55485,1 Francis Street,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+93,no ROA,55715,113 Bank Street,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+94,no ROA,55887,Diocesan School for Girls,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+95,no ROA,56174,Eagle Technology Group Ltd,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+96,no ROA,63519,73 Sydney St,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+97,no ROA,131187,Teritary Education Commission,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+98,no ROA,131202,Gravity Internet Ltd,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+99,no ROA,131318,Wialus Solutions Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+100,no ROA,132083,FOUNDATION CLOUD SERVICES LIMITED,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+101,no ROA,132284,Radio New Zealand,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+102,no ROA,132723,Tararua District Council,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+103,no ROA,132887,Counties Energy Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+104,no ROA,133108,Wanganui District Council,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+105,no ROA,133455,SKYCITY Entertainment Group Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+106,no ROA,133537,Downer New Zealand Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+107,no ROA,133604,MidCentral District Health Board,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+108,no ROA,133870,Brand Developers Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+109,no ROA,134131,Whakatane District Council,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+110,no ROA,134845,Wellington International Airport Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+111,no ROA,135087,Sweep Internet NZ Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+112,no ROA,135288,Auckland Museum Trust Board,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+113,no ROA,135385,Gough Group Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+114,no ROA,135626,Electra Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+115,no ROA,136015,NETWORK SERVICE PROVIDERS LIMITED,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+116,no ROA,136157,AFFCO New Zealand Ltd,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+117,no ROA,136269,BPAC CLINICAL SOLUTIONS LP,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+118,no ROA,137465,Simplyfree Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+119,no ROA,137472,Freightways Information Services Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+120,no ROA,137957,OMV NEW ZEALAND LIMITED,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+121,no ROA,139271,Simpson Grierson Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+122,no ROA,139694,Kiwibank Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+123,no ROA,139695,Kiwibank Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+124,no ROA,139748,Health New Zealand,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+125,no ROA,140685,CHAPMAN TRIPP HOLDINGS LIMITED,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+126,no ROA,140851,Ryman Healthcare Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+127,no ROA,141183,Kiwibank Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+128,no ROA,141228,Monitor New Zealand Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+129,no ROA,150409,Entity Communications Limited,0,0,1,0,1,0,/24,,0,0,1,1,0,STUB: VULNERABLE
+130,no ROA,153036,Tait Limited,0,0,0,1,0,1,,/48,0,0,1,0,1,STUB: PASSIVE (Clean Pipe)
+131,no ROA,205810,COSMIC DUCK LIMITED,0,0,0,1,0,1,,/48,0,0,1,0,1,STUB: PASSIVE (Clean Pipe)
+132,partly signed,9790,Two Degrees Networks Limited,266,79,2663,1310721,62,8,/15,/28,50,2,18,53,0,INCONSISTENT
+133,partly signed,45177,Devoli,146,48,238,196608,91,105,/18,/32,191,0,5,11,0,REGRESSED
+134,partly signed,135069,Feenix Communications Limited,141,54,28,65536,20,1,/22,/32,16,0,5,10,0,PASSIVE (Clean Pipe)
+135,partly signed,4648,Spark New Zealand,135,40,300,65537,166,6,/20,/32,18,0,154,245,65537,PASSIVE (Clean Pipe)
+136,partly signed,56030,Voyager Internet Ltd.,34,14,441,393232,33,7,/16,/32,27,0,13,48,16,VULNERABLE
+137,partly signed,23838,Solarix Networks Limited,25,22,37,65537,24,8,/20,/32,29,0,3,3,0,VULNERABLE (Atlas Verified)
+138,partly signed,24324,Kordia Limited,18,16,162,65536,22,2,/18,/32,21,0,3,3,0,PARTIAL: VULNERABLE (Mixed)
+139,partly signed,4771,Spark New Zealand Trading Ltd.,17,10,2924,6902,404,71,/19,/40,4,0,471,2914,6902,VULNERABLE (Atlas Verified)
+140,partly signed,64073,Vetta Group,14,14,45,135168,56,13,/21,/32,68,0,1,0,4096,PASSIVE (Clean Pipe)
+141,partly signed,4049,CELLO GROUP LIMITED,13,13,128,131072,41,2,/20,/32,36,0,7,12,65536,VULNERABLE (Atlas Verified)
+142,partly signed,23655,2degrees Networks Limited,12,11,612,524289,56,29,/16,/29,66,0,19,60,524288,ACTIVE LOCAL ROV
+143,partly signed,45267,Lightwire LTD,8,7,83,131072,19,2,/20,/32,18,0,3,4,0,PARTIAL: VULNERABLE (Mixed)
+144,partly signed,17705,InSPire Net Ltd,7,6,151,65536,31,1,/18,/32,30,0,2,2,0,PARTIAL: VULNERABLE (Mixed)
+145,partly signed,24183,DTS LTD,6,6,51,65536,9,4,/20,/32,12,0,1,1,0,PASSIVE (Clean Pipe)
+146,partly signed,17492,Vector Communications LTD.,5,5,146,65536,19,1,/17,/32,18,0,2,2,0,VULNERABLE
+147,partly signed,132040,Vital Data Ltd,4,4,19,65536,12,10,/21,/32,21,0,1,1,0,VULNERABLE
+148,partly signed,18119,ACSData,3,3,40,65536,14,1,/21,/32,13,0,2,2,0,PARTIAL: VULNERABLE (Mixed)
+149,partly signed,9303,The Digital Lab 2007 Limited,2,2,44,1024,34,4,/21,/40,34,0,4,17,0,PARTIAL: VULNERABLE (Mixed)
+150,partly signed,10022,Datacom Systems Ltd,1,1,58,0,32,0,/21,,25,0,7,7,0,STUB: VULNERABLE
+151,partly signed,23905,Victoria University of Wellington,1,1,44,65536,9,1,/19,/32,2,0,8,43,0,STUB: VOLATILE
+152,partly signed,132347,MikiPro Ltd,1,1,13,65536,13,1,/24,/32,13,0,1,1,0,STUB: VULNERABLE
+153,partly signed,133878,UNICOM NEW ZEALAND LIMITED,1,1,13,0,11,0,/22,,1,0,10,12,0,STUB: VULNERABLE
+154,partly signed,135047,NTT NEW ZEALAND LIMITED,1,1,9,0,9,0,/24,,2,0,7,7,0,STUB: VULNERABLE
+155,partly signed,133090,Fusion Networks,1,1,6,65536,6,1,/24,/32,6,0,1,1,0,STUB: VULNERABLE
+156,partly signed,45809,ASN for .nz registry content,1,1,5,5,6,5,/22,/48,10,0,1,1,0,STUB: VULNERABLE
+157,partly signed,9431,The University of Auckland,0,0,258,2,3,2,/16,/48,1,0,4,258,1,STUB: VULNERABLE
+158,partly signed,45946,Air New Zealand Limited,0,0,256,0,9,0,/18,,3,0,6,256,0,STUB: VULNERABLE
+159,partly signed,133499,HostRoyale Technologies Pvt Ltd,0,0,199,524288,63,1,/20,/29,59,0,5,11,0,STUB: VULNERABLE
+160,partly signed,9889,Two Degrees Mobile Limited,0,0,130,65536,13,1,/18,/32,12,0,2,2,0,STUB: VULNERABLE
+161,partly signed,139656,ANZ BANK NEW ZEALAND LIMITED,0,0,68,0,16,0,/20,,1,0,15,67,0,STUB: VULNERABLE
+162,partly signed,140869,Turing Group Limited,0,0,65,0,62,0,/22,,47,0,15,18,0,STUB: VULNERABLE
+163,partly signed,133124,Spark Ventures,0,0,43,16,7,4,/20,/44,0,1,10,27,16,STUB: VULNERABLE
+164,partly signed,45475,Amuri Net,0,0,26,0,23,0,/22,,1,0,22,25,0,STUB: VOLATILE
+165,partly signed,56304,The Total Team Limited,0,0,20,196608,24,3,/22,/32,22,0,5,4,0,STUB: VULNERABLE
+166,partly signed,134692,IAG New Zealand,0,0,12,0,6,0,/22,,3,0,3,12,0,STUB: VULNERABLE
+167,partly signed,132264,Callaghan Innovation,0,0,11,0,3,0,/21,,2,0,1,1,0,STUB: VULNERABLE
+168,partly signed,137267,Sharp ICT,0,0,4,65537,4,3,/24,/32,3,0,4,2,65537,STUB: VULNERABLE
+169,partly signed,38900,Unison Networks Limited,0,0,4,0,6,0,/23,,5,0,1,2,0,STUB: VULNERABLE
+170,partly signed,134099,CASS - NZ Central Government,0,0,3,0,3,0,/24,,1,0,2,2,0,STUB: VULNERABLE
+171,partly signed,140870,Accelerate Wireless Limited,0,0,3,0,2,0,/23,,1,0,1,2,0,STUB: VULNERABLE
+172,partly signed,199243,Alex Smith,0,0,2,512,2,11,/23,/40,11,0,2,2,0,STUB: VULNERABLE
+173,partly signed,132305,PTT NZ Limited,0,0,2,1,2,1,/24,/48,2,0,1,1,0,STUB: VULNERABLE
+174,partly signed,55747,"Southern Institute of Technology,",0,0,2,0,2,0,/24,,1,0,1,1,0,STUB: VULNERABLE
+175,partly signed,136499,TMG Cloudland Limited,0,0,2,0,2,0,/24,,1,0,1,1,0,STUB: VULNERABLE
+176,fully signed,55850,Mercury NZ Limited,200,34,423,131072,29,2,/18,/32,31,0,0,0,0,VOLATILE
+177,fully signed,9500,One New Zealand Group Limited,39,5,3349,327680,19,2,/14,/30,21,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+178,fully signed,38022,REANNZ National Research and Education Network,34,32,56,131072,13,3,/19,/32,16,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+179,fully signed,4768,One New Zealand Group Limited,33,33,1195,0,36,0,/15,,36,0,0,0,0,VULNERABLE
+180,fully signed,138398,Prodigi Technology Services Limited,7,7,13,28931,10,11,/23,/36,21,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+181,fully signed,55785,ISP Limited,6,4,10,65536,4,1,/22,/32,5,0,0,0,0,PASSIVE (Clean Pipe)
+182,fully signed,151336,Verge,6,6,4,65536,5,3,/23,/32,8,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+183,fully signed,45637,UniFone New Zealand Ltd,5,5,24,65537,3,2,/20,/32,5,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+184,fully signed,55561,2talk Global IP Network,3,3,30,0,17,0,/22,,17,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+185,fully signed,58666,Vorco,3,3,16,65536,12,3,/22,/32,15,0,0,0,0,VULNERABLE
+186,fully signed,133043,Enhanced Solutions Ltd,2,2,9,65536,3,1,/22,/32,4,0,0,0,0,STUB: VULNERABLE
+187,fully signed,4770,ICONZ Ltd,1,1,246,65537,12,2,/17,/32,12,2,0,0,0,STUB: VULNERABLE
+188,fully signed,45230,UberGroup Limited,1,1,25,65536,25,1,/24,/32,26,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+189,fully signed,24192,Solarix Networks Limited,1,1,22,65536,7,1,/21,/32,8,0,0,0,0,STUB: VULNERABLE
+190,fully signed,64095,Blue Reach Services Limited,1,1,17,196608,8,3,/22,/32,11,0,0,0,0,PARTIAL: VULNERABLE (Mixed)
+191,fully signed,134220,Lightwire LTD,1,1,12,65536,7,1,/22,/32,8,0,0,0,0,STUB: VULNERABLE
+192,fully signed,135889,Softsource Ltd,1,1,11,0,7,0,/22,,7,0,0,0,0,VULNERABLE
+193,fully signed,138189,Securecom Ltd,1,1,9,1,10,1,/22,/48,11,0,0,0,0,STUB: VULNERABLE
+194,fully signed,38299,REANNZ Corporate,1,1,6,261,6,6,/24,/40,12,0,0,0,0,STUB: VOLATILE
+195,fully signed,132240,Plan-b Ltd,1,1,6,0,6,0,/23,,6,0,0,0,0,STUB: VULNERABLE
+196,fully signed,132857,FULL FLAVOUR LIMITED,1,1,4,65536,2,1,/23,/32,3,0,0,0,0,STUB: VULNERABLE
+197,fully signed,142601,TILLERED LIMITED,1,1,4,0,4,0,/24,,4,0,0,0,0,STUB: VULNERABLE
+198,fully signed,139005,Vivid Computers Ltd,1,1,3,16,2,2,/23,/45,4,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+199,fully signed,151956,Earthlink,1,1,2,65536,3,1,/23,/32,4,0,0,0,0,STUB: VULNERABLE
+200,fully signed,17435,ASN for Trusted Partner Peering,0,0,768,65536,3,1,/16,/32,4,0,0,0,0,STUB: VULNERABLE
+201,fully signed,140220,Sky Network Television Ltd,0,0,266,65536,203,1,/20,/32,204,0,0,0,0,STUB: VOLATILE
+202,fully signed,38305,The University of Otago,0,0,257,0,2,0,/16,,2,0,0,0,0,STUB: VULNERABLE
+203,fully signed,9433,Massey University,0,0,256,65536,8,4,/16,/32,12,0,0,0,0,STUB: VULNERABLE
+204,fully signed,45172,Jade Software Corporation Christchurch ASN,0,0,255,0,18,0,/17,,18,0,0,0,0,STUB: VULNERABLE
+205,fully signed,55872,ASN for Trusted Partner Peering,0,0,174,0,8,0,/17,,8,0,0,0,0,STUB: VULNERABLE
+206,fully signed,9432,University of Canterbury,0,0,162,65536,6,1,/18,/32,7,0,0,0,0,STUB: UNRELIABLE
+207,fully signed,24459,RIMU HOSTING LIMITED,0,0,63,4610,35,5,/20,/36,40,0,0,0,0,STUB: VULNERABLE
+208,fully signed,45459,Solarix Networks Limited,0,0,43,6,22,3,/21,/46,25,0,0,0,0,STUB: VULNERABLE
+209,fully signed,132231,Network For Learning Limited,0,0,36,0,5,0,/20,,5,0,0,0,0,STUB: VOLATILE
+210,fully signed,18199,Worldnet Services Limited,0,0,33,65536,8,1,/20,/32,9,0,0,0,0,STUB: VULNERABLE
+211,fully signed,17649,DMZGlobal Ltd,0,0,32,65536,2,1,/20,/32,3,0,0,0,0,STUB: VULNERABLE
+212,fully signed,24226,Catalyst.Net Ltd,0,0,31,131072,10,2,/21,/32,12,0,0,0,0,STUB: VULNERABLE
+213,fully signed,18159,Netspeed Data Ltd,0,0,29,0,10,0,/21,,10,0,0,0,0,STUB: VULNERABLE
+214,fully signed,45280,New Zealand Technology Group Limited,0,0,26,131072,29,2,/20,/32,31,0,0,0,0,STUB: VULNERABLE
+215,fully signed,38477,Solarix Networks Limited,0,0,25,65536,22,1,/20,/32,23,0,0,0,0,STUB: VULNERABLE
+216,fully signed,56186,Digital Island Ltd,0,0,24,0,5,0,/21,,5,0,0,0,0,STUB: VULNERABLE
+217,fully signed,56028,BTG Networks,0,0,20,65536,4,1,/21,/32,5,0,0,0,0,STUB: VULNERABLE
+218,fully signed,18021,"Unisys NZ, IT Outsourcer,",0,0,17,65536,4,1,/20,/32,5,0,0,0,0,STUB: VULNERABLE
+219,fully signed,23934,Turnstone Technologies LTD NZ AS,0,0,17,0,3,0,/21,,3,0,0,0,0,STUB: VULNERABLE
+220,fully signed,24005,Securecom Ltd,0,0,16,65536,16,1,/24,/32,17,0,0,0,0,STUB: VULNERABLE
+221,fully signed,24006,Liverton Limited,0,0,16,65536,2,1,/21,/32,3,0,0,0,0,STUB: VULNERABLE
+222,fully signed,58610,Telnet Telecommunication Limited,0,0,16,0,16,0,/21,,16,0,0,0,0,STUB: VULNERABLE
+223,fully signed,131583,WIZwireless Limited,0,0,16,0,17,0,/20,,17,0,0,0,0,STUB: VULNERABLE
+224,fully signed,132588,Yrless Ltd,0,0,16,0,16,0,/24,,16,0,0,0,0,STUB: VOLATILE
+225,fully signed,132815,Evolution Wireless Ltd,0,0,16,0,7,0,/22,,7,0,0,0,0,STUB: VOLATILE
+226,fully signed,24074,New Zealand Post,0,0,13,0,5,0,/22,,5,0,0,0,0,STUB: VULNERABLE
+227,fully signed,56683,EXNESS LIMITED,0,0,13,0,13,0,/22,,13,0,0,0,0,STUB: VULNERABLE
+228,fully signed,55853,Nova Energy Ltd,0,0,12,65536,5,1,/21,/32,6,0,0,0,0,STUB: VULNERABLE
+229,fully signed,9898,IQ Hive Limited,0,0,12,0,8,0,/21,,8,0,0,0,0,STUB: VULNERABLE
+230,fully signed,45215,OneNet Limited.,0,0,12,0,14,0,/22,,14,0,0,0,0,STUB: VULNERABLE
+231,fully signed,132161,vGRID Limited,0,0,12,0,7,0,/22,,7,0,0,0,0,STUB: VULNERABLE
+232,fully signed,137471,New Zealand Defence Forces,0,0,12,0,7,0,/22,,7,0,0,0,0,STUB: VULNERABLE
+233,fully signed,141226,Engage Technology Limited,0,0,11,65536,11,1,/24,/32,12,0,0,0,0,STUB: VULNERABLE
+234,fully signed,23735,EOL (Enternet Online Ltd),0,0,11,0,13,0,/22,,13,0,0,0,0,STUB: VULNERABLE
+235,fully signed,131239,Auckland Council,0,0,11,0,9,0,/23,,9,0,0,0,0,STUB: VULNERABLE
+236,fully signed,9559,Plain Communications Ltd,0,0,10,65536,7,2,/21,/32,9,0,0,0,0,STUB: VULNERABLE
+237,fully signed,132268,Velocity Net Limited,0,0,10,65536,5,1,/22,/32,6,0,0,0,0,STUB: VULNERABLE
+238,fully signed,133075,Telesmart Limited,0,0,10,65536,6,2,/22,/32,8,0,0,0,0,STUB: VULNERABLE
+239,fully signed,17472,Bank of New Zealand NZ-based networks,0,0,10,0,7,0,/22,,7,0,0,0,0,STUB: VULNERABLE
+240,fully signed,132449,Wireless Nation,0,0,8,65536,7,1,/23,/32,8,0,0,0,0,STUB: VULNERABLE
+241,fully signed,151612,HOSTPERL,0,0,8,65536,7,1,/23,/32,8,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+242,fully signed,9896,David Robb,0,0,8,0,2,0,/22,,2,0,0,0,0,STUB: VULNERABLE
+243,fully signed,37979,ThePacific.Net Ltd,0,0,8,0,1,0,/21,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+244,fully signed,131296,REXNETWORKS LIMITED,0,0,8,0,2,0,/22,,2,0,0,0,0,STUB: VULNERABLE
+245,fully signed,132722,Intellium Technology Limited,0,0,8,0,8,0,/22,,8,0,0,0,0,STUB: VULNERABLE
+246,fully signed,133096,MOTHERSHIP,0,0,8,0,3,0,/22,,3,0,0,0,0,STUB: VULNERABLE
+247,fully signed,133192,Ultimate Mobile limited,0,0,8,0,8,0,/24,,8,0,0,0,0,STUB: VULNERABLE
+248,fully signed,133393,Naki Host Limited,0,0,8,0,8,0,/24,,8,0,0,0,0,STUB: VULNERABLE
+249,fully signed,134673,Gisborne/Eastcoast Internet Services,0,0,8,0,5,0,/22,,5,0,0,0,0,STUB: VULNERABLE
+250,fully signed,135023,Maximum Control Limited,0,0,8,0,13,0,/22,,13,0,0,0,0,STUB: VULNERABLE
+251,fully signed,134359,PURELINK LIMITED,0,0,7,0,3,0,/22,,3,0,0,0,0,STUB: VULNERABLE
+252,fully signed,137448,ASB BANK LIMITED,0,0,7,0,10,0,/23,,10,0,0,0,0,STUB: VULNERABLE
+253,fully signed,133187,ASHNET LIMITED,0,0,6,65536,6,1,/22,/32,7,0,0,0,0,STUB: VULNERABLE
+254,fully signed,136463,WheroNet Limited,0,0,6,65536,6,1,/24,/32,7,0,0,0,0,STUB: VULNERABLE
+255,fully signed,139580,RIMU HOSTING LIMITED,0,0,6,4096,6,1,/24,/36,7,0,0,0,0,STUB: VULNERABLE
+256,fully signed,134433,REDSHIELD SECURITY LIMITED,0,0,6,64,6,1,/24,/42,7,0,0,0,0,STUB: VULNERABLE
+257,fully signed,24107,CommArc Consulting Ltd AS,0,0,6,0,8,0,/23,,8,0,0,0,0,STUB: VULNERABLE
+258,fully signed,133451,PC Soft Limited,0,0,6,0,4,0,/23,,4,0,0,0,0,STUB: UNRELIABLE
+259,fully signed,134378,Alchemy Networks Limited,0,0,6,0,6,0,/24,,6,0,0,0,0,STUB: VULNERABLE
+260,fully signed,151645,Ministry of Justice,0,0,6,0,6,0,/24,,6,0,0,0,0,STUB: VULNERABLE
+261,fully signed,131291,LANWorx Limited,0,0,5,1024,6,4,/23,/40,10,0,0,0,0,STUB: VULNERABLE
+262,fully signed,37999,Television New Zealand,0,0,5,0,5,0,/24,,5,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+263,fully signed,38319,"Lincoln University, Canterbury, New Zealand",0,0,5,0,5,0,/24,,5,0,0,0,0,STUB: VULNERABLE
+264,fully signed,45164,Allied Telesis Labs Limited,0,0,5,0,2,0,/22,,2,0,0,0,0,STUB: VULNERABLE
+265,fully signed,45620,Sky Network Television Ltd,0,0,5,0,6,0,/23,,6,0,0,0,0,STUB: VULNERABLE
+266,fully signed,58423,StrataNet,0,0,5,0,5,0,/24,,5,0,0,0,0,STUB: VULNERABLE
+267,fully signed,132745,Blast Internet Ltd,0,0,5,0,2,0,/22,,2,0,0,0,0,STUB: VULNERABLE
+268,fully signed,136964,NZ Safety Blackwoods,0,0,5,0,5,0,/24,,5,0,0,0,0,STUB: VULNERABLE
+269,fully signed,134967,TopQuality Limited,0,0,4,65536,5,1,/22,/32,6,0,0,0,0,STUB: VULNERABLE
+270,fully signed,136965,IT Live Ltd,0,0,4,65536,1,1,/22,/32,2,0,0,0,0,STUB: VULNERABLE
+271,fully signed,139020,CloudLink Communications,0,0,4,65536,2,1,/23,/32,3,0,0,0,0,STUB: VULNERABLE
+272,fully signed,132898,CHORUS NEW ZEALAND LIMITED,0,0,4,1,5,1,/22,/48,6,0,0,0,0,STUB: VULNERABLE
+273,fully signed,133950,Hoopla Hosting Limited,0,0,4,1,4,1,/24,/48,5,0,0,0,0,STUB: VULNERABLE
+274,fully signed,38079,Public Services Commission,0,0,4,0,4,0,/24,,4,0,0,0,0,STUB: VULNERABLE
+275,fully signed,38624,Paymark Limited,0,0,4,0,2,0,/23,,2,0,0,0,0,STUB: VULNERABLE
+276,fully signed,64015,Pure IP Limited,0,0,4,0,2,0,/22,,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+277,fully signed,132042,Manux Networks Ltd,0,0,4,0,6,0,/22,,6,0,0,0,0,STUB: VULNERABLE
+278,fully signed,132125,Braintrust Ltd,0,0,4,0,2,0,/22,,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+279,fully signed,132130,TRIKO SECURITY LIMITED,0,0,4,0,1,0,/22,,1,0,0,0,0,STUB: VULNERABLE
+280,fully signed,132509,Solarix Networks Limited,0,0,4,0,4,0,/24,,4,0,0,0,0,STUB: VULNERABLE
+281,fully signed,132583,ASI Solutions Limited,0,0,4,0,6,0,/23,,6,0,0,0,0,STUB: VULNERABLE
+282,fully signed,132697,Accelero Limited,0,0,4,0,1,0,/22,,1,0,0,0,0,STUB: VULNERABLE
+283,fully signed,133396,TEAMnetwork Systems Ltd,0,0,4,0,4,0,/24,,4,0,0,0,0,STUB: VULNERABLE
+284,fully signed,134110,MiIT Limited,0,0,4,0,5,0,/22,,5,0,0,0,0,STUB: VULNERABLE
+285,fully signed,134244,Orca Communications Ltd,0,0,4,0,1,0,/22,,1,0,0,0,0,STUB: VULNERABLE
+286,fully signed,135393,Kiwi VoIP,0,0,4,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+287,fully signed,138943,Connectnet Services Limited,0,0,4,0,4,0,/24,,4,0,0,0,0,STUB: VULNERABLE
+288,fully signed,139744,Health New Zealand,0,0,4,0,2,0,/23,,2,0,0,0,0,STUB: VULNERABLE
+289,fully signed,149052,KiwiData,0,0,4,0,6,0,/23,,6,0,0,0,0,STUB: VULNERABLE
+290,fully signed,56214,Zelan Ltd,0,0,3,65536,3,1,/24,/32,4,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+291,fully signed,45131,REANNZ Head Office,0,0,3,3,2,2,/23,/47,4,0,0,0,0,STUB: ACTIVE LOCAL ROV
+292,fully signed,681,University of Waikato,0,0,3,0,3,0,/24,,3,0,0,0,0,STUB: VULNERABLE
+293,fully signed,45359,MediaWorks Holdings Limited,0,0,3,0,3,0,/24,,3,0,0,0,0,STUB: VULNERABLE
+294,fully signed,55702,EASTERN INSTITUTE OF TECHNOLOGY,0,0,3,0,3,0,/24,,3,0,0,0,0,STUB: VULNERABLE
+295,fully signed,132003,Network Research Lab,0,0,3,0,2,0,/23,,2,0,0,0,0,STUB: ACTIVE LOCAL ROV
+296,fully signed,132712,Daifuku Oceania,0,0,3,0,3,0,/24,,3,0,0,0,0,STUB: VULNERABLE
+297,fully signed,136500,NorthCloud Limited,0,0,3,0,2,0,/23,,2,0,0,0,0,STUB: VULNERABLE
+298,fully signed,61025,CoCCA Registry Services (NZ) Limited,0,0,2,131072,2,2,/24,/32,4,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+299,fully signed,135606,Warp Speed Computers Limited,0,0,2,65536,2,1,/24,/32,3,0,0,0,0,STUB: VULNERABLE
+300,fully signed,137257,Localhost Limited,0,0,2,65536,3,1,/23,/32,4,0,0,0,0,STUB: VULNERABLE
+301,fully signed,139336,Freedom Internet Ltd.,0,0,2,65536,2,1,/24,/32,3,0,0,0,0,STUB: VULNERABLE
+302,fully signed,153312,BTIT Consulting Limited,0,0,2,65536,1,4,/23,/32,5,0,0,0,0,STUB: VULNERABLE
+303,fully signed,153399,Tu Atea Limited,0,0,2,65536,1,1,/23,/32,2,0,0,0,0,STUB: VULNERABLE
+304,fully signed,133370,TODD ENERGY LIMITED,0,0,2,512,2,2,/24,/40,4,0,0,0,0,STUB: VULNERABLE
+305,fully signed,141413,KAMAR Limited,0,0,2,2,2,2,/24,/48,4,0,0,0,0,STUB: VULNERABLE
+306,fully signed,150154,CloudSquared,0,0,2,2,3,2,/23,/47,5,0,0,0,0,STUB: VULNERABLE
+307,fully signed,45586,Auckland Grammar School,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+308,fully signed,58631,Vista Group (NZ) Limited,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+309,fully signed,132875,National Pacs Limited,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+310,fully signed,136584,VoIP Line Telecom Pty. Ltd.,0,0,2,1,1,1,/23,/48,2,0,0,0,0,STUB: VULNERABLE
+311,fully signed,136797,Turbo I.T Limited,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+312,fully signed,138973,Campbell Technology Limited,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+313,fully signed,139054,Auckland Data Centre Limited,0,0,2,1,1,1,/23,/48,2,0,0,0,0,STUB: VULNERABLE
+314,fully signed,149301,Askja Telecom Limited,0,0,2,1,1,1,/23,/48,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+315,fully signed,154643,Magnificent Limited,0,0,2,1,2,1,/24,/48,3,0,0,0,0,STUB: VULNERABLE
+316,fully signed,154796,Metaname,0,0,2,1,1,1,/23,/48,2,0,0,0,0,STUB: VULNERABLE
+317,fully signed,17542,New Zealand Institute for Bioeconomy Science Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+318,fully signed,18378,National Institute of Water and Atmospheric Research Ltd,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+319,fully signed,24548,ASN for Trusted Partner Peering,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+320,fully signed,38473,New Zealand Institute for Bioeconomy Science Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+321,fully signed,38881,NZ Lotteries Commission,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+322,fully signed,64076,CloudSource IT Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+323,fully signed,131287,Yonder.Co.Nz Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+324,fully signed,132027,Hastings District Council,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+325,fully signed,132058,VIAN Limited,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+326,fully signed,132727,Strata Networks Ltd,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+327,fully signed,133218,Softsource Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+328,fully signed,133578,DOERS NETWORKS LIMITED,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+329,fully signed,133884,Airways Corporation of New Zealand,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+330,fully signed,133915,Organization: Powerco NZ Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+331,fully signed,133920,TSB Bank Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+332,fully signed,134988,Gateway Teleport Ltd.,0,0,2,0,2,0,/23,,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+333,fully signed,135344,Transactor Technologies Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+334,fully signed,135400,Contact Energy Limited,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+335,fully signed,135403,Auckland Transport,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+336,fully signed,135428,Fire and Emergency New Zealand,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+337,fully signed,136960,ARTHUR J. GALLAGHER & CO (NZ) LIMITED,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+338,fully signed,138041,Telco2 Limited,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+339,fully signed,138360,Southern Cross Medical Care Society,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+340,fully signed,139310,Mackenzie Agricultural Technologies,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+341,fully signed,139707,Radford Software Limited,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+342,fully signed,139861,Cloud Torque Global Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+343,fully signed,141186,Forsyth Barr Limited,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+344,fully signed,141693,Unix Co LTD,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+345,fully signed,141769,iTCo Solutions Limited,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+346,fully signed,149310,Layer3 Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+347,fully signed,149820,Epworth Corporation Limited,0,0,2,0,3,0,/23,,3,0,0,0,0,STUB: VULNERABLE
+348,fully signed,150287,Tuatahi First Fibre Limited,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+349,fully signed,151191,Select Solutions Limited,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+350,fully signed,151839,OJI FIBRE SOLUTIONS,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: VULNERABLE
+351,fully signed,152596,Rodney Broadband Limited,0,0,2,0,1,0,/23,,1,0,0,0,0,STUB: UNRELIABLE
+352,fully signed,199334,RIGIL WEB TECHNOLOGIES LIMITED,0,0,2,0,2,0,/24,,2,0,0,0,0,STUB: VULNERABLE
+353,fully signed,139074,Prodigi Technology Services Limited - Community ISP,0,0,1,256,1,1,/24,/40,2,0,0,0,0,STUB: VULNERABLE
+354,fully signed,152180,1C Limited,0,0,1,256,1,1,/24,/40,2,0,0,0,0,STUB: VULNERABLE
+355,fully signed,139686,Free Range Cloud Hosting Inc,0,0,1,7,1,7,/24,/48,8,0,0,0,0,STUB: VULNERABLE
+356,fully signed,24511,NET TRUST LIMITED,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+357,fully signed,38037,InternetNZ Lab,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+358,fully signed,38605,"Rakon, Auckland,",0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+359,fully signed,58624,End 2 End Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+360,fully signed,133608,Liverton Security Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+361,fully signed,134372,L. EDWARDS & SON LIMITED t/a VisionLab,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+362,fully signed,135642,VetNZ Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+363,fully signed,147012,Liverton Security,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+364,fully signed,150723,Mega Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+365,fully signed,151475,Caduceus Systems Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+366,fully signed,152108,NATC Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+367,fully signed,152657,Department of Conservation,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+368,fully signed,152909,SaferCities,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+369,fully signed,153850,Resolve Technology Limited,0,0,1,1,1,1,/24,/48,2,0,0,0,0,STUB: VULNERABLE
+370,fully signed,7599,Advanced Management Systems Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+371,fully signed,9483,Flatnet Networks,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+372,fully signed,17792,Metservice,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+373,fully signed,45476,PROPHARMA Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+374,fully signed,55435,Whangarei District Council,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+375,fully signed,55860,Foodstuffs SI Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+376,fully signed,63979,TALK A CLOUD LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+377,fully signed,131167,ST JOHN NZ LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+378,fully signed,131174,Two Degrees Mobile Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+379,fully signed,131196,Enable Networks,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+380,fully signed,131254,Northpower Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+381,fully signed,132174,Matrix Security Group Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+382,fully signed,132409,Museum of New Zealand Te Papa Tongarewa,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+383,fully signed,132695,Optimation New Zealand Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+384,fully signed,132822,Fidelity Life Assurance Company Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+385,fully signed,133154,Gisborne District Council,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+386,fully signed,133214,Justinternet Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+387,fully signed,133427,Selwyn District Council,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+388,fully signed,133741,Waka Kotahi NZ Transport Agency,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+389,fully signed,134227,WAND FAUCET-controlled multi-vendor production OpenFlow network,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+390,fully signed,134744,Countrynet NZ Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+391,fully signed,134818,Epsom Girls Grammar School,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+392,fully signed,135142,Enigma Solutions Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+393,fully signed,135157,Hilton Haulage Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+394,fully signed,135431,EASTERN INSTITUTE OF TECHNOLOGY,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+395,fully signed,136440,VALENTIA TECHNOLOGIES (NZ) LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+396,fully signed,136953,VOIP HQ LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+397,fully signed,136980,THE CO-OPERATIVE BANK LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+398,fully signed,138976,NEW ZEALAND PHARMACEUTICALS LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+399,fully signed,139200,Arthur D. Riley and Company Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+400,fully signed,139681,Dynamic Computer Services Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+401,fully signed,139876,COSCO SHIPPING LINES (NEW ZEALAND) LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+402,fully signed,140089,Turners Automotive Group Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+403,fully signed,140679,Our School Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+404,fully signed,141040,CHELMER LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+405,fully signed,141382,Fulton Hogan Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+406,fully signed,142602,Contact Energy Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+407,fully signed,150134,Whanganui District Health Board,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+408,fully signed,150795,Braintrust Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+409,fully signed,151607,Christchurch International Airport Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+410,fully signed,152106,Turners and Growers Fresh Ltd,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+411,fully signed,152653,Chorus New Zealand Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+412,fully signed,152851,RJOC Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+413,fully signed,153173,Information Technology Consultants Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+414,fully signed,153180,Exaba Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+415,fully signed,153306,VOIP HQ LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+416,fully signed,154275,Silver Fern Farms Limited,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+417,fully signed,154620,ARRAY HEALTH SOLUTIONS LIMITED,0,0,1,0,1,0,/24,,1,0,0,0,0,STUB: VULNERABLE
+418,fully signed,138399,VADACOM LIMITED,0,0,0,65536,0,1,,/32,1,0,0,0,0,STUB: VULNERABLE
+419,fully signed,136409,Daifuku Infrastructure OOB,0,0,0,2,0,2,,/48,2,0,0,0,0,STUB: VULNERABLE
+420,fully signed,138465,Kaelem Chandra,0,0,0,1,0,1,,/48,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+421,fully signed,151642,Netvine LTD,0,0,0,1,0,1,,/48,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
+422,fully signed,201517,Tawhero Technology Limited,0,0,0,1,0,1,,/48,1,0,0,0,0,STUB: PASSIVE (Clean Pipe)
