@@ -1,49 +1,49 @@
     [*] Loading Data for ROA Strategy Report...
-        - Loading Cones from final_as_rank.csv... OK (88082 ASNs)
+        - Loading Cones from final_as_rank.csv... OK (88261 ASNs)
         - Loading Graph from data/downstream_graph.json... OK
-        - Loading ASN data from packed file... OK (126,375 records)
+        - Loading ASN data from packed file... OK (126,562 records)
 
     ===============================================================================================
     1. NOT SIGNED, BY ROV COVERAGE TYPE
     -----------------------------------------------------------------------------------------------
     ASN      | CC | Cone     | State                      | Signed%  | Name
     -----------------------------------------------------------------------------------------------
-    AS33891  | DE | 46239    | NOT SIGNED (ROV LOCAL)     |   0.0%  | Core-Backbone GmbH
-    AS48185  | BE | 29059    | NOT SIGNED (ROV PARTIAL)   |   0.0%  | team.blue NV
-    AS29632  | DE | 28967    | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Netassist International EOOD
-    AS56662  | PL | 11578    | NOT SIGNED (ROV PARTIAL)   |   0.0%  | Marcin Gondek
-    AS16735  | BR | 2224     | NOT SIGNED (ROV LOCAL)     |   0.0%  | Algar Telecom
-    AS1031   | US | 1321     | NOT SIGNED (ROV PARTIAL)   |   0.0%  | PEER 1031 LLC
-    AS35598  | RU | 1038     | NOT SIGNED (ROV PARTIAL)   |   0.0%  | INETCOM CARRIER LLC
-    AS4635   | HK | 776      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | HKIX Route Servers
-    AS62255  | SI | 731      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | BiMajLink d.o.o.
-    AS24115  | SG | 499      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Equinix IX
-    AS205794 | CN | 345      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | JINZE YANG
-    AS3204   | EE | 286      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | xTom OU
-    AS62081  | PL | 276      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Stowarzyszenie e-Poludnie
-    AS11664  | AR | 203      | NOT SIGNED (ROV LOCAL)     |   0.0%  | Techtel LMDS Comunicaciones Interactivas S.A.
-    AS8732   | RU | 192      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | JSC Comcor
+    AS33891  | DE | 45215    | NOT SIGNED (ROV LOCAL)     |   0.0%  | Core-Backbone GmbH
+    AS48185  | GB | 29099    | NOT SIGNED (ROV PARTIAL)   |   0.0%  | team.blue NV
+    AS29632  | DE | 28470    | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Netassist International EOOD
+    AS56662  | PL | 11623    | NOT SIGNED (ROV PARTIAL)   |   0.0%  | Marcin Gondek
+    AS16735  | BR | 2259     | NOT SIGNED (ROV LOCAL)     |   0.0%  | Algar Telecom
+    AS1031   | BR | 1257     | NOT SIGNED (ROV PARTIAL)   |   0.0%  | PEER 1031 LLC
+    AS35598  | RU | 1112     | NOT SIGNED (ROV PARTIAL)   |   0.0%  | INETCOM CARRIER LLC
+    AS41051  | CH | 944      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Default Gateway GmbH
+    AS4635   | HK | 771      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | HKIX Route Servers
+    AS62255  | RU | 754      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | BiMajLink d.o.o.
+    AS205794 | CN | 343      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | JINZE YANG
+    AS3204   | EE | 279      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | xTom OU
+    AS62081  | PL | 275      | NOT SIGNED (ROV UPSTREAM)  |   0.0%  | Stowarzyszenie e-Poludnie
+    AS11664  | AR | 205      | NOT SIGNED (ROV LOCAL)     |   0.0%  | Techtel LMDS Comunicaciones Interactivas S.A.
+    AS8732   | RU | 193      | NOT SIGNED (ROV PARTIAL)   |   0.0%  | JSC Comcor
 
     ===============================================================================================
     2. SIGNED (NO ROV)
     -----------------------------------------------------------------------------------------------
     ASN      | CC | Cone     | Signed%  | Name
     -----------------------------------------------------------------------------------------------
-    AS6461   | US | 74256    | 100.0%  | Zayo Bandwidth
-    AS17639  | PH | 43037    |  97.3%  | Converge ICT Solutions Inc.
-    AS204457 | TR | 41973    | 100.0%  | Atlantis Telekomunikasyon Bilisim Hizmetleri 
-    AS1836   | CH | 13461    |  99.9%  | green.ch AG
-    AS12389  | RU | 11700    |  99.1%  | PJSC Rostelecom
-    AS38001  | SG | 6120     | 100.0%  | NewMedia Express Pte. Ltd.
-    AS15830  | NL | 2987     | 100.0%  | Equinix, Inc.
-    AS42708  | SE | 2862     | 100.0%  | Glesys AB
-    AS401753 | VG | 2756     | 100.0%  | BIXCE Inc
-    AS4755   | IN | 2649     | 100.0%  | TATA Communications (formerly VSNL)
-    AS14840  | BR | 1938     | 100.0%  | BR.DIGITAL 
-    AS29504  | CZ | 1280     | 100.0%  | Freenet Liberec, z.s.
-    AS58717  | BD | 970      |  97.8%  | Summit Communications Ltd
-    AS59919  | IT | 957      | 100.0%  | Brainbox S.r.l.
-    AS9930   | MY | 938      |  99.7%  | TIME dotCom Bhd
+    AS6461   | US | 74405    | 100.0%  | Zayo Bandwidth
+    AS2914   | US | 72323    | 100.0%  | NTT America, Inc.
+    AS17639  | PH | 43042    |  97.3%  | Converge ICT Solutions Inc.
+    AS1836   | CH | 13597    |  99.9%  | green.ch AG
+    AS12389  | RU | 11753    |  99.1%  | PJSC Rostelecom
+    AS38001  | SG | 7774     | 100.0%  | NewMedia Express Pte. Ltd.
+    AS15830  | US | 2912     | 100.0%  | Equinix, Inc.
+    AS42708  | SE | 2866     | 100.0%  | Glesys AB
+    AS401753 | VG | 2648     | 100.0%  | BIXCE Inc
+    AS4755   | IN | 2642     | 100.0%  | TATA Communications (formerly VSNL)
+    AS14840  | BR | 2093     | 100.0%  | BR.DIGITAL 
+    AS29504  | CZ | 1279     | 100.0%  | Freenet Liberec, z.s.
+    AS59919  | IT | 982      | 100.0%  | Brainbox S.r.l.
+    AS58717  | BD | 967      |  95.7%  | Summit Communications Ltd
+    AS9930   | MY | 961      |  99.7%  | TIME dotCom Bhd
 
     ===============================================================================================
     3. WEIGHTED OUTREACH TARGETS
@@ -55,30 +55,30 @@
     -----------------------------------------------------------------------------------------------
     ASN      | CC | Cone     | Opportunity        | Name
     -----------------------------------------------------------------------------------------------
-    AS1299   | SE | 73027    | 21.69              | Arelion (fka. Telia Carrier)
-    AS3356   | US | 76494    | 21.49              | Lumen (Level 3)
-    AS174    | US | 75460    | 21.45              | Cogent Communications, LLC
-    AS3257   | US | 72437    | 21.29              | GTT Communications Inc.
-    AS6453   | US | 71928    | 21.26              | TATA Communications (America) Inc
-    AS6939   | US | 71064    | 21.19              | Hurricane Electric LLC
-    AS2914   | US | 72461    | 21.11              | NTT America, Inc.
-    AS6762   | IT | 71434    | 21.09              | Telecom Italia Sparkle (Seabone)
-    AS6461   | US | 74256    | 21.06              | Zayo Bandwidth
-    AS3491   | HK | 71606    | 20.95              | PCCW Global (HK) Ltd.
-    AS3320   | DE | 71388    | 20.89              | Deutsche Telekom AG
-    AS12956  | ES | 71635    | 20.86              | Telxius (Telefonica Global)
-    AS5511   | FR | 71448    | 20.85              | Orange S.A.
-    AS9002   | GB | 44328    | 20.80              | RETN Limited
-    AS4637   | HK | 5573     | 20.72              | Telstra International Limited
-    AS4755   | IN | 2649     | 20.65              | TATA Communications (formerly VSNL)
-    AS16735  | BR | 2224     | 20.65              | Algar Telecom
-    AS8220   | GB | 6813     | 20.63              | COLT
-    AS9583   | IN | 540      | 20.59              | Sify Limited
-    AS7713   | ID | 3638     | 20.58              | PT Telkom Indonesia Tbk
-    AS7473   | SG | 313      | 20.58              | Singapore Telecommunications Ltd
-    AS8966   | AE | 6103     | 20.57              | Etisalat (E&)
-    AS23764  | HK | 1676     | 20.53              | China Telecom Global
-    AS136106 | ID | 718      | 20.53              | PT Mega Akses Persada
-    AS31133  | RU | 2801     | 20.19              | PJSC MegaFon
+    AS1299   | US | 73179    | 21.70              | Arelion (fka. Telia Carrier)
+    AS3356   | US | 76569    | 21.49              | Lumen (Level 3)
+    AS174    | US | 75528    | 21.45              | Cogent Communications, LLC
+    AS3257   | US | 72458    | 21.29              | GTT Communications Inc.
+    AS6453   | US | 71924    | 21.23              | TATA Communications (America) Inc
+    AS6939   | US | 71074    | 21.17              | Hurricane Electric LLC
+    AS2914   | US | 72323    | 21.12              | NTT America, Inc.
+    AS6762   | IT | 71454    | 21.07              | Telecom Italia Sparkle (Seabone)
+    AS6461   | US | 74405    | 21.05              | Zayo Bandwidth
+    AS3491   | US | 71669    | 20.95              | PCCW Global (HK) Ltd.
+    AS3320   | DE | 71399    | 20.88              | Deutsche Telekom AG
+    AS5511   | FR | 71333    | 20.86              | Orange S.A.
+    AS12956  | US | 71658    | 20.82              | Telxius (Telefonica Global)
+    AS9002   | RU | 44372    | 20.74              | RETN Limited
+    AS4637   | US | 5683     | 20.67              | Telstra International Limited
+    AS4755   | IN | 2642     | 20.61              | TATA Communications (formerly VSNL)
+    AS8220   | US | 7187     | 20.59              | COLT
+    AS16735  | BR | 2259     | 20.57              | Algar Telecom
+    AS9583   | IN | 548      | 20.55              | Sify Limited
+    AS7473   | US | 305      | 20.54              | Singapore Telecommunications Ltd
+    AS7713   | ID | 3603     | 20.53              | PT Telkom Indonesia Tbk
+    AS8966   | US | 6828     | 20.52              | Etisalat (E&)
+    AS23764  | HK | 1615     | 20.48              | China Telecom Global
+    AS136106 | ID | 712      | 20.48              | PT Mega Akses Persada
+    AS31133  | RU | 2807     | 20.20              | PJSC MegaFon
 
     [+] Saved strategy to roa_strategy_weighted_v2.csv

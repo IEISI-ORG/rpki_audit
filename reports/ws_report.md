@@ -3,15 +3,15 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: WS (Samoa)
     ====================================================================================================
-    Total Networks:      11
+    Total Networks:      10
     Total Cone Gravity:  1
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):     4 (36.4%) -> Protects 100.0% of Traffic
-    VULNERABLE NETWORKS:         2 (18.2%) -> Exposes  0.0% of Traffic
+    SECURE (ACTIVE/PASSIVE):     4 (40.0%) -> Protects 100.0% of Traffic
+    VULNERABLE NETWORKS:         1 (10.0%) -> Exposes  0.0% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        2 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict     1 (50.0%)   IPv6 verdict     1 (50.0%)
-      VULNERABLE main verdict     1 (50.0%)   IPv6 verdict     1 (50.0%)
+    Seen in IPv6:        1 networks (verdict from IPv6 providers only, column v6_verdict)
+      SECURE     main verdict     1 (100.0%)   IPv6 verdict     1 (100.0%)
+      VULNERABLE main verdict     0 ( 0.0%)   IPv6 verdict     0 ( 0.0%)
 
     ====================================================================================================
      THE WS CORE (Top 20 Networks)
@@ -20,7 +20,6 @@
     -------------------------------------------------------------------------------------------------------------------------------------
     AS17993  | ACTIVE LOCAL ROV               | -                              | 1        | 100%   | Vodafone Samoa Limited
     AS139679 | STUB: VULNERABLE               | -                              | 0        | -      | Office of the Electoral Commission
-    AS153053 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Lesamoa.net
     AS150321 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | Secretariat of the Pacific Regional Envi
     AS217905 | NOT ROUTED                     | -                              | 0        | -      | Veltrion Technologies Ltd
     AS9218   | NOT ROUTED                     | -                              | 0        | -      | WISEVAN GUARD Limited
@@ -40,6 +39,5 @@
     #3   | AS4826   | 1          | ACTIVE LOCAL ROV               | Vocus Connect International Backbone
     #4   | AS6939   | 1          | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
     #5   | AS174    | 1          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
-    #6   | AS18400  | 1          | VULNERABLE                     | Xtreme Networks Limited
-    #7   | AS132528 | 1          | PARTIAL: VULNERABLE (Mixed)    | DIGICEL (AUS) PTY LTD
-    #8   | AS38800  | 1          | STUB: VOLATILE                 | Digicel Samoa Ltd
+    #6   | AS132528 | 1          | PARTIAL: VULNERABLE (Mixed)    | DIGICEL (AUS) PTY LTD
+    #7   | AS38800  | 1          | STUB: VOLATILE                 | Digicel Samoa Ltd

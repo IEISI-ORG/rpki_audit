@@ -3,14 +3,14 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: ZA (South Africa)
     ====================================================================================================
-    Total Networks:      751
-    Total Cone Gravity:  853
+    Total Networks:      724
+    Total Cone Gravity:  911
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):   133 (17.7%) -> Protects 9.7% of Traffic
-    VULNERABLE NETWORKS:       511 (68.0%) -> Exposes  57.3% of Traffic
+    SECURE (ACTIVE/PASSIVE):   126 (17.4%) -> Protects 31.9% of Traffic
+    VULNERABLE NETWORKS:       495 (68.4%) -> Exposes  40.2% of Traffic
     ------------------------------------------------------------
     Seen in IPv6:        302 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict    53 (17.5%)   IPv6 verdict    89 (29.5%)
+      SECURE     main verdict    57 (18.9%)   IPv6 verdict    91 (30.1%)
       VULNERABLE main verdict   236 (78.1%)   IPv6 verdict   202 (66.9%)
 
     ====================================================================================================
@@ -18,51 +18,51 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS37271  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 181      | -      | Workonline Communications(Pty) Ltd
-    AS16637  | REGRESSED                      | REGRESSED                      | 89       | -      | MTN SA (Bayobab)
-    AS3741   | REGRESSED                      | REGRESSED                      | 87       | -      | Dimension Data
-    AS36994  | REGRESSED                      | REGRESSED                      | 59       | -      | Vodacom
-    AS5713   | REGRESSED                      | REGRESSED                      | 44       | -      | Telkom SA Ltd.
+    AS60171  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 213      | 98%    | AFR-IX TELECOM S.A.
+    AS37271  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 185      | 1%     | Workonline Communications(Pty) Ltd
+    AS3741   | REGRESSED                      | REGRESSED                      | 91       | 2%     | Dimension Data
+    AS16637  | REGRESSED                      | REGRESSED                      | 84       | 0%     | MTN SA (Bayobab)
     AS37497  | VOLATILE                       | VOLATILE                       | 41       | -      | Network Platforms (PTY) LTD
-    AS328748 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 37       | -      | Agile Solutions Provider (PTY) LTD
-    AS327782 | REGRESSED                      | REGRESSED                      | 34       | -      | Metrofibre Networx
-    AS327693 | VULNERABLE                     | VULNERABLE                     | 28       | -      | Echotel Pty Ltd
-    AS9129   | VULNERABLE                     | VULNERABLE                     | 27       | 0%     | MTN Business Kenya
-    AS36874  | REGRESSED                      | REGRESSED                      | 19       | -      | Cybersmart
-    AS37239  | REGRESSED                      | REGRESSED                      | 14       | -      | ICTGlobe Management (Pty) Ltd
+    AS327782 | REGRESSED                      | REGRESSED                      | 35       | 0%     | Metrofibre Networx
+    AS327693 | VULNERABLE                     | VULNERABLE                     | 28       | 84%    | Echotel Pty Ltd
+    AS36874  | REGRESSED                      | REGRESSED                      | 19       | 0%     | Cybersmart
     AS37731  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 14       | -      | Web Squad Connect (Pty) Ltd
     AS37179  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 14       | -      | Africa Independent Network Exchange (Pty
-    AS328333 | REGRESSED                      | REGRESSED                      | 13       | -      | Fixed Mobile Telecommunications (Pty) LT
-    AS37358  | REGRESSED                      | REGRESSED                      | 11       | -      | BitCo
-    AS37153  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 9        | -      | Xneelo (Pty) Ltd
-    AS11845  | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 8        | -      | Vox Telecom Ltd
-    AS32437  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 8        | -      | Webdev CC T/A Cybertek
-    AS37680  | VOLATILE                       | VOLATILE                       | 8        | -      | Cool Ideas Service Provider (Pty) Ltd
+    AS37239  | REGRESSED                      | REGRESSED                      | 14       | 1%     | ICTGlobe Management (Pty) Ltd
+    AS328333 | REGRESSED                      | REGRESSED                      | 13       | 10%    | Fixed Mobile Telecommunications (Pty) LT
+    AS10798  | PARTIAL: VULNERABLE (Mixed)    | -                              | 11       | 0%     | The Standard Bank of South Africa (Propr
+    AS37358  | REGRESSED                      | REGRESSED                      | 11       | 3%     | BitCo
+    AS37153  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 10       | 0%     | Xneelo (Pty) Ltd
+    AS37680  | VOLATILE                       | VOLATILE                       | 8        | 92%    | Cool Ideas Service Provider (Pty) Ltd
+    AS11845  | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 8        | 97%    | Vox Telecom Ltd
+    AS32437  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 8        | 0%     | Webdev CC T/A Cybertek
+    AS37236  | REGRESSED                      | REGRESSED                      | 7        | 0%     | Reflex Solutions
+    AS25818  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 7        | -      | CMC NETWORK (PTY) LTD
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to ZA?)
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS37100  | 130        | ACTIVE LOCAL ROV               | SEACOM Limited
+    #1   | AS37100  | 122        | ACTIVE LOCAL ROV               | SEACOM Limited
     #2   | AS3741   | 98         | REGRESSED                      | Dimension Data
     #3   | AS37271  | 73         | PARTIAL: VULNERABLE (Mixed)    | Workonline Communications(Pty) Ltd
-    #4   | AS6939   | 64         | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
-    #5   | AS30844  | 50         | PARTIAL: VULNERABLE (Mixed)    | Liquid Intelligent Technologies 
-    #6   | AS60171  | 46         | ACTIVE LOCAL ROV               | AFR-IX TELECOM S.A.
+    #4   | AS6939   | 67         | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
+    #5   | AS30844  | 48         | PARTIAL: VULNERABLE (Mixed)    | Liquid Intelligent Technologies 
+    #6   | AS60171  | 44         | ACTIVE LOCAL ROV               | AFR-IX TELECOM S.A.
     #7   | AS5713   | 40         | REGRESSED                      | Telkom SA Ltd.
-    #8   | AS174    | 33         | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
-    #9   | AS37662  | 31         | PARTIAL: VULNERABLE (Mixed)    | West Indian Ocean Cable Company (WIOCC)
-    #10  | AS327782 | 28         | REGRESSED                      | Metrofibre Networx
-    #11  | AS327693 | 28         | VULNERABLE                     | Echotel Pty Ltd
-    #12  | AS328748 | 27         | PARTIAL: VULNERABLE (Mixed)    | Agile Solutions Provider (PTY) LTD
-    #13  | AS37497  | 26         | VOLATILE                       | Network Platforms (PTY) LTD
-    #14  | AS37468  | 23         | VOLATILE                       | Angola Cables
+    #8   | AS174    | 34         | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
+    #9   | AS327782 | 29         | REGRESSED                      | Metrofibre Networx
+    #10  | AS37662  | 27         | PARTIAL: VULNERABLE (Mixed)    | West Indian Ocean Cable Company (WIOCC)
+    #11  | AS327693 | 27         | VULNERABLE                     | Echotel Pty Ltd
+    #12  | AS37497  | 26         | VOLATILE                       | Network Platforms (PTY) LTD
+    #13  | AS328748 | 26         | PARTIAL: VULNERABLE (Mixed)    | Agile Solutions Provider (PTY) LTD
+    #14  | AS37468  | 22         | ACTIVE LOCAL ROV               | Angola Cables
     #15  | AS36874  | 20         | REGRESSED                      | Cybersmart
-    #16  | AS36994  | 19         | REGRESSED                      | Vodacom
+    #16  | AS36994  | 18         | REGRESSED                      | Vodacom
     #17  | AS37358  | 17         | REGRESSED                      | BitCo
-    #18  | AS37179  | 17         | PARTIAL: VULNERABLE (Mixed)    | Africa Independent Network Exchange (Pty
-    #19  | AS328333 | 17         | REGRESSED                      | Fixed Mobile Telecommunications (Pty) LT
+    #18  | AS328333 | 17         | REGRESSED                      | Fixed Mobile Telecommunications (Pty) LT
+    #19  | AS37179  | 16         | PARTIAL: VULNERABLE (Mixed)    | Africa Independent Network Exchange (Pty
     #20  | AS37731  | 14         | PARTIAL: VULNERABLE (Mixed)    | Web Squad Connect (Pty) Ltd
 
     ====================================================================================================
@@ -72,26 +72,24 @@
     E.g. Hurricane Electric gives its peers IPv6 transit and filters invalids (reports/he_ipv6_peering.md).
     ASN      | Verdict                        | IPv6 Verdict                   | v6 dirty/feeds | Name
     ------------------------------------------------------------------------------------------------------------------------
-    AS37271  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/4            | Workonline Communications(Pty) Ltd
     AS37731  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | Web Squad Connect (Pty) Ltd
-    AS41033  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | D2CLOUD NETWORK SERVICES (PTY) LTD
-    AS37650  | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | CM Value Added Services (Pty) Ltd
-    AS328270 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | WTTX Communications (PTY) LTD
-    AS328512 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | Backspace Technologies (Pty) Ltd
+    AS37153  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 2/2            | Xneelo (Pty) Ltd
     AS328434 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | Netovate (PTY) LTD
-    AS328608 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | Africa on Cloud
+    AS328270 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | WTTX Communications (PTY) LTD
     AS329289 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Novasys IT (Pty) Ltd
-    AS329785 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Boland Connect (PTY) Ltd
-    AS328397 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | LUCKY CONNECT TECHNOLOGIES (PTY) LTD
+    AS329350 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | MTD Networx
     AS328388 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Internet NS (Pty) Ltd
     AS328384 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | ComX Networks (PTY) LTD
-    AS328306 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Avanti Communications South Africa (Pty)
+    AS328397 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | LUCKY CONNECT TECHNOLOGIES (PTY) LTD
     AS328336 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Rosewill Trading 324
     AS328350 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Network & Computing Consultants (Pty) Lt
     AS328464 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | The Computer Shop Plett
     AS328483 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Comput8 IT (Pty) Ltd
+    AS328125 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Forbtech
+    AS328170 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | DataKeepers (Pty) Ltd
+    AS328167 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | TWK Communications
     AS328041 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Hollywood Sportsbook Holdings (PTY) Ltd
-    AS328024 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | JACQCO MANAGEMENT CC
+    AS328306 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Avanti Communications South Africa (Pty)
     AS328209 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Velocity Trade Financial Services (Pty) 
     AS328948 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | NETELLIGENT CONSULTING cc
     AS328917 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Sonic Computers & Wi-Fi cc
@@ -101,4 +99,6 @@
     AS327808 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | TESUCO TELECOMMUNICATIONS (PTY) LTD
     AS327966 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | FJ Wiese CC
     AS327960 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | PC Maniacs (Pty) Ltd
+    AS328024 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | JACQCO MANAGEMENT CC
     AS327889 | STUB: PASSIVE (Clean Pipe)     | STUB: VULNERABLE               | 1/3            | Watchtower Bible and Tract Society of So
+    AS327923 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | South African Bankers Services Company L

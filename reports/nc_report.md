@@ -19,20 +19,20 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS18200  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 12       | 100%   | Office des Postes et Telecommunications 
+    AS147030 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Mynet
     AS140718 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | ENGIE PACIFIQUE INFORMATIQUE
     AS141197 | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | -      | Pacific Community
-    AS141695 | STUB: VULNERABLE               | -                              | 0        | -      | Pacific Community
-    AS147030 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Mynet
     AS149003 | NOT ROUTED                     | -                              | 0        | -      | CAN'L
     AS149520 | NOT ROUTED                     | -                              | 0        | -      | THEMIS
     AS24053  | NOT ROUTED                     | -                              | 0        | -      | Data Services Pacific
-    AS17480  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 99%    | CANL
-    AS56089  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | OFFRATEL
+    AS17480  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | CANL
     AS56055  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | Micro Logic Systems
+    AS56089  | STUB: FORTUITOUS ROV           | STUB: FORTUITOUS ROV           | 0        | 100%   | OFFRATEL
+    AS136417 | STUB: VULNERABLE               | -                              | 0        | -      | Canal+ Tech SAS
     AS136402 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Nautile SARL
     AS137243 | STUB: PASSIVE (Clean Pipe)     | -                              | 0        | -      | INGENIERIE DES SYSTEMES DES INFORMATIONS
-    AS132079 | NOT ROUTED                     | -                              | 0        | -      | Office des Postes et Telecommunications 
     AS131248 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | GOTV
+    AS132079 | NOT ROUTED                     | -                              | 0        | -      | Office des Postes et Telecommunications 
     AS131995 | STUB: VULNERABLE               | -                              | 0        | -      | XLPM
     AS134405 | STUB: PASSIVE (Clean Pipe)     | STUB: PASSIVE (Clean Pipe)     | 0        | -      | Data Services Pacific
     AS45345  | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | 100%   | Nautile
@@ -46,6 +46,4 @@
     #1   | AS18200  | 11         | ACTIVE LOCAL ROV               | Office des Postes et Telecommunications 
     #2   | AS38195  | 1          | ACTIVE LOCAL ROV               | Superloop
     #3   | AS174    | 1          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
-    #4   | AS45355  | 1          | ACTIVE LOCAL ROV               | Digicel Fiji Limited
-    #5   | AS4638   | 1          | REGRESSED                      | Telecom Fiji Limited
-    #6   | AS56055  | 1          | STUB: FORTUITOUS ROV           | Micro Logic Systems
+    #4   | AS56055  | 1          | STUB: FORTUITOUS ROV           | Micro Logic Systems
