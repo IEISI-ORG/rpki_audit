@@ -3,11 +3,11 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: PK (Pakistan)
     ====================================================================================================
-    Total Networks:      468
-    Total Cone Gravity:  463
+    Total Networks:      469
+    Total Cone Gravity:  462
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):    14 ( 3.0%) -> Protects 4.8% of Traffic
-    VULNERABLE NETWORKS:       291 (62.2%) -> Exposes  93.5% of Traffic
+    SECURE (ACTIVE/PASSIVE):    14 ( 3.0%) -> Protects 4.3% of Traffic
+    VULNERABLE NETWORKS:       291 (62.0%) -> Exposes  93.9% of Traffic
     ------------------------------------------------------------
     Seen in IPv6:        108 networks (verdict from IPv6 providers only, column v6_verdict)
       SECURE     main verdict     3 ( 2.8%)   IPv6 verdict     4 ( 3.7%)
@@ -18,26 +18,26 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS17557  | REGRESSED                      | REGRESSED                      | 221      | 4%     | Pakistan Telecommunication Company Limit
-    AS138423 | REGRESSED                      | REGRESSED                      | 47       | 3%     | CMPak Limited
-    AS38264  | REGRESSED                      | REGRESSED                      | 39       | 0%     | Wateen Telecom
+    AS17557  | REGRESSED                      | REGRESSED                      | 225      | 4%     | Pakistan Telecommunication Company Limit
+    AS138423 | REGRESSED                      | REGRESSED                      | 46       | 3%     | CMPak Limited
+    AS38264  | REGRESSED                      | REGRESSED                      | 37       | 0%     | Wateen Telecom
     AS58470  | REGRESSED                      | REGRESSED                      | 31       | 0%     | Jazz Pakistan
-    AS9541   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 22       | 75%    | Cyber Internet Services (Pvt) Ltd.
-    AS135523 | REGRESSED                      | REGRESSED                      | 16       | 0%     | Multinet Broadband
+    AS9541   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 20       | 75%    | Cyber Internet Services (Pvt) Ltd.
+    AS135523 | REGRESSED                      | REGRESSED                      | 15       | 0%     | Multinet Broadband
     AS139820 | VULNERABLE                     | VULNERABLE                     | 14       | 4%     | HG TELECOMMUNICATION PRIVATE LIMITED
     AS23674  | REGRESSED                      | REGRESSED                      | 14       | 0%     | Nayatel (Pvt) Ltd
-    AS138655 | REGRESSED                      | REGRESSED                      | 8        | 0%     | Trans World Enterprise Services (Private
+    AS138655 | REGRESSED                      | REGRESSED                      | 9        | 0%     | Trans World Enterprise Services (Private
     AS24499  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 8        | 2%     | Telenor Pakistan
     AS139088 | REGRESSED                      | REGRESSED                      | 6        | 0%     | TUFA Telecommunication (PVT) LTD.
-    AS23750  | REGRESSED                      | REGRESSED                      | 5        | 0%     | GERRYS INFORMATION TECHNOLOGY PVT LTD.
-    AS132165 | REGRESSED                      | REGRESSED                      | 5        | 0%     | Connect Communications
+    AS132165 | REGRESSED                      | REGRESSED                      | 6        | 0%     | Connect Communications
     AS141031 | REGRESSED                      | REGRESSED                      | 5        | 0%     | Connect Communication
+    AS23750  | REGRESSED                      | REGRESSED                      | 5        | 0%     | GERRYS INFORMATION TECHNOLOGY PVT LTD.
     AS9260   | REGRESSED                      | REGRESSED                      | 4        | 0%     | Multinet Pakistan Pvt. Ltd.
     AS137910 | REGRESSED                      | REGRESSED                      | 3        | 2%     | Wavecomm (Private) Limited
-    AS138926 | REGRESSED                      | REGRESSED                      | 2        | 3%     | Netpoint IT & Communications Pvt. Ltd
     AS133495 | REGRESSED                      | REGRESSED                      | 2        | 1%     | Vision telecom Private limited
     AS131471 | REGRESSED                      | REGRESSED                      | 2        | 50%    | Login.Me (Pvt) Ltd
-    AS140607 | REGRESSED                      | REGRESSED                      | 2        | 1%     | Sign In (PVT) LTD
+    AS138926 | REGRESSED                      | REGRESSED                      | 2        | 3%     | Netpoint IT & Communications Pvt. Ltd
+    AS140607 | VULNERABLE                     | VULNERABLE                     | 2        | 1%     | Sign In (PVT) LTD
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to PK?)
@@ -62,7 +62,7 @@
     #16  | AS141031 | 5          | REGRESSED                      | Connect Communication
     #17  | AS131471 | 5          | REGRESSED                      | Login.Me (Pvt) Ltd
     #18  | AS138926 | 5          | REGRESSED                      | Netpoint IT & Communications Pvt. Ltd
-    #19  | AS136969 | 5          | STUB: VULNERABLE               | KK Networks (Pvt) Ltd.
+    #19  | AS136969 | 5          | REGRESSED                      | KK Networks (Pvt) Ltd.
     #20  | AS13335  | 4          | ACTIVE LOCAL ROV (Hardcoded)   | Cloudflare, Inc.
 
     ====================================================================================================

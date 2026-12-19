@@ -3,41 +3,41 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: FR (France)
     ====================================================================================================
-    Total Networks:      1,870
-    Total Cone Gravity:  116,365
+    Total Networks:      1,872
+    Total Cone Gravity:  117,118
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):   647 (34.6%) -> Protects 99.7% of Traffic
-    VULNERABLE NETWORKS:       789 (42.2%) -> Exposes  0.2% of Traffic
+    SECURE (ACTIVE/PASSIVE):   648 (34.6%) -> Protects 99.7% of Traffic
+    VULNERABLE NETWORKS:       793 (42.4%) -> Exposes  0.2% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        791 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict   357 (45.1%)   IPv6 verdict   396 (50.1%)
-      VULNERABLE main verdict   403 (50.9%)   IPv6 verdict   375 (47.4%)
+    Seen in IPv6:        793 networks (verdict from IPv6 providers only, column v6_verdict)
+      SECURE     main verdict   352 (44.4%)   IPv6 verdict   393 (49.6%)
+      VULNERABLE main verdict   411 (51.8%)   IPv6 verdict   379 (47.8%)
 
     ====================================================================================================
      THE FR CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS5511   | CORE: ACTIVE PROTECTOR         | CORE: ACTIVE PROTECTOR         | 71333    | 98%    | Orange S.A.
-    AS34019  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 31918    | -      | Hivane Association
-    AS8218   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 9237     | 93%    | Zayo Europe
-    AS50628  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 2246     | -      | Leonix Telecom SAS
-    AS35661  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 264      | 0%     | VIRTUA SYSTEMS SAS
-    AS29075  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 222      | 90%    | IELO-LIAZO SERVICES SAS
-    AS30781  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 170      | 95%    | Free Pro SAS
-    AS3215   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 156      | 99%    | Orange S.A.
+    AS5511   | CORE: ACTIVE PROTECTOR         | CORE: ACTIVE PROTECTOR         | 71384    | 95%    | Orange S.A.
+    AS34019  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 32324    | -      | Hivane Association
+    AS8218   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 9509     | -      | Zayo Europe
+    AS50628  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 2239     | -      | Leonix Telecom SAS
+    AS35661  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 268      | -      | VIRTUA SYSTEMS SAS
+    AS29075  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 235      | 92%    | IELO-LIAZO SERVICES SAS
+    AS30781  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 170      | 97%    | Free Pro SAS
+    AS3215   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 154      | 99%    | Orange S.A.
     AS15557  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 92       | 98%    | SFR SA
-    AS62000  | REGRESSED                      | REGRESSED                      | 77       | 5%     | SERVERD SAS
-    AS35625  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 70       | 0%     | Eurofiber France SAS
-    AS2200   | REGRESSED                      | REGRESSED                      | 39       | 3%     | RENATER-LR
-    AS20766  | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 32       | -      | Association "Gitoyen"
+    AS62000  | REGRESSED                      | REGRESSED                      | 84       | -      | SERVERD SAS
+    AS35625  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 69       | 0%     | Eurofiber France SAS
+    AS2200   | REGRESSED                      | REGRESSED                      | 39       | 3%     | RENATER
+    AS20766  | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 31       | -      | Association "Gitoyen"
+    AS8309   | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 28       | -      | SIPARTECH SAS
     AS29169  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 28       | -      | GANDI SAS
-    AS8309   | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 27       | -      | SIPARTECH SAS
     AS39801  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 25       | -      | France-IX L3 Services
     AS16347  | REGRESSED                      | REGRESSED                      | 23       | 0%     | ADISTA SAS
-    AS34177  | REGRESSED                      | REGRESSED                      | 21       | 2%     | Celeste SAS
-    AS2027   | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 18       | -      | MilkyWan
-    AS212815 | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 17       | 97%    | Dyjix SAS
+    AS197959 | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 19       | -      | VIRTUA SYSTEMS SAS
+    AS2027   | ACTIVE (Atlas Verified)        | ACTIVE (Atlas Verified)        | 19       | -      | MilkyWan
+    AS34177  | REGRESSED                      | REGRESSED                      | 19       | 1%     | Celeste SAS
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to FR?)
@@ -55,15 +55,15 @@
     #9   | AS8220   | 75         | ACTIVE LOCAL ROV               | COLT
     #10  | AS6939   | 72         | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
     #11  | AS5511   | 72         | CORE: ACTIVE PROTECTOR         | Orange S.A.
-    #12  | AS16276  | 67         | REGRESSED                      | OVH SAS
+    #12  | AS16276  | 67         | VULNERABLE (Atlas Verified)    | OVH SAS
     #13  | AS6461   | 58         | CORE: UNPROTECTED              | Zayo Bandwidth
     #14  | AS35625  | 58         | PASSIVE (Clean Pipe)           | Eurofiber France SAS
     #15  | AS3257   | 57         | CORE: ACTIVE PROTECTOR         | GTT Communications Inc.
     #16  | AS39801  | 51         | PASSIVE (Clean Pipe)           | France-IX L3 Services
-    #17  | AS2200   | 36         | REGRESSED                      | RENATER-LR
+    #17  | AS2200   | 36         | REGRESSED                      | RENATER
     #18  | AS6762   | 34         | CORE: ACTIVE PROTECTOR         | Telecom Italia Sparkle (Seabone)
     #19  | AS35280  | 26         | ACTIVE LOCAL ROV               | F5 Networks SARL
-    #20  | AS2914   | 25         | INCONSISTENT                   | NTT America, Inc.
+    #20  | AS2914   | 25         | CORE: ACTIVE PROTECTOR         | NTT America, Inc.
 
     ====================================================================================================
      IPv6 DIFFERENCES (FR networks whose IPv6 verdict class differs)
@@ -76,17 +76,17 @@
     AS202753 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 2/2            | GLOBALGRID SASU
     AS39636  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | IREN ENERGIA S.P.A
     AS8304   | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | Ecritel SASU
-    AS43531  | Unverified (Transit/Peer?)     | PASSIVE (Clean Pipe)           | 0/1            | BSO Network Solutions SAS
-    AS211448 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | WEBCONEX SAS
-    AS48213  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | ABICOM SAS
     AS215035 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | CONNECT-IX SAS
+    AS211448 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | WEBCONEX SAS
+    AS43531  | Unverified (Transit/Peer?)     | PASSIVE (Clean Pipe)           | 0/1            | BSO Network Solutions SAS
+    AS48213  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | ABICOM SAS
     AS47600  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | RUBIX DATACENTER SAS
-    AS43142  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | ADELI SAS
     AS212424 | VULNERABLE                     | PASSIVE (Clean Pipe)           | 0/2            | Association des Reseaux de CentraleSupel
+    AS218268 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 4/5            | UnioHost Association declaree
     AS199248 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | NUMLOG S.A.S.
     AS201188 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | BJT Partners SAS
-    AS198060 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Darva (Developpement D'applications Sur 
     AS199997 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Ippon Hosting SARL
+    AS198060 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Darva (Developpement D'applications Sur 
     AS207023 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Centrix Web Services LLC
     AS205992 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | HERMES INTERNATIONAL SCA
     AS205919 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | ON-X GROUPE SA
@@ -96,9 +96,9 @@
     AS205010 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | LaNetCie SAS
     AS203997 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | XTDef Limited
     AS203942 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | CLOUDWEB LAYER S.R.L.
+    AS204599 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | OODRIVE SAS
     AS204273 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | SPIE ICS
-    AS396950 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | COLLECTIVITE DE SAINT BARTHELEMY
+    AS216273 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | M6 Distribution Digital SAS
     AS210232 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | PACTOO SAS
-    AS209928 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | ANGELINKS SAS
     AS213184 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Telyo SAS
     AS212720 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | NET2LAN SASU

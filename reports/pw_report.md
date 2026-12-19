@@ -27,6 +27,6 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS3605   | 2          | PARTIAL: VULNERABLE (Mixed)    | Guam Cablevision, LLC.
+    #1   | AS3605   | 2          | PASSIVE (Clean Pipe)           | Guam Cablevision, LLC.
     #2   | AS20473  | 1          | ACTIVE (Atlas Verified)        | The Constant Company, LLC
     #3   | AS24545  | 1          | STUB: VULNERABLE               | 8/F.,Sino Favour Centre ,1 OnYip Street 

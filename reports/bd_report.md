@@ -3,40 +3,40 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: BD (Bangladesh)
     ====================================================================================================
-    Total Networks:      2,037
-    Total Cone Gravity:  3,386
+    Total Networks:      2,041
+    Total Cone Gravity:  3,372
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):    37 ( 1.8%) -> Protects 1.0% of Traffic
-    VULNERABLE NETWORKS:      1503 (73.8%) -> Exposes  75.5% of Traffic
+    SECURE (ACTIVE/PASSIVE):    36 ( 1.8%) -> Protects 1.0% of Traffic
+    VULNERABLE NETWORKS:      1501 (73.5%) -> Exposes  75.7% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        546 networks (verdict from IPv6 providers only, column v6_verdict)
+    Seen in IPv6:        549 networks (verdict from IPv6 providers only, column v6_verdict)
       SECURE     main verdict     7 ( 1.3%)   IPv6 verdict    11 ( 2.0%)
-      VULNERABLE main verdict   533 (97.6%)   IPv6 verdict   530 (97.1%)
+      VULNERABLE main verdict   536 (97.6%)   IPv6 verdict   533 (97.1%)
 
     ====================================================================================================
      THE BD CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS58717  | REGRESSED                      | REGRESSED                      | 967      | 0%     | Summit Communications Ltd
-    AS10075  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 418      | 4%     | Fiber@Home Global Limited
-    AS139009 | REGRESSED                      | REGRESSED                      | 348      | 0%     | Windstream Communication Limited
-    AS58682  | REGRESSED                      | REGRESSED                      | 228      | 0%     | Level3 Carrier Ltd.
-    AS150178 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 192      | -      | EXABYTE LTD
-    AS58715  | REGRESSED                      | REGRESSED                      | 174      | 0%     | EARTH TELECOMMUNICATION (Pvt) LTD.
+    AS58717  | REGRESSED                      | REGRESSED                      | 968      | 0%     | Summit Communications Ltd
+    AS10075  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 409      | 2%     | Fiber@Home Global Limited
+    AS139009 | REGRESSED                      | REGRESSED                      | 350      | 0%     | Windstream Communication Limited
+    AS58682  | REGRESSED                      | REGRESSED                      | 226      | 0%     | Level3 Carrier Ltd.
+    AS150178 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 188      | -      | EXABYTE LTD
+    AS58715  | REGRESSED                      | REGRESSED                      | 180      | 0%     | EARTH TELECOMMUNICATION (Pvt) LTD.
     AS17494  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 83       | 0%     | Bangladesh Telegraph & Telephone Board
-    AS139901 | REGRESSED                      | REGRESSED                      | 76       | 0%     | Apple Communication Ltd.
-    AS150748 | REGRESSED                      | REGRESSED                      | 72       | 0%     | Gmax
-    AS23956  | REGRESSED                      | REGRESSED                      | 69       | 0%     | AmberIT Limited
+    AS139901 | REGRESSED                      | REGRESSED                      | 75       | 0%     | Apple Communication Ltd.
+    AS23956  | REGRESSED                      | REGRESSED                      | 70       | 0%     | AmberIT Limited
+    AS150748 | REGRESSED                      | REGRESSED                      | 61       | 0%     | Gmax
+    AS149765 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 59       | 0%     | Coronet Corporation Limited
     AS58656  | REGRESSED                      | REGRESSED                      | 57       | 0%     | bdHUB Limited
-    AS149765 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 57       | 0%     | Coronet Corporation Limited
     AS137491 | REGRESSED                      | REGRESSED                      | 51       | 0%     | Peerex Networks Ltd
     AS23688  | REGRESSED                      | REGRESSED                      | 49       | 0%     | Link3 Technologies Ltd.
-    AS58945  | REGRESSED                      | REGRESSED                      | 42       | 0%     | Virgo Communication Ltd
-    AS149994 | VULNERABLE                     | VULNERABLE                     | 42       | 0%     | Rego Communications Ltd
+    AS149994 | VULNERABLE                     | VULNERABLE                     | 43       | 12%    | Rego Communications Ltd
+    AS58945  | REGRESSED                      | REGRESSED                      | 41       | 0%     | Virgo Communication Ltd
     AS24323  | REGRESSED                      | REGRESSED                      | 36       | 0%     | aamra networks limited
-    AS63961  | VOLATILE                       | VOLATILE                       | 33       | 96%    | Bangladesh Research and Education Networ
-    AS141731 | REGRESSED                      | REGRESSED                      | 31       | 0%     | Max Hub Limited
+    AS63961  | VOLATILE                       | VOLATILE                       | 33       | 95%    | Bangladesh Research and Education Networ
+    AS141731 | REGRESSED                      | REGRESSED                      | 32       | 0%     | Max Hub Limited
     AS38203  | REGRESSED                      | REGRESSED                      | 26       | 2%     | ADN Telecom Ltd.
 
     ====================================================================================================
@@ -56,8 +56,8 @@
     #10  | AS17494  | 52         | PARTIAL: VULNERABLE (Mixed)    | Bangladesh Telegraph & Telephone Board
     #11  | AS58656  | 49         | REGRESSED                      | bdHUB Limited
     #12  | AS150748 | 45         | REGRESSED                      | Gmax
-    #13  | AS58945  | 41         | REGRESSED                      | Virgo Communication Ltd
-    #14  | AS141731 | 41         | REGRESSED                      | Max Hub Limited
+    #13  | AS141731 | 41         | REGRESSED                      | Max Hub Limited
+    #14  | AS58945  | 41         | REGRESSED                      | Virgo Communication Ltd
     #15  | AS140684 | 38         | NOT ROUTED                     | Bangladesh Internet Exchange Trust
     #16  | AS23688  | 38         | REGRESSED                      | Link3 Technologies Ltd.
     #17  | AS24323  | 35         | REGRESSED                      | aamra networks limited

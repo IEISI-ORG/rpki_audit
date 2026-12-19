@@ -4,10 +4,10 @@
      NATIONAL ROUTING SECURITY: NP (Nepal)
     ====================================================================================================
     Total Networks:      209
-    Total Cone Gravity:  190
+    Total Cone Gravity:  187
     ------------------------------------------------------------
     SECURE (ACTIVE/PASSIVE):     1 ( 0.5%) -> Protects 0.0% of Traffic
-    VULNERABLE NETWORKS:       152 (72.7%) -> Exposes  82.6% of Traffic
+    VULNERABLE NETWORKS:       152 (72.7%) -> Exposes  83.4% of Traffic
     ------------------------------------------------------------
     Seen in IPv6:        73 networks (verdict from IPv6 providers only, column v6_verdict)
       SECURE     main verdict     0 ( 0.0%)   IPv6 verdict     0 ( 0.0%)
@@ -19,25 +19,25 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS17501  | REGRESSED                      | REGRESSED                      | 36       | 0%     | WorldLink Communications Pvt Ltd
-    AS45274  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 33       | -      | WorldLink International Transit Services
-    AS4007   | REGRESSED                      | REGRESSED                      | 32       | 0%     | Subisu Cablenet (Pvt) Ltd, Baluwatar, Ka
-    AS45650  | REGRESSED                      | REGRESSED                      | 26       | 0%     | VIA NET COMMUNICATION LTD.
+    AS45274  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 31       | -      | WorldLink International Transit Services
+    AS4007   | REGRESSED                      | REGRESSED                      | 31       | 0%     | Subisu Cablenet (Pvt) Ltd, Baluwatar, Ka
+    AS45650  | REGRESSED                      | REGRESSED                      | 25       | 0%     | VIA NET COMMUNICATION LTD.
     AS141047 | VULNERABLE                     | VULNERABLE                     | 10       | 0%     | Nepal Digital Service Pvt. Ltd.
     AS148979 | VULNERABLE                     | VULNERABLE                     | 10       | -      | Fiberworld Communication Pvt. Ltd.
     AS139922 | REGRESSED                      | REGRESSED                      | 9        | 0%     | DISH MEDIA NETWORK PUBLIC LIMITED
-    AS38565  | VULNERABLE                     | VULNERABLE                     | 8        | 1%     | Ncell Pvt. Ltd.
-    AS141767 | REGRESSED                      | REGRESSED                      | 7        | 1%     | C G Communications Ltd
+    AS38565  | VULNERABLE                     | VULNERABLE                     | 9        | 1%     | Ncell Pvt. Ltd.
     AS24550  | REGRESSED                      | REGRESSED                      | 7        | 0%     | Websurfer Nepal Internet Service Provide
+    AS141767 | REGRESSED                      | REGRESSED                      | 7        | 0%     | C G Communications Ltd
     AS58504  | REGRESSED                      | REGRESSED                      | 6        | 0%     | TECHMINDS NETWORKS PVT. LTD.
     AS151396 | REGRESSED                      | REGRESSED                      | 4        | 0%     | Sajilo Net Pvt Ltd
     AS136908 | REGRESSED                      | REGRESSED                      | 1        | 0%     | Sky Broadband Pvt. Ltd
     AS55915  | REGRESSED                      | REGRESSED                      | 1        | 0%     | Classic Tech Pvt. Ltd.
-    AS155170 | STUB: VULNERABLE               | -                              | 0        | -      | Pals Network Pvt. Ltd.
-    AS155160 | STUB: VULNERABLE               | -                              | 0        | -      | Air Network Private Limited
     AS146947 | STUB: VULNERABLE               | -                              | 0        | -      | Nimble Network Pvt Ltd
     AS140604 | NOT ROUTED                     | -                              | 0        | -      | BroadLink Networks and Communications
     AS140324 | STUB: VULNERABLE               | -                              | 0        | -      | Airlink Communication Service Provider P
-    AS140973 | NOT ROUTED                     | -                              | 0        | -      | Life Net Pvt. Ltd.
+    AS141032 | STUB: VULNERABLE               | -                              | 0        | 0%     | Nepalink Communication Pvt. Ltd.
+    AS141024 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | Big Marshyangdi Net Pvt. Ltd.
+    AS140948 | STUB: VULNERABLE               | -                              | 0        | 0%     | Neo Link Pvt. Ltd.
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to NP?)

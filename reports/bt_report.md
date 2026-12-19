@@ -19,23 +19,23 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS38740  | REGRESSED                      | REGRESSED                      | 17       | -      | Tashi InfoComm Limited
-    AS17660  | REGRESSED                      | REGRESSED                      | 9        | 0%     | DrukNet ISP
-    AS18024  | REGRESSED                      | REGRESSED                      | 1        | 0%     | Bhutan Telecom Ltd
+    AS17660  | REGRESSED                      | REGRESSED                      | 9        | 8%     | DrukNet ISP
+    AS18024  | REGRESSED                      | REGRESSED                      | 1        | 1%     | Bhutan Telecom Ltd
     AS140322 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Green E Solutions
     AS140695 | STUB: VULNERABLE               | -                              | 0        | -      | Bank of Bhutan Limited
-    AS141680 | STUB: UNRELIABLE               | STUB: UNRELIABLE               | 0        | 88%    | SuperNet Infocomm
-    AS152480 | STUB: UNRELIABLE               | STUB: UNRELIABLE               | 0        | 96%    | NETVISION INFOCOMM LTD
+    AS141680 | STUB: UNRELIABLE               | STUB: UNRELIABLE               | 0        | 97%    | SuperNet Infocomm
+    AS152480 | STUB: UNRELIABLE               | STUB: UNRELIABLE               | 0        | 95%    | NETVISION INFOCOMM LTD
     AS152318 | NOT ROUTED                     | -                              | 0        | -      | Gelephu Thromde
     AS152317 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | Wangdue Phodrang Dzongkhag Administratio
     AS152316 | NOT ROUTED                     | -                              | 0        | -      | Punakha Dzongkhag Administration
     AS152315 | NOT ROUTED                     | -                              | 0        | -      | Sarpang Dzongkhag Administration
     AS152314 | NOT ROUTED                     | -                              | 0        | -      | Chhukha Dzongkhag Administration
     AS152313 | NOT ROUTED                     | -                              | 0        | -      | Samtse Dzongkhag Administration
-    AS152312 | NOT ROUTED                     | -                              | 0        | -      | Paro Dzongkhag Administration
     AS152311 | NOT ROUTED                     | -                              | 0        | -      | Haa Dzongkhag Administration
     AS152310 | NOT ROUTED                     | -                              | 0        | -      | Thimphu Dzongkhag Administration
     AS152309 | NOT ROUTED                     | -                              | 0        | -      | Gasa Dzongkhag Administration
     AS152308 | NOT ROUTED                     | -                              | 0        | -      | Bumthang Dzongkhag Administration
+    AS152312 | NOT ROUTED                     | -                              | 0        | -      | Paro Dzongkhag Administration
     AS151498 | STUB: VULNERABLE               | -                              | 0        | -      | Bhutan Power Corporation Ltd
     AS151955 | STUB: VULNERABLE               | -                              | 0        | -      | DRUK PNB BANK LIMITED
 
@@ -48,7 +48,7 @@
     #2   | AS17660  | 10         | REGRESSED                      | DrukNet ISP
     #3   | AS18024  | 6          | REGRESSED                      | Bhutan Telecom Ltd
     #4   | AS6453   | 3          | CORE: ACTIVE PROTECTOR         | TATA Communications (America) Inc
-    #5   | AS2914   | 2          | INCONSISTENT                   | NTT America, Inc.
+    #5   | AS2914   | 2          | CORE: ACTIVE PROTECTOR         | NTT America, Inc.
     #6   | AS136039 | 2          | REGRESSED                      | NANO, Bhutan
     #7   | AS1299   | 1          | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
     #8   | AS9498   | 1          | REGRESSED                      | Bharti Airtel Ltd.

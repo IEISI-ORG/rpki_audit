@@ -3,41 +3,41 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: BR (Brazil)
     ====================================================================================================
-    Total Networks:      9,233
-    Total Cone Gravity:  207,502
+    Total Networks:      9,240
+    Total Cone Gravity:  207,064
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):   262 ( 2.8%) -> Protects 89.8% of Traffic
-    VULNERABLE NETWORKS:      8465 (91.7%) -> Exposes  8.1% of Traffic
+    SECURE (ACTIVE/PASSIVE):   264 ( 2.9%) -> Protects 87.2% of Traffic
+    VULNERABLE NETWORKS:      8484 (91.8%) -> Exposes  10.8% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        7,698 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict   215 ( 2.8%)   IPv6 verdict   335 ( 4.4%)
-      VULNERABLE main verdict  7367 (95.7%)   IPv6 verdict  7261 (94.3%)
+    Seen in IPv6:        7,706 networks (verdict from IPv6 providers only, column v6_verdict)
+      SECURE     main verdict   214 ( 2.8%)   IPv6 verdict   338 ( 4.4%)
+      VULNERABLE main verdict  7388 (95.9%)   IPv6 verdict  7274 (94.4%)
 
     ====================================================================================================
      THE BR CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS24482  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 67936    | -      | SG.GS
-    AS35280  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 52597    | -      | F5 Networks SARL
-    AS37721  | VOLATILE                       | VOLATILE                       | 52463    | 99%    | Virtual Technologies & Solutions
-    AS52468  | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 4968     | 0%     | UFINET PANAMA S.A.
-    AS16735  | VOLATILE                       | VOLATILE                       | 2259     | 83%    | Algar Telecom
-    AS14840  | REGRESSED                      | REGRESSED                      | 2093     | 1%     | BR.DIGITAL 
-    AS53062  | REGRESSED                      | REGRESSED                      | 1762     | 0%     | ACESSOLINE TELECOMUNICACOES LTDA
-    AS7195   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1634     | 95%    | EdgeUno
-    AS14907  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1543     | -      | Wikimedia Foundation Inc.
-    AS1031   | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 1257     | -      | PEER 1031 LLC
-    AS37468  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 910      | 99%    | Angola Cables
-    AS4230   | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 898      | 19%    | Claro (Embratel)
-    AS13786  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 882      | -      | Seaborn (Seabras USA, LLC)
-    AS61832  | REGRESSED                      | REGRESSED                      | 696      | 0%     | Giga+ Empresas
-    AS271253 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 547      | 78%    | LINK BRASIL TELECOMUNICACOES LTDA
-    AS61568  | REGRESSED                      | REGRESSED                      | 535      | 0%     | ALOO TELECOM - FSF TECNOLOGIA SA
-    AS267613 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 494      | 0%     | ELETRONET S.A.
-    AS28283  | REGRESSED                      | REGRESSED                      | 485      | 10%    | Adyl Telecom
-    AS10429  | REGRESSED                      | REGRESSED                      | 465      | 0%     | Vivo (Telefônica Brasil)
-    AS28368  | Unverified (Transit/Peer?)     | VOLATILE                       | 261      | -      | Wirelink (Sobralnet)
+    AS24482  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 67944    | -      | SG.GS
+    AS37721  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 52219    | 92%    | Virtual Technologies & Solutions
+    AS35280  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 51797    | -      | F5 Networks SARL
+    AS52468  | REGRESSED                      | REGRESSED                      | 5682     | 0%     | UFINET PANAMA S.A.
+    AS16735  | VOLATILE                       | VOLATILE                       | 2382     | 83%    | Algar Telecom
+    AS7195   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1949     | 100%   | EdgeUno
+    AS53062  | REGRESSED                      | REGRESSED                      | 1776     | 0%     | EVO DIGITAL
+    AS14840  | REGRESSED                      | REGRESSED                      | 1667     | 1%     | BR.DIGITAL 
+    AS14907  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 1499     | -      | Wikimedia Foundation Inc.
+    AS1031   | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 1021     | -      | PEER 1031 LLC
+    AS4230   | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 990      | 19%    | Claro (Embratel)
+    AS13786  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 889      | -      | Seaborn (Seabras USA, LLC)
+    AS37468  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 840      | 99%    | Angola Cables
+    AS61832  | REGRESSED                      | REGRESSED                      | 683      | 0%     | Giga+ Empresas
+    AS271253 | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 545      | 78%    | LINK BRASIL TELECOMUNICACOES LTDA
+    AS61568  | REGRESSED                      | REGRESSED                      | 532      | 0%     | ALOO TELECOM - FSF TECNOLOGIA SA
+    AS267613 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 487      | 0%     | ELETRONET S.A.
+    AS28283  | REGRESSED                      | REGRESSED                      | 477      | 10%    | Adyl Telecom
+    AS10429  | REGRESSED                      | REGRESSED                      | 466      | 0%     | Vivo (Telefônica Brasil)
+    AS52965  | REGRESSED                      | REGRESSED                      | 264      | 0%     | 1Telecom
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to BR?)
@@ -47,8 +47,8 @@
     #1   | AS3356   | 555        | CORE: ACTIVE PROTECTOR         | Lumen (Level 3)
     #2   | AS16735  | 534        | VOLATILE                       | Algar Telecom
     #3   | AS14840  | 482        | REGRESSED                      | BR.DIGITAL 
-    #4   | AS52468  | 454        | PASSIVE (Clean Pipe)           | UFINET PANAMA S.A.
-    #5   | AS53062  | 396        | REGRESSED                      | ACESSOLINE TELECOMUNICACOES LTDA
+    #4   | AS52468  | 454        | REGRESSED                      | UFINET PANAMA S.A.
+    #5   | AS53062  | 396        | REGRESSED                      | EVO DIGITAL
     #6   | AS4230   | 346        | VULNERABLE (Atlas Verified)    | Claro (Embratel)
     #7   | AS10429  | 272        | REGRESSED                      | Vivo (Telefônica Brasil)
     #8   | AS61832  | 258        | REGRESSED                      | Giga+ Empresas
@@ -73,32 +73,32 @@
     ASN      | Verdict                        | IPv6 Verdict                   | v6 dirty/feeds | Name
     ------------------------------------------------------------------------------------------------------------------------
     AS1031   | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | PEER 1031 LLC
+    AS267613 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | ELETRONET S.A.
     AS28368  | Unverified (Transit/Peer?)     | VOLATILE                       | 0/1            | Wirelink (Sobralnet)
     AS270735 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/4            | COMPUTIZE NETWORK TELECOMUNICACOES LTDA
+    AS28126  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/5            | BRISANET SERVICOS DE TELECOMUNICACOES S.
     AS262355 | PASSIVE (Clean Pipe)           | PARTIAL: VULNERABLE (Mixed)    | 1/5            | VSX Networks
-    AS53427  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/5            | TGLOBAL NETWORKS
     AS53158  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | Net Turbo Telecom
-    AS61599  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/5            | EAI TELECOMUNICACOES LTDA
-    AS401322 | PARTIAL: VULNERABLE (Mixed)    | UNRELIABLE                     | 1/1            | NetO Corp
+    AS53427  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/5            | TGLOBAL NETWORKS
     AS28663  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/5            | FLYS INTERATIVA LTDA
-    AS28352  | PARTIAL: VULNERABLE (Mixed)    | UNRELIABLE                     | 1/1            | NETSPEED LTDA
+    AS265436 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | SkyNet Telecomunicações
     AS16685  | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | TIVIT TERCEIRIZAÇÃO DE PROCESSOS, SERV. 
+    AS272713 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | CDN Star Ltda
     AS266602 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | ODATA S.A.
-    AS263080 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | GTi TELECOMUNICACOES S/A
+    AS52559  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 2/2            | NOVATEC TELECOM LTDA
     AS53038  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | IDC19 - WDI SOLUCOES EM TEC INFORMACAO L
     AS263457 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | Alpinet Informática Ltda
-    AS264013 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | CONNECTA TELECOM INTERNET LTDA - EPP
-    AS269039 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | CONNECTIONS TELECOM LTDA
-    AS263471 | PASSIVE (Clean Pipe)           | PARTIAL: VULNERABLE (Mixed)    | 1/2            | Intervel Informatica Ltda
-    AS268633 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | 73s Telecom
-    AS262708 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | Bit Fibra
-    AS262609 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | CL9 Tecnologias Ltda.
-    AS28296  | VULNERABLE                     | PASSIVE (Clean Pipe)           | 0/1            | Acessa Telecomunicações Ltda
-    AS52877  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | TUPIX INTERNET EXCHANGE
-    AS267321 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | NTISP TELECOM
-    AS267460 | VULNERABLE                     | PASSIVE (Clean Pipe)           | 0/1            | ALLNET TELECOMUNICAÇÕES EIRELE ME
-    AS269244 | PARTIAL: VULNERABLE (Mixed)    | UNRELIABLE                     | 2/2            | DEAN MURILO GONCALVES OLIVEIRA - ME
-    AS269518 | VULNERABLE                     | PASSIVE (Clean Pipe)           | 0/1            | INFIBRA TELECOM SERVICOS DE COMUNICACAO 
+    AS263080 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | GTi TELECOMUNICACOES S/A
+    AS263584 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 8/9            | WanHouse Solucoes em Tecnologia LTDA - E
     AS61624  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | ISPSHIELD (InfNOC Tecnologia)
-    AS272786 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | X99 INTERNET
-    AS272275 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | 5HM TELECOMUNICAÇÃO LTDA ME
+    AS267460 | VULNERABLE                     | PASSIVE (Clean Pipe)           | 0/1            | ALLNET TELECOMUNICAÇÕES EIRELE ME
+    AS52758  | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/3            | Global Network Telecomunicações do Brasi
+    AS52877  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | TUPIX INTERNET EXCHANGE
+    AS268487 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | PRISMA TELECOMUNICAÇÕES LTDA. EPP
+    AS268047 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | Masterinfo Internet
+    AS274508 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | Dicanet Telecom
+    AS53162  | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | Go! Telecom
+    AS264013 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | CONNECTA TELECOM INTERNET LTDA - EPP
+    AS268633 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | 73s Telecom
+    AS269039 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 2/3            | CONNECTIONS TELECOM LTDA
+    AS262708 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | Bit Fibra

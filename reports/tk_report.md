@@ -26,5 +26,5 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS4648   | 1          | PARTIAL: VULNERABLE (Mixed)    | Spark New Zealand
+    #1   | AS4648   | 1          | PASSIVE (Clean Pipe)           | Spark New Zealand
     #2   | AS56294  | 1          | PASSIVE (Clean Pipe)           | VMvault Pty Ltd

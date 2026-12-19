@@ -23,8 +23,8 @@
     AS150403 | STUB: VULNERABLE               | -                              | 0        | -      | Solomon Islands National Provident Fund 
     AS150349 | STUB: VULNERABLE               | -                              | 0        | -      | Pacific Vaizeds Enterprise Ltd
     AS24013  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | SB Professional Services
-    AS132468 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | SATSOL LIMITED
     AS132462 | STUB: VULNERABLE               | -                              | 0        | -      | Bemobile Solomon Islands Ltd
+    AS132468 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | SATSOL LIMITED
     AS132260 | NOT ROUTED                     | -                              | 0        | -      | SATSOL LIMITED
     AS134525 | STUB: VULNERABLE               | -                              | 0        | -      | Solomon Telekom Co Ltd
     AS45891  | STUB: VULNERABLE               | -                              | 0        | 2%     | Solomon Telekom Co Ltd
@@ -38,4 +38,4 @@
     #2   | AS45891  | 2          | STUB: VULNERABLE               | Solomon Telekom Co Ltd
     #3   | AS132468 | 1          | STUB: VULNERABLE               | SATSOL LIMITED
     #4   | AS7594   | 1          | PASSIVE (Clean Pipe)           | On Q
-    #5   | AS135409 | 1          | PARTIAL: VULNERABLE (Mixed)    | Kacific Broadband Satellites Pte Ltd
+    #5   | AS135409 | 1          | REGRESSED                      | Kacific Broadband Satellites Pte Ltd

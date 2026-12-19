@@ -20,7 +20,7 @@
     -------------------------------------------------------------------------------------------------------------------------------------
     AS140987 | NOT ROUTED                     | -                              | 0        | -      | Government of Tonga, Ministry of MEIDECC
     AS132831 | STUB: UNRELIABLE               | STUB: UNRELIABLE               | 0        | -      | TokoWireless Limited
-    AS38201  | STUB: VOLATILE                 | STUB: VOLATILE                 | 0        | 100%   | Tonga Communications Internet Network
+    AS38201  | STUB: VOLATILE                 | STUB: VOLATILE                 | 0        | 97%    | Tonga Communications Internet Network
     AS38198  | STUB: ACTIVE LOCAL ROV         | STUB: ACTIVE LOCAL ROV         | 0        | 100%   | Digicel Tonga Ltd
 
     ====================================================================================================
@@ -29,8 +29,8 @@
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
     #1   | AS20473  | 1          | ACTIVE (Atlas Verified)        | The Constant Company, LLC
-    #2   | AS135069 | 1          | PARTIAL: VULNERABLE (Mixed)    | Feenix Communications Limited
+    #2   | AS135069 | 1          | PASSIVE (Clean Pipe)           | Feenix Communications Limited
     #3   | AS38198  | 1          | STUB: ACTIVE LOCAL ROV         | Digicel Tonga Ltd
-    #4   | AS135409 | 1          | PARTIAL: VULNERABLE (Mixed)    | Kacific Broadband Satellites Pte Ltd
+    #4   | AS135409 | 1          | REGRESSED                      | Kacific Broadband Satellites Pte Ltd
     #5   | AS132579 | 1          | STUB: VULNERABLE               | Tonga Cable Limited
-    #6   | AS45355  | 1          | ACTIVE LOCAL ROV               | Digicel Fiji Limited
+    #6   | AS45355  | 1          | STUB: VOLATILE                 | Digicel Fiji Limited

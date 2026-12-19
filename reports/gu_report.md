@@ -25,8 +25,8 @@
     AS21996  | STUB: VULNERABLE               | -                              | 0        | 0%     | GUAMCELL Communications
     AS17456  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Pacific Data Systems
     AS9548   | NOT ROUTED                     | -                              | 0        | -      | InternetPCI
-    AS55863  | NOT ROUTED                     | -                              | 0        | -      | Choice Phone LLC
     AS56200  | STUB: VULNERABLE               | -                              | 0        | -      | Guam Community College
+    AS55863  | NOT ROUTED                     | -                              | 0        | -      | Choice Phone LLC
     AS133071 | NOT ROUTED                     | -                              | 0        | -      | DoCoMo Pacific
 
     ====================================================================================================
@@ -35,7 +35,7 @@
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
     #1   | AS7131   | 4          | REGRESSED                      | PTI Pacifica Inc.
-    #2   | AS3605   | 2          | PARTIAL: VULNERABLE (Mixed)    | Guam Cablevision, LLC.
+    #2   | AS3605   | 2          | PASSIVE (Clean Pipe)           | Guam Cablevision, LLC.
     #3   | AS174    | 1          | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
     #4   | AS1299   | 1          | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
     #5   | AS6453   | 1          | CORE: ACTIVE PROTECTOR         | TATA Communications (America) Inc

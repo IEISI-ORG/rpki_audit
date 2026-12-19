@@ -19,9 +19,9 @@
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
     AS139263 | PROVIDER UNKNOWN (In BGP)      | -                              | 0        | -      | Universite de la Polynesie Francaise
-    AS9471   | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 3%     | ONATI
-    AS56017  | STUB: VULNERABLE               | -                              | 0        | 1%     | VITI
-    AS138179 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 1%     | PACIFIC MOBILE TELECOM
+    AS9471   | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | ONATI
+    AS56017  | STUB: VULNERABLE               | -                              | 0        | 0%     | VITI
+    AS138179 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | PACIFIC MOBILE TELECOM
     AS133896 | NOT ROUTED                     | -                              | 0        | -      | Tahiti Nui Telecom
 
     ====================================================================================================
@@ -29,5 +29,5 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS55943  | 3          | REGRESSED                      | ONATI
+    #1   | AS55943  | 3          | PARTIAL: VULNERABLE (Mixed)    | ONATI
     #2   | AS36149  | 1          | REGRESSED                      | Hawaiian Telcom Services Company, Inc.

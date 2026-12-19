@@ -22,5 +22,5 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS135409 | 1          | PARTIAL: VULNERABLE (Mixed)    | Kacific Broadband Satellites Pte Ltd
+    #1   | AS135409 | 1          | REGRESSED                      | Kacific Broadband Satellites Pte Ltd
     #2   | AS38800  | 1          | STUB: VOLATILE                 | Digicel Samoa Ltd

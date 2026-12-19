@@ -6,8 +6,8 @@
     Total Networks:      40
     Total Cone Gravity:  18
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):     3 ( 7.5%) -> Protects 0.0% of Traffic
-    VULNERABLE NETWORKS:        23 (57.5%) -> Exposes  100.0% of Traffic
+    SECURE (ACTIVE/PASSIVE):     2 ( 5.0%) -> Protects 0.0% of Traffic
+    VULNERABLE NETWORKS:        24 (60.0%) -> Exposes  100.0% of Traffic
     ------------------------------------------------------------
     Seen in IPv6:        3 networks (verdict from IPv6 providers only, column v6_verdict)
       SECURE     main verdict     0 ( 0.0%)   IPv6 verdict     0 ( 0.0%)
@@ -18,11 +18,11 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS17828  | INCONSISTENT                   | INCONSISTENT                   | 18       | 98%    | PNG DATACO LTD
-    AS147024 | STUB: VULNERABLE               | -                              | 0        | -      | bikpla.net
+    AS17828  | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 18       | 97%    | PNG DATACO LTD
     AS146949 | STUB: VULNERABLE               | -                              | 0        | -      | National Superannuation Fund Ltd.
-    AS140935 | NOT ROUTED                     | -                              | 0        | -      | Asia Pacific Communication Specialist (P
+    AS147024 | STUB: VULNERABLE               | -                              | 0        | -      | bikpla.net
     AS140665 | STUB: VULNERABLE               | -                              | 0        | -      | KINECT LIMITED
+    AS140935 | NOT ROUTED                     | -                              | 0        | -      | Asia Pacific Communication Specialist (P
     AS139898 | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | 0%     | Digitec Communications Limited
     AS139778 | STUB: VULNERABLE               | -                              | 0        | -      | DALTRON
     AS152477 | STUB: VULNERABLE               | -                              | 0        | -      | LOTIC Bige Limited
@@ -44,20 +44,20 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS17828  | 18         | INCONSISTENT                   | PNG DATACO LTD
+    #1   | AS17828  | 18         | VULNERABLE (Atlas Verified)    | PNG DATACO LTD
     #2   | AS58460  | 4          | REGRESSED                      | Digicel (PNG) Ltd
     #3   | AS6939   | 3          | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
-    #4   | AS4637   | 3          | VOLATILE                       | Telstra International Limited
+    #4   | AS4637   | 3          | ACTIVE LOCAL ROV               | Telstra International Limited
     #5   | AS4826   | 2          | ACTIVE LOCAL ROV               | Vocus Connect International Backbone
     #6   | AS12684  | 2          | VOLATILE                       | SES ASTRA S.A.
-    #7   | AS135409 | 2          | PARTIAL: VULNERABLE (Mixed)    | Kacific Broadband Satellites Pte Ltd
+    #7   | AS135409 | 2          | REGRESSED                      | Kacific Broadband Satellites Pte Ltd
     #8   | AS7474   | 1          | VULNERABLE (Atlas Verified)    | SingTel Optus Pty Ltd
     #9   | AS1299   | 1          | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
-    #10  | AS58453  | 1          | PARTIAL: VULNERABLE (Mixed)    | China Mobile International
+    #10  | AS58453  | 1          | PASSIVE (Clean Pipe)           | China Mobile International
     #11  | AS38442  | 1          | REGRESSED                      | Vodafone Fiji Limited
     #12  | AS13335  | 1          | ACTIVE LOCAL ROV (Hardcoded)   | Cloudflare, Inc.
     #13  | AS139898 | 1          | STUB: VULNERABLE               | Digitec Communications Limited
     #14  | AS152655 | 1          | STUB: PASSIVE (Clean Pipe)     | Digicel (PNG) Ltd
     #15  | AS45411  | 1          | STUB: VULNERABLE               | APCS Australia
     #16  | AS55792  | 1          | STUB: VULNERABLE               | Datec-PNG
-    #17  | AS24516  | 1          | PASSIVE (Clean Pipe)           | Virtutel Pty Ltd
+    #17  | AS24516  | 1          | PARTIAL: VULNERABLE (Mixed)    | Virtutel Pty Ltd

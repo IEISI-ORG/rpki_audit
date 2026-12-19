@@ -26,7 +26,7 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS14593  | 1          | PARTIAL: VULNERABLE (Mixed)    | SpaceX Starlink
+    #1   | AS14593  | 1          | VULNERABLE (Atlas Verified)    | SpaceX Starlink
     #2   | AS38442  | 1          | REGRESSED                      | Vodafone Fiji Limited
     #3   | AS154100 | 1          | STUB: VULNERABLE               | BNL Tarawa
     #4   | AS12684  | 1          | VOLATILE                       | SES ASTRA S.A.
