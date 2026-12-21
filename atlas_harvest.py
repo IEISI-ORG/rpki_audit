@@ -7,8 +7,10 @@ invalid.rpki.isbgpsafeyet.com; 103.21.244.19, ROVista's target), the RIPE NCC RI
 beacons (93.175.147.1 invalid, 93.175.146.1 valid) and their IPv6 counterparts.
 Our own measurements (forensic engine, nz_beacon_baseline, one-off checks) are skipped.
 
-Stopped measurements are fetched once; ongoing ones are re-fetched for the last
-HARVEST_WINDOW_DAYS. Results: data/atlas/harvest/<msm_id>.json.gz plus index.json.
+Stopped measurements are fetched once, plus once more if first fetched while ongoing. Ongoing
+ones are re-fetched for the last HARVEST_WINDOW_SECS (just under 7 days). Atlas rejects a results
+request covering 7 days or more, so a stopped measurement that ran longer than the window is
+fetched for its last window only. Results: data/atlas/harvest/<msm_id>.json.gz plus index.json.
 No API key, no credits.
 
 At most MAX_PER_RUN (500) measurements per run, not-yet-fetched ones first, so a daily run works
@@ -25,7 +27,7 @@ import json
 import os
 import re
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 import requests
 
@@ -35,7 +37,7 @@ ATLAS_API = "https://atlas.ripe.net/api/v2"
 TARGETS = ["103.21.244.9", "103.21.244.19", "93.175.147.1", "93.175.146.1",
            "2606:4700:7000::6715:f409", "2001:7fb:fd03::1", "2001:7fb:fd02::1"]
 DIR_HARVEST = os.path.join(rov_utils.DIR_ATLAS, "harvest")
-HARVEST_WINDOW_DAYS = 30
+HARVEST_WINDOW_SECS = 7 * 86_400 - 3600   # Atlas rejects 7 days or more; analyze_harvest counts 7
 MAX_PER_RUN = 500
 MAX_RESPONSE_BYTES = 100_000_000   # largest saved so far: 3.4 MB gzipped
 OURS = re.compile(r"^(RPKI (In)?[Vv]alid (Ping|Trace)|rpki_audit|RIS beacon .*rpki_audit)")
@@ -66,6 +68,12 @@ def plan_downloads(measurements: list[dict], have: set[int], skip: set[int] = fr
     return (new + ongoing)[:limit]
 
 
+def final_ids(index: dict) -> set[int]:
+    """Measurements that need no further fetch. A fetch made while ongoing (windowed) is not
+    final: once the measurement stops it is fetched once more, for its last results."""
+    return {int(k) for k, v in index.items() if v.get("results") is not None and not v.get("windowed")}
+
+
 def read_capped(chunks, cap: int = MAX_RESPONSE_BYTES) -> bytes:
     """Join response chunks; raise ResponseTooLarge as soon as more than cap bytes arrive."""
     buf, n = [], 0
@@ -88,11 +96,21 @@ def list_measurements(target: str) -> list[dict]:
     return out
 
 
-def fetch_results(m: dict, windowed: bool) -> list:
+def results_url(m: dict, windowed: bool, now: float) -> str:
+    """Results URL covering less than 7 days: an ongoing (windowed) measurement's latest days,
+    or the last days of a stopped one that ran longer than the window."""
     url = f"{ATLAS_API}/measurements/{m['id']}/results/?format=json"
     if windowed:
-        start = int((datetime.now(timezone.utc) - timedelta(days=HARVEST_WINDOW_DAYS)).timestamp())
-        url += f"&start={start}"
+        return f"{url}&start={int(now) - HARVEST_WINDOW_SECS}"
+    begin = m.get("start_time")
+    stop = m.get("stop_time") or m.get("status", {}).get("when")   # some stopped ones have no stop_time
+    if begin and stop and stop - begin > HARVEST_WINDOW_SECS:
+        return f"{url}&start={stop - HARVEST_WINDOW_SECS}&stop={stop}"
+    return url
+
+
+def fetch_results(m: dict, windowed: bool) -> list:
+    url = results_url(m, windowed, time.time())
     with requests.get(url, timeout=600, stream=True) as resp:
         resp.raise_for_status()
         return json.loads(read_capped(resp.iter_content(chunk_size=1 << 20)))
@@ -107,7 +125,7 @@ def main() -> None:
     os.makedirs(DIR_HARVEST, exist_ok=True)
     index_path = os.path.join(DIR_HARVEST, "index.json")
     index = json.load(open(index_path)) if os.path.exists(index_path) else {}
-    have = {int(k) for k, v in index.items() if v.get("results") is not None}
+    have = final_ids(index)
     skip = {int(k) for k, v in index.items() if v.get("skipped")}
 
     seen: dict[int, dict] = {}
