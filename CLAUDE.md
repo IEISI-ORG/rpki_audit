@@ -20,13 +20,21 @@ A high-performance toolkit for auditing global RPKI adoption (ROV and ROA) using
 - **Globalping shadow run**: `python3 globalping_verify.py` (`--dry-run`, `--compare`, `--coverage`; not used in verdicts).
 
 ### Heavy jobs: one at a time, with a memory cap
-`lab` has 30 GiB RAM, 30 GiB swap and no memory limits. On 2026-10-15 parallel jobs from this repo filled both and the
-hardware watchdog reset the host (see `~/sysadm/2026-10-15-lab-watchdog-reset-memory-exhaustion.md`).
+`lab` has 30 GiB RAM and 30 GiB swap. On 2026-10-15 parallel jobs from this repo filled both and the hardware watchdog
+reset the host (see `~/sysadm/2026-10-15-lab-watchdog-reset-memory-exhaustion.md`). On 2026-12-23 an uncapped scratch
+script did it again, after expanding every block in `nro-delegated-stats`, `available` and `reserved` included, into a
+dict of 2^32 entries (`~/sysadm/2026-12-23-lab-post-reboot-check.md`).
+- Since 2026-12-24 `user-1000.slice` (login shells, Claude sessions, `systemd-run --user`) and
+  `system.slice/cron.service` (all cron jobs) are each limited to 20 GiB plus 4 GiB swap (read from the cgroup files).
+  The two limits are separate, so a session job and a cron job can still exhaust the host together.
+- **Cap scratch scripts too**, not only the big jobs below: `-p MemoryMax=4G -p MemorySwapMax=512M`. When reading
+  `nro-delegated-stats`, keep only `assigned` and `allocated` rows.
 - **Never run big jobs in parallel.** Big = the five `bgpdump | bgp-extractor` extractions, `cone-calculator`,
   `run_audit`/`rov_no_scrape_v22.analyze()` (and scratch wrappers such as `run_audit_graph.py`), `do_data_gathering`,
   `caida_crosscheck.py`. Run the extractors one collector after another, and never start an audit while an extractor or
   another audit is running.
-- **Cap every big job**: `systemd-run --user --scope -p MemoryMax=16G -p MemoryHigh=12G python3 ...` (or `ulimit -v`).
+- **Cap every big job**: `systemd-run --user --scope -p MemoryMax=16G -p MemorySwapMax=2G python3 ...` (or `ulimit -v`).
+  Don't set `MemoryHigh`: on 2026-12-23 it throttled the job instead of letting it be killed.
   Measure with `/usr/bin/time -v` and note the peak RSS in the plan file. `build_topology_from_go.py` peaks at ~1.1 GiB;
   a full audit on the step-2 graph reached ~15 GiB.
 - **Do not abandon a background job.** If a wait loop times out, keep waiting with `Monitor` or kill the job. The
