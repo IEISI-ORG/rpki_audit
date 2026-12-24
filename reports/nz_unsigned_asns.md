@@ -202,3 +202,5 @@ Same order. Unsigned space is the NotFound part only.
 | 42 | AS132305 | PTT NZ Limited | 0 | 1 x /24 | none | 2 / 0 / 1 | STUB: VULNERABLE |
 | 43 | AS55747 | Southern Institute of Technology, | 0 | 1 x /24 | none | 1 / 0 / 1 | STUB: VULNERABLE |
 | 44 | AS136499 | TMG Cloudland Limited | 0 | 1 x /24 | none | 1 / 0 / 1 | STUB: VULNERABLE |
+
+Network names and tags: [bgp.tools](https://bgp.tools).

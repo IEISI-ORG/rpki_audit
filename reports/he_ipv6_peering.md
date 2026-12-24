@@ -129,3 +129,5 @@ NZ: 132857 FULL FLAVOUR LIMITED, 136797 Turbo I.T Limited.
 - CAIDA's labels come from IPv4 paths; where a network has a real IPv6 transit contract with HE it still counts as an HE peer here. That is the effect being measured.
 - `triples.csv` is distinct per collector (no path counts); `exports.csv` counts RIB entries.
 - No new BGP extraction was run (Terry, 2026-10-15). Related: `reports/caida_vs_project.md` (last-three-hop test, ASPA counts for HE's upward exports).
+
+Network names and tags: [bgp.tools](https://bgp.tools).

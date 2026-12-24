@@ -570,6 +570,16 @@ Tests: `tests/test_globalping.py` (synthetic MTR JSON, no network).
 - **Formatting**: Go code is formatted with `gofmt`.
 - **Policy Integrity**: Every commit must pass `tests/test_policy_integrity.py` to ensure Tier 1 cones haven't regressed.
 
+## bgp.tools usage rules (2026-12-24)
+
+From https://bgp.tools/kb/api; `tests/test_bgptools_rules.py` checks them.
+- Send `rov_utils.BGPTOOLS_HEADERS` on every request. Never scrape its HTML pages (two scrapers were removed).
+- `asns.csv` and `rpkirov.csv` are downloaded once a day (`fetch_csv(once_a_day=True)`: a copy saved today is
+  reused); delete the copy in `data/bgptools/` to force a download. Only a response with `AS<n>,` rows is saved.
+- Reports that show its data end with `BGPTOOLS_CREDIT` (`do_reports` for converted reports, plus the harvest and
+  Globalping writers). A new report writer needs it too.
+- Open: the User-Agent has no contact email yet; Terry chooses the address.
+
 ## bgp.tools Classification Tags
 - **API docs**: https://bgp.tools/kb/api — all bulk endpoints, User-Agent requirement
 - **Tag list**: https://bgp.tools/tags.txt — 15 tags including `cdn`, `gov`, `uni`, `mobile`, `corp`, `ddosm`

@@ -78,3 +78,5 @@ Measurement IDs: v4: ping:cf_valid=222576137, ping:cf_invalid=222576138, ping:ri
 | 64095 | Blue Reach Services Limited | 1 | 1/1 | 0/1 | 135069 | STUB: VULNERABLE | 0.0 | 0.0 |
 | 9245 | COMPASS NZ | 1 | 1/1 | 0/1 | 9245 | DISPUTED | 100.0 | 0.0 |
 | 9500 | One New Zealand Group Limite | 1 | 0/0 | 0/0 |  | PARTIAL: VULNERABLE (Mixed) | 0.11 | 0.0 |
+
+Network names and tags: [bgp.tools](https://bgp.tools).

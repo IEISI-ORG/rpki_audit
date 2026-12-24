@@ -9,6 +9,7 @@ import re
 import concurrent.futures
 import pycountry
 from collections import defaultdict, Counter
+from datetime import date
 from io import StringIO
 
 # --- SHARED CONFIGURATION ---
@@ -30,6 +31,8 @@ DIR_APNIC_ROA_HISTORY = "data/apnic/roa_history"
 # Kept out of the tracked data/asns.csv so the weekly commit job doesn't pick
 # up a 5MB diff every run.
 DIR_BGPTOOLS_CACHE = "data/bgptools"
+# bgp.tools asks for credit on the page where its data is used.
+BGPTOOLS_CREDIT = "Network names and tags: [bgp.tools](https://bgp.tools)."
 FILE_ASPA_REAL_CACHE = "data/aspa_real.json"
 DIR_TAGS = "data/tags"
 # APNIC score thresholds (0-100) for the measurement rung of filtering_status.
@@ -354,23 +357,39 @@ def fetch_bgp_tools_tags(force: bool = False) -> dict[int, list[str]]:
     )
     return dict(tag_map)
 
+def _lists_asns(text: str) -> bool:
+    """A bgp.tools CSV worth keeping has an "AS<n>," row. An error page or empty body has none."""
+    return re.search(r"(?m)^AS\d+,", text) is not None
+
 def fetch_csv(url: str, name: str, headers: dict | None = None,
-              cache_paths: tuple[str, ...] = (), **read_kwargs) -> pd.DataFrame:
+              cache_paths: tuple[str, ...] = (), once_a_day: bool = False, **read_kwargs) -> pd.DataFrame:
     """Fetch a CSV from a URL.
 
     With cache_paths, a successful download is saved to cache_paths[0], and a
     failed one falls back to the first existing path in cache_paths (logging
     its age), so one upstream outage can't silently empty a data source.
+    Only a download that lists ASNs is saved. With once_a_day, a copy saved today (local date)
+    is used without a request, as bgp.tools asks, and the first run of a day always refreshes.
     """
+    if once_a_day and cache_paths and os.path.exists(cache_paths[0]) \
+            and date.fromtimestamp(os.path.getmtime(cache_paths[0])) == date.today():
+        with open(cache_paths[0]) as fh:
+            text = fh.read()
+        if _lists_asns(text):
+            print(f"    - {name}: using today's copy")
+            return pd.read_csv(StringIO(text), **read_kwargs)
     print(f"    - Fetching {name}...", end=" ", flush=True)
     try:
         resp = requests.get(url, headers=headers or HEADERS, timeout=30)
         resp.raise_for_status()
-        print(f"OK ({len(resp.content)//1024} KB)")
         if cache_paths:
+            if not _lists_asns(resp.text):
+                raise ValueError("no ASN rows in the response")
             os.makedirs(os.path.dirname(cache_paths[0]), exist_ok=True)
-            with open(cache_paths[0], 'w') as fh:
+            with open(cache_paths[0] + ".tmp", 'w') as fh:
                 fh.write(resp.text)
+            os.replace(cache_paths[0] + ".tmp", cache_paths[0])
+        print(f"OK ({len(resp.content)//1024} KB)")
         return pd.read_csv(StringIO(resp.text), **read_kwargs)
     except Exception as e:
         print(f"FAIL ({e})")
@@ -452,7 +471,7 @@ def load_metadata() -> tuple[dict, set]:
     df = fetch_csv(URL_ASNS_CSV, "BGP.Tools ASN Names", headers=BGPTOOLS_HEADERS,
                    cache_paths=(os.path.join(DIR_BGPTOOLS_CACHE, "asns.csv"),
                                 os.path.join(DIR_DATA, "asns.csv")),
-                   keep_default_na=False)
+                   once_a_day=True, keep_default_na=False)
     if not df.empty:
         df.columns = [c.strip().lower() for c in df.columns]
         for _, row in df.iterrows():
@@ -901,7 +920,8 @@ def load_security_status() -> tuple[set, set, dict]:
     print("[2] Loading Security Data...")
     rov_set, cf_set = set(), set()
     df_rov = fetch_csv(URL_ROV_TAGS, "BGP.Tools ROV Tags", headers=BGPTOOLS_HEADERS,
-                       cache_paths=(os.path.join(DIR_BGPTOOLS_CACHE, "rpkirov.csv"),))
+                       cache_paths=(os.path.join(DIR_BGPTOOLS_CACHE, "rpkirov.csv"),),
+                       once_a_day=True)
     if not df_rov.empty:
         col = next((c for c in df_rov.columns if 'asn' in c.lower()), df_rov.columns[0])
         df_rov['x'] = df_rov[col].astype(str).str.upper().str.replace('AS','', regex=False)

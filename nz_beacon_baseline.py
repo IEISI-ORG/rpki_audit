@@ -285,6 +285,7 @@ def write_report(cc: str, meta: dict, rows: list[dict], summary: list[dict]) -> 
                          f"{s['cf_reach_invalid']} | {s['ris_reach_invalid']} | {s['ris_stop_asns']} | "
                          f"{col(s['asn'], 'verdict')} | {col(s['asn'], 'apnic_score')} |")
         lines.append("")
+    lines += [rov_utils.BGPTOOLS_CREDIT, ""]
     path = os.path.join("reports", f"{cc.lower()}_beacon_baseline.md")
     with open(path, "w") as f:
         f.write("\n".join(lines))

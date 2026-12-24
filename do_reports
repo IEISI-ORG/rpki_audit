@@ -34,5 +34,6 @@ FILES=reports/*.html
 for f in $FILES; do
     filename="${f%.*}"
     echo "Converting $f to $filename.md"
-    pandoc "$f" -t markdown -o "$filename.md"
+    pandoc "$f" -t markdown -o "$filename.md" &&
+    printf '\n%s\n' "Network names and tags: [bgp.tools](https://bgp.tools)." >> "$filename.md"
 done

@@ -33,7 +33,7 @@ def load_data():
     # 2. ROV Tags
     rov_set = set()
     try:
-        r = requests.get("https://bgp.tools/tags/rpkirov.csv", headers=HEADERS)
+        r = requests.get("https://bgp.tools/tags/rpkirov.csv", headers=rov_utils.BGPTOOLS_HEADERS)
         df = pd.read_csv(StringIO(r.text))
         col = next(c for c in df.columns if 'asn' in c.lower())
         df['x'] = df[col].astype(str).str.upper().str.replace('AS','', regex=False)

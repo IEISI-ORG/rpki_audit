@@ -106,7 +106,6 @@ def main():
             for asn in top_missing:
                 f.write(f"{asn}\n")
         print("\n[+] Saved all missing ASNs to 'missing_targets.txt'")
-        print("    Run: while read asn; do python3 scrape_single_asn_v2.py $asn; done < missing_targets.txt")
 
 if __name__ == "__main__":
     main()

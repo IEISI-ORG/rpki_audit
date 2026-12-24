@@ -407,6 +407,7 @@ def write_report(ev: dict, totals: Counter, n_probe_meta: int, have_ix: bool = F
     nz = [(int(audit[a]["cone"] or 0), a, e, audit[a]) for a, e in recent4.items()
           if a in audit and audit[a]["cc"] == "NZ"]
     lines += table("NZ networks seen forwarding (IPv4, current)", nz, "")
+    lines += [rov_utils.BGPTOOLS_CREDIT]
     with open(FILE_REPORT, "w") as f:
         f.write("\n".join(lines) + "\n")
 

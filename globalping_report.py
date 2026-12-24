@@ -22,6 +22,7 @@ from datetime import datetime
 
 import globalping_client as gp
 import globalping_verify as gv
+import rov_utils
 
 logger = logging.getLogger(__name__)
 
@@ -141,7 +142,8 @@ def write_coverage(paths: gv.Paths, probes: list[dict] | None = None) -> str:
         if c["probes"]:
             new = ", ".join(f"{a} {name(a)}" for a in c["new"]) or "0"
             lines.append(f"| {c['cc']} | {c['meta_asns']} | {c['probes']} | {len(c['asns'])} | {new} |")
-    lines += ["", "No probes: " + ", ".join(c["cc"] for c in s["pacific"] if not c["probes"]) + ".", ""]
+    lines += ["", "No probes: " + ", ".join(c["cc"] for c in s["pacific"] if not c["probes"]) + ".", "",
+              rov_utils.BGPTOOLS_CREDIT, ""]
     os.makedirs(paths.reports, exist_ok=True)
     out = os.path.join(paths.reports, "globalping_coverage.md")
     with open(out, "w") as fh:
@@ -363,7 +365,7 @@ def render_compare(pairs: list[dict], runs: list[dict], names: dict, n_gp: int) 
         lines += ["| local | Globalping | on an IX LAN | hops |", "|---|---|---|---|"]
         lines += [f"| {loc} | {', '.join(map(str, theirs))} | {'yes' if on_ix else 'no'} | {n} |"
                   for (loc, theirs, on_ix), n in hop_diff.most_common(25)]
-    lines.append("")
+    lines += ["", rov_utils.BGPTOOLS_CREDIT, ""]
     summary = {"pass": ok, "pass_adjusted": ok_adj, "criteria": crit, "criteria_adjusted": crit_adj,
                "results": n_gp, "pairs": len(pairs), "both_conclusive": len(both),
                "disagreements": [p["asn"] for p in disagree], "disagreements_adjusted": [p["asn"] for p in disagree_adj]}

@@ -319,6 +319,7 @@ def write_report(rels, totals, stats, shares, aspa, meta, graph, audit, shift=No
           "- `triples.csv` is distinct per collector (no path counts); `exports.csv` counts RIB entries.",
           "- No new BGP extraction was run (Terry, 2026-10-15). Related: `reports/caida_vs_project.md` "
           "(last-three-hop test, ASPA counts for HE's upward exports)."]
+    L += ["", rov_utils.BGPTOOLS_CREDIT]
     with open(FILE_REPORT, "w") as fh:
         fh.write("\n".join(L) + "\n")
 

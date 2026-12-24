@@ -1,4 +1,5 @@
 import requests
+import rov_utils
 import pandas as pd
 import json
 import os
@@ -32,7 +33,7 @@ def load_bgptools_metadata():
     
     # 1. Try Online CSV
     try:
-        resp = requests.get(URL_ASNS_CSV, headers=HEADERS)
+        resp = requests.get(URL_ASNS_CSV, headers=rov_utils.BGPTOOLS_HEADERS)
         if resp.status_code == 200:
             df = pd.read_csv(StringIO(resp.text))
             
@@ -145,7 +146,7 @@ def analyze():
     # 2. Target List
     print("[*] Fetching ROV Target List...")
     try:
-        resp = requests.get(URL_ROV_TAGS, headers=HEADERS)
+        resp = requests.get(URL_ROV_TAGS, headers=rov_utils.BGPTOOLS_HEADERS)
         rov_df = pd.read_csv(StringIO(resp.text))
         
         # Find ASN column safely
