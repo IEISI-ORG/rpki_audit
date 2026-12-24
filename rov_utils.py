@@ -5,12 +5,11 @@ import requests
 import glob
 import gzip
 import time
-import socket
 import re
 import concurrent.futures
 import pycountry
 from collections import defaultdict, Counter
-from io import StringIO, BytesIO
+from io import StringIO
 
 # --- SHARED CONFIGURATION ---
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36'}
@@ -155,8 +154,12 @@ def load_all_asn_data() -> dict:
 
 URL_ROV_TAGS = "https://bgp.tools/tags/rpkirov.csv"
 URL_CLOUDFLARE_CSV = "https://raw.githubusercontent.com/cloudflare/isbgpsafeyet.com/master/data/operators.csv"
-URL_IPTOASN_V4 = "https://iptoasn.com/data/ip2asn-v4.tsv.gz"
-URL_IPTOASN_V6 = "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
+# Country by ASN: the five RIRs' combined delegation file (2026-12-24; iptoasn.com before that).
+URL_NRO_DELEGATED = "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats"
+FILE_NRO_CACHE = "data/nro/nro-delegated-stats"
+NRO_TTL = 86400 * 7
+NRO_MIN_ASNS = 100_000      # 123,778 on 2026-12-24; fewer means a truncated download
+NRO_MAX_BLOCK = 65_536      # an "available" block holds 4.2 billion ASNs (lab crash, 2026-12-23)
 URL_APNIC_TS = "https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl"
 URL_APNIC_ROA = "https://stats.labs.apnic.net/roa"
 URL_ASPA_REAL = "https://console.rpki-client.org/aspa.html"
@@ -352,7 +355,7 @@ def fetch_bgp_tools_tags(force: bool = False) -> dict[int, list[str]]:
     return dict(tag_map)
 
 def fetch_csv(url: str, name: str, headers: dict | None = None,
-              cache_paths: tuple[str, ...] = ()) -> pd.DataFrame:
+              cache_paths: tuple[str, ...] = (), **read_kwargs) -> pd.DataFrame:
     """Fetch a CSV from a URL.
 
     With cache_paths, a successful download is saved to cache_paths[0], and a
@@ -368,116 +371,102 @@ def fetch_csv(url: str, name: str, headers: dict | None = None,
             os.makedirs(os.path.dirname(cache_paths[0]), exist_ok=True)
             with open(cache_paths[0], 'w') as fh:
                 fh.write(resp.text)
-        return pd.read_csv(StringIO(resp.text))
+        return pd.read_csv(StringIO(resp.text), **read_kwargs)
     except Exception as e:
         print(f"FAIL ({e})")
     for path in cache_paths:
         if os.path.exists(path):
             age_days = (time.time() - os.path.getmtime(path)) / 86400
             print(f"      -> using cached copy {path} ({age_days:.1f} days old)")
-            return pd.read_csv(path)
+            return pd.read_csv(path, **read_kwargs)
     return pd.DataFrame()
 
-def fill_missing_cc_cymru(meta: dict) -> tuple[dict, int]:
-    """Fallback: Uses Team Cymru Bulk Whois for ASNs that have no IP announcements."""
-    missing_asns = []
-    for asn, data in meta.items():
-        if data.get('cc') == 'XX' or not data.get('cc'):
-            json_path = os.path.join(DIR_PARSED, f"as_{asn}.json")
-            if os.path.exists(json_path):
-                try:
-                    with open(json_path, 'r') as f:
-                        local_d = json.load(f)
-                    if local_d.get('cc') and local_d['cc'] != 'XX':
-                        meta[asn]['cc'] = local_d['cc']
-                        continue
-                except: pass
-            missing_asns.append(asn)
+def parse_delegated_asns(lines) -> dict[int, str]:
+    """{asn: country} from an RIR delegation file, assigned and allocated ASN rows only."""
+    countries = {}
+    for line in lines:
+        p = line.rstrip("\n").split("|")
+        if len(p) < 7 or p[2] != "asn" or p[6] not in ("assigned", "allocated"):
+            continue
+        cc = p[1].upper()
+        if len(cc) != 2 or cc == "ZZ":
+            continue
+        start, count = int(p[3]), int(p[4])
+        if count <= NRO_MAX_BLOCK:
+            countries.update(dict.fromkeys(range(start, start + count), cc))
+    return countries
 
-    if not missing_asns:
-        return meta, 0
+def load_rir_countries(path: str | None = None) -> dict[int, str]:
+    """{asn: country} from the NRO file, cached for NRO_TTL. A failed or truncated download
+    leaves the old copy in use; with no copy at all the result is empty."""
+    path = path or FILE_NRO_CACHE
 
-    print(f"    - Cymru Fallback: resolving {len(missing_asns)} ASNs...", end=" ", flush=True)
-    fixed = 0
-    chunk_size = 1000
-    for i in range(0, len(missing_asns), chunk_size):
-        chunk = missing_asns[i:i+chunk_size]
-        query = "begin\nverbose\n" + "\n".join([f"AS{x}" for x in chunk]) + "\nend\n"
-        try:
-            s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-            s.settimeout(15)
-            s.connect(("whois.cymru.com", 43))
-            s.sendall(query.encode('utf-8'))
-            buffer = b""
-            while True:
-                data = s.recv(4096)
-                if not data: break
-                buffer += data
-            s.close()
-            
-            for line in buffer.decode('utf-8', errors='ignore').splitlines():
-                parts = [p.strip() for p in line.split('|')]
-                if len(parts) >= 2 and parts[0].isdigit():
-                    asn = int(parts[0])
-                    cc = parts[1].upper()
-                    if len(cc) == 2 and cc != "XX":
-                        if asn in meta:
-                            meta[asn]['cc'] = cc
-                            fixed += 1
-                            json_path = os.path.join(DIR_PARSED, f"as_{asn}.json")
-                            file_data = {'asn': asn, 'cc': cc}
-                            if os.path.exists(json_path):
-                                try:
-                                    with open(json_path, 'r') as f:
-                                        file_data = json.load(f)
-                                        file_data['cc'] = cc
-                                except: pass
-                            with open(json_path, 'w') as f:
-                                json.dump(file_data, f, indent=2)
-        except: pass
-    print(f"Fixed {fixed}.")
-    return meta, fixed
+    def cached() -> dict[int, str]:
+        with open(path) as f:
+            return parse_delegated_asns(f)
+
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < NRO_TTL:
+        return cached()
+    print("    - Fetching RIR delegations (NRO)...", end=" ", flush=True)
+    try:
+        resp = requests.get(URL_NRO_DELEGATED, headers=HEADERS, timeout=120)
+        resp.raise_for_status()
+        # decode here: .text would run charset detection over the whole file
+        body = resp.content.decode("utf-8", errors="replace")
+        countries = parse_delegated_asns(StringIO(body))
+        if len(countries) < NRO_MIN_ASNS:
+            raise ValueError(f"only {len(countries):,} ASNs")
+    except (requests.RequestException, ValueError) as e:
+        print(f"FAIL ({e})")
+        if not os.path.exists(path):
+            return {}
+        print(f"      -> using cached copy {path} ({(time.time() - os.path.getmtime(path)) / 86400:.1f} days old)")
+        return cached()
+    print(f"OK ({len(countries):,} ASNs)")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path + ".tmp", "w") as f:
+        f.write(body)
+    os.replace(path + ".tmp", path)
+    return countries
+
+def assign_countries(meta: dict, rir: dict, bgptools_cc: dict, routed: set) -> None:
+    """Set every meta entry's cc: RIR registration, else bgp.tools, else 'XX'. Registered ASNs
+    seen in RIS paths that bgp.tools doesn't list get an entry too."""
+    for asn in routed:
+        if asn not in meta and asn in rir:
+            meta[asn] = {'name': 'Unknown', 'cc': 'XX'}
+    for asn, entry in meta.items():
+        entry['cc'] = rir.get(asn) or bgptools_cc.get(asn) or 'XX'
+
+def apply_rir_countries(meta: dict, rir: dict) -> None:
+    """Overwrite each entry's cc with the RIR registration; entries it lacks keep theirs."""
+    for asn, entry in meta.items():
+        entry['cc'] = rir.get(asn) or entry['cc']
 
 def load_metadata() -> tuple[dict, set]:
-    """Load ASN names and countries from multiple sources."""
+    """Load ASN names (bgp.tools) and countries (RIR delegations, then bgp.tools)."""
     print("[1] Loading Metadata & Geography...")
-    meta = {}
+    meta, bgptools_cc = {}, {}
     # data/asns.csv is a tracked, older snapshot: last resort only.
+    # keep_default_na=False: pandas would otherwise read Namibia's "NA" as missing.
     df = fetch_csv(URL_ASNS_CSV, "BGP.Tools ASN Names", headers=BGPTOOLS_HEADERS,
                    cache_paths=(os.path.join(DIR_BGPTOOLS_CACHE, "asns.csv"),
-                                os.path.join(DIR_DATA, "asns.csv")))
+                                os.path.join(DIR_DATA, "asns.csv")),
+                   keep_default_na=False)
     if not df.empty:
         df.columns = [c.strip().lower() for c in df.columns]
         for _, row in df.iterrows():
             s = str(row.get('asn','')).upper().replace('AS','')
             if s.isdigit():
-                meta[int(s)] = {'name': str(row.get('name','Unknown')), 'cc': 'XX'}
+                meta[int(s)] = {'name': str(row.get('name') or 'Unknown'), 'cc': 'XX'}
+                cc = str(row.get('cc', '')).upper()
+                if len(cc) == 2 and cc.isalpha() and cc not in ('XX', 'ZZ'):
+                    bgptools_cc[int(s)] = cc
 
-    asn_countries = defaultdict(list)
-    for url, label in [(URL_IPTOASN_V4, "IPv4"), (URL_IPTOASN_V6, "IPv6")]:
-        print(f"    - Fetching {label} Geo...", end=" ", flush=True)
-        try:
-            resp = requests.get(url, headers=HEADERS, timeout=30)
-            resp.raise_for_status()
-            with gzip.open(BytesIO(resp.content), 'rt') as f:
-                count = 0
-                for line in f:
-                    parts = line.split('\t')
-                    if len(parts) < 4: continue
-                    asn_str, cc = parts[2], parts[3]
-                    if asn_str.isdigit() and len(cc) == 2:
-                        asn_countries[int(asn_str)].append(cc)
-                        count += 1
-                print(f"OK ({count:,} rows)")
-        except Exception as e:
-            print(f"FAIL ({type(e).__name__}: {e})")
-
-    for asn, ccs in asn_countries.items():
-        primary_cc = Counter(ccs).most_common(1)[0][0].upper()
-        if asn in meta: meta[asn]['cc'] = primary_cc
-        else: meta[asn] = {'name': 'Unknown', 'cc': primary_cc}
-
-    meta, _ = fill_missing_cc_cymru(meta)
+    rir = load_rir_countries()
+    if not rir:
+        print("[!] No RIR delegation data: countries come from bgp.tools alone.")
+    assign_countries(meta, rir, bgptools_cc, load_bgp_asns())
     final_ccs = {d['cc'] for d in meta.values() if d['cc'] != 'XX'}
     print(f"    - Total ASNs: {len(meta):,}, Unique Countries: {len(final_ccs)}")
     return meta, final_ccs

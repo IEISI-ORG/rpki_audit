@@ -541,6 +541,8 @@ def build_topology():
         if asn not in meta_map:
             meta_map[asn] = {'name': 'Unknown (RIS)', 'cc': 'XX', 'cone': 0}
             new_asns += 1
+    # the cached per-ASN countries are stale (2026-12-24): the RIR registration wins
+    rov_utils.apply_rir_countries(meta_map, rov_utils.load_rir_countries())
     with open(os.path.join(rov_utils.DIR_DATA, "asn_meta.json"), 'w') as f:
         json.dump(meta_map, f)
 

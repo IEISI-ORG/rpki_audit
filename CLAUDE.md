@@ -233,6 +233,19 @@ The degree-ratio heuristic in `build_topology_from_go.py` (and `cone-calculator.
 `exports.csv` evidence, and providers come from path inference (Multi-Collector section). The
 `excl_pct` filter still applies to the audit's `cone` column, which comes from `cone-calculator.go`. Older idea: use the `Left_Count`/`Right_Count` columns from `output/asn_stats.csv` (produced by `bgp-extractor`) during topology building to detect IXP participants and demote those links to peering rather than provider→customer.
 
+## Country by ASN (since 2026-12-24)
+
+`load_metadata()` takes each network's country from the RIRs' combined delegation file (NRO,
+`rov_utils.load_rir_countries()`, 7-day cache in `data/nro/`), then bgp.tools' `cc` column, else `XX`.
+`build_topology_from_go.py` applies the same file to `asn_meta.json`. The code is not only a label: it picks the
+economy whose APNIC time series a network is judged on (`x={cc}{asn}`), so changing source means re-fetching
+`data/apnic/timeseries/` for the networks that move (the cache is keyed by ASN alone).
+- Keep only `assigned`/`allocated` rows. `available` blocks hold 4.2 billion ASNs (the 23 Dec crash).
+- Read `cc` with `keep_default_na=False`: Namibia is `NA`.
+- iptoasn.com was the source until a DNS blocklist added on 2026-12-12 blocked it
+  (`docs/iptoasn_blocklist_check.md`). The loader then read an old per-ASN cache without failing, and the 13 and
+  20 Dec snapshots carry wrong countries. `data/atlas/ip2asn/` (IP-to-ASN) is still the 15 Oct copy from iptoasn.
+
 ## APNIC Timeseries Data Quality
 
 ### Minimum sample size (`rov_utils.APNIC_MIN_SAMPLES = 30`, `APNIC_REGRESSION_CURRENT_MIN_SAMPLES = 100`)

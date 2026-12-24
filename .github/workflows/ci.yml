@@ -57,6 +57,7 @@ jobs:
         python3 tests/test_forensic_hops.py
         python3 tests/test_forensic_classify.py
         python3 tests/test_globalping.py
+        python3 tests/test_country_source.py
 
   go-quality:
     name: Go Build & Lint
