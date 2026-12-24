@@ -86,7 +86,12 @@ curl -s 'https://urlscan.io/api/v1/search/?q=domain:iptoasn.com'
 gzip -t data/atlas/ip2asn/ip2asn-combined.tsv.gz && zcat data/atlas/ip2asn/ip2asn-combined.tsv.gz | awk -F'\t' '{print NF}' | sort | uniq -c
 ```
 
+## Reported upstream
+
+Filed as a false positive on 2026-12-24, after the checks above:
+https://github.com/Tempest-Solutions-Company/pihole_blocklists/issues/27
+
 ## Options (not applied)
 
-Report the false positive on the blocklist's issue tracker; allowlist `iptoasn.com` in the DNS filter; or leave the
-block and keep using cached copies. Changing the filter is a host decision and was not done here.
+Allowlist `iptoasn.com` in the DNS filter, or leave the block and keep using cached copies. Changing the filter is a
+host decision and was not done here.
