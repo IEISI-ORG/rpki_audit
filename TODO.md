@@ -108,12 +108,12 @@
           probes on spare VMs; NZIX asked to host an anchor). On 30 Nov the Atlas API showed 118 connected NZ
           probes, 12 disconnected and 163 abandoned; 40 of the offline ones are in 28 networks untestable today.
           NZ has 8 connected anchors.
-        - [ ] Start from the 6 Dec weekly snapshot of `reports/nz_probe_gap.md` / `.csv`.
-        - [ ] Re-count connected / disconnected / abandoned NZ probes and note any that came back after the post.
-        - [ ] Rank the untestable networks to approach first (cone, APNIC samples, offline probe already
+        - [x] Start from the 6 Dec weekly snapshot of `reports/nz_probe_gap.md` / `.csv`.
+        - [x] Re-count connected / disconnected / abandoned NZ probes and note any that came back after the post.
+        - [x] Rank the untestable networks to approach first (cone, APNIC samples, offline probe already
           registered, verdict) and refresh `~/correspondence/nz/nz_probe_gap_contacts.csv` (RDAP contacts are
           fine, Terry 30 Nov; the CSV predates the 29 Nov report and still lists One NZ AS4768 first).
-        - [ ] Email the recommendations to Marinho in the "Re: proposal" thread.
+        - [ ] Email the recommendations to Marinho in the "Re: proposal" thread. Drafted 26 Dec, not sent.
     - [x] **REGRESSED false positives from the APNIC Labs test window (5–18 Aug 2026).** That window lifted non-filtering networks in NZ and AU, so REGRESSED (current vs one-year max) mislabels many of the NZ top 20 until Aug 2027, while real regressions show as PARTIAL and a real deployment as VOLATILE. Exclude or flag the window in the NZ series before publishing anything from it.
         - Done 2026-10-11: the timeseries cache now keeps dates, and `APNIC_EXCLUDED_WINDOWS` masks any reading whose rolling window overlaps 5–18 Aug for NZ/AU (tests: `tests/test_apnic_timeseries.py`). NZ REGRESSED went 19 → 2, and the two left are the genuine rollbacks, Devoli and Mercury (both Atlas VULNERABLE). AU REGRESSED went 22 → 5. No other country changed.
         - Side finding: Cloudflare's isbgpsafeyet `operators.csv` still lists Devoli (AS45177) and Trustpower (AS55850) as "signed + filtering, safe". That had kept both in `safe_asns`, so 27 of their stub customers showed as "Clean Pipe" and the REGRESSED override was blocked. Fresh Atlas results now override it. Consider asking Cloudflare to update those two entries.
