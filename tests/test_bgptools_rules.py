@@ -107,6 +107,21 @@ class TestDailyCache(unittest.TestCase):
         self.assertEqual([u for u in urls if "bgp.tools" in u], [])
 
 
+class TestRovTagFile(unittest.TestCase):
+    def test_first_asn_of_the_headerless_file_is_loaded(self):
+        # tags/rpkirov.csv has no header row; pandas took the first network as one and dropped it
+        body = 'AS399016,Canadian Fiber Optics Corp.\nAS398101,"GoDaddy.com, LLC"\n'
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(rov_utils.requests, "get", return_value=_response(body)), \
+             mock.patch.object(rov_utils, "DIR_BGPTOOLS_CACHE", tmp), \
+             mock.patch.object(rov_utils, "DIR_APNIC", tmp), \
+             redirect_stdout(io.StringIO()):
+            downloaded = rov_utils.load_security_status()[0]
+            cached = rov_utils.load_security_status()[0]    # the second call reads today's copy
+        self.assertEqual(downloaded, {399016, 398101})
+        self.assertEqual(cached, {399016, 398101})
+
+
 class TestUsageRules(unittest.TestCase):
     def test_no_script_scrapes_bgptools_pages(self):
         offenders = [os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "*.py"))

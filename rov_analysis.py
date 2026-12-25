@@ -147,13 +147,9 @@ def analyze():
     print("[*] Fetching ROV Target List...")
     try:
         resp = requests.get(URL_ROV_TAGS, headers=rov_utils.BGPTOOLS_HEADERS)
-        rov_df = pd.read_csv(StringIO(resp.text))
+        rov_df = pd.read_csv(StringIO(resp.text), header=None)  # the file has no header row
         
-        # Find ASN column safely
-        cols = [c for c in rov_df.columns if 'asn' in str(c).lower()]
-        asn_col = cols[0] if cols else rov_df.columns[0]
-        
-        rov_df['asn_int'] = rov_df[asn_col].astype(str).str.upper().str.replace('AS', '', regex=False)
+        rov_df['asn_int'] = rov_df[0].astype(str).str.upper().str.replace('AS', '', regex=False)
         rov_df = rov_df[rov_df['asn_int'].str.isnumeric()]
         rov_df['asn_int'] = rov_df['asn_int'].astype(int)
         

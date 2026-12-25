@@ -921,10 +921,9 @@ def load_security_status() -> tuple[set, set, dict]:
     rov_set, cf_set = set(), set()
     df_rov = fetch_csv(URL_ROV_TAGS, "BGP.Tools ROV Tags", headers=BGPTOOLS_HEADERS,
                        cache_paths=(os.path.join(DIR_BGPTOOLS_CACHE, "rpkirov.csv"),),
-                       once_a_day=True)
+                       once_a_day=True, header=None)    # the file has no header row
     if not df_rov.empty:
-        col = next((c for c in df_rov.columns if 'asn' in c.lower()), df_rov.columns[0])
-        df_rov['x'] = df_rov[col].astype(str).str.upper().str.replace('AS','', regex=False)
+        df_rov['x'] = df_rov[0].astype(str).str.upper().str.replace('AS','', regex=False)
         rov_set = set(df_rov[df_rov['x'].str.isnumeric()]['x'].astype(int))
     df_cf = fetch_csv(URL_CLOUDFLARE_CSV, "Cloudflare Safe List")
     if not df_cf.empty and 'asn' in df_cf.columns:
