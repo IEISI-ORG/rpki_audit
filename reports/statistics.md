@@ -5,34 +5,36 @@
     ===============================================================================================
     VERDICT                             |     ASNs |  % ASNs |   Avg Cone | Impact%
     -----------------------------------------------------------------------------------------------
-    STUB: VULNERABLE                    |   63,972 |   51.6% |        0.0 |    0.0%
-    STUB: PASSIVE (Clean Pipe)          |   12,120 |    9.8% |        0.0 |    0.0%
-    REGRESSED                           |    4,960 |    4.0% |       63.5 |   13.1%
-    PARTIAL: VULNERABLE (Mixed)         |    1,669 |    1.3% |      121.9 |    8.4%
-    VULNERABLE                          |    1,013 |    0.8% |       12.1 |    0.5%
-    STUB: UNRELIABLE                    |      843 |    0.7% |        0.0 |    0.0%
-    STUB: VOLATILE                      |      814 |    0.7% |        0.0 |    0.0%
-    PASSIVE (Clean Pipe)                |      695 |    0.6% |      260.7 |    7.5%
-    ACTIVE LOCAL ROV                    |      640 |    0.5% |      601.7 |   16.0%
-    STUB: FORTUITOUS ROV                |      460 |    0.4% |        0.0 |    0.0%
-    STUB: ACTIVE LOCAL ROV              |      378 |    0.3% |        0.0 |    0.0%
-    VOLATILE                            |       77 |    0.1% |      944.4 |    3.0%
-    VULNERABLE (Atlas Verified)         |       58 |    0.0% |      910.2 |    2.2%
-    INCONSISTENT                        |       50 |    0.0% |     1456.2 |    3.0%
-    UNRELIABLE                          |       42 |    0.0% |        4.5 |    0.0%
-    ACTIVE (Atlas Verified)             |       16 |    0.0% |     8872.8 |    5.9%
-    CORE: ACTIVE PROTECTOR              |       14 |    0.0% |    62297.1 |   36.2%
-    ACTIVE LOCAL ROV (Hardcoded)        |        2 |    0.0% |    10188.0 |    0.8%
-    CORE: UNPROTECTED                   |        2 |    0.0% |    37180.5 |    3.1%
-    PROVIDER UNKNOWN (In BGP)           |      418 |    0.3% |        0.0 |    0.0%
-    Unverified (Transit/Peer?)          |       47 |    0.0% |       89.8 |    0.2%
-    NOT ROUTED                          |   35,785 |   28.8% |        0.0 |    0.0%
+    STUB: VULNERABLE                    |   65,644 |   52.9% |        0.0 |    0.0%
+    STUB: PASSIVE (Clean Pipe)          |   10,206 |    8.2% |        0.0 |    0.0%
+    REGRESSED                           |    5,137 |    4.1% |       70.1 |   14.8%
+    PARTIAL: VULNERABLE (Mixed)         |    1,910 |    1.5% |      133.1 |   10.5%
+    VULNERABLE                          |    1,051 |    0.8% |       13.0 |    0.6%
+    STUB: VOLATILE                      |    1,005 |    0.8% |        0.0 |    0.0%
+    STUB: UNRELIABLE                    |      864 |    0.7% |        0.0 |    0.0%
+    ACTIVE LOCAL ROV                    |      650 |    0.5% |      525.2 |   14.1%
+    STUB: FORTUITOUS ROV                |      410 |    0.3% |        0.0 |    0.0%
+    PASSIVE (Clean Pipe)                |      391 |    0.3% |      244.5 |    3.9%
+    STUB: ACTIVE LOCAL ROV              |      305 |    0.2% |        0.0 |    0.0%
+    VOLATILE                            |       90 |    0.1% |     1553.6 |    5.8%
+    VULNERABLE (Atlas Verified)         |       52 |    0.0% |      803.5 |    1.7%
+    INCONSISTENT                        |       48 |    0.0% |     1594.3 |    3.2%
+    UNRELIABLE                          |       36 |    0.0% |        4.4 |    0.0%
+    ACTIVE (Atlas Verified)             |       21 |    0.0% |     4744.5 |    4.1%
+    CORE: ACTIVE PROTECTOR              |       13 |    0.0% |    61425.5 |   32.9%
+    CORE: UNPROTECTED                   |        3 |    0.0% |    48793.0 |    6.0%
+    ACTIVE LOCAL ROV (Hardcoded)        |        2 |    0.0% |    10015.0 |    0.8%
+    PROVIDER UNKNOWN (In BGP)           |      421 |    0.3% |        0.0 |    0.0%
+    Unverified (Transit/Peer?)          |       51 |    0.0% |      816.3 |    1.7%
+    NOT ROUTED                          |   35,825 |   28.9% |        0.0 |    0.0%
 
     ===============================================================================================
      SUMMARY
     ===============================================================================================
-    Total Networks: 124,075
+    Total Networks: 124,135
     ------------------------------------------------------------
-    SECURE:       15,216  (12.3%)
-    PARTIAL:       1,669  (1.3%)
-    VULNERABLE:   70,940  (57.2%)
+    SECURE:       13,093  (10.5%)
+    PARTIAL:       1,910  (1.5%)
+    VULNERABLE:   72,835  (58.7%)
+
+Network names and tags: [bgp.tools](https://bgp.tools).

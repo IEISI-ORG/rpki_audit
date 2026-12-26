@@ -3,67 +3,67 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: ES (Spain)
     ====================================================================================================
-    Total Networks:      1,133
-    Total Cone Gravity:  1,140
+    Total Networks:      1,177
+    Total Cone Gravity:  73,182
     ------------------------------------------------------------
-    SECURE (ACTIVE/PASSIVE):   224 (19.8%) -> Protects 27.5% of Traffic
-    VULNERABLE NETWORKS:       687 (60.6%) -> Exposes  64.9% of Traffic
+    SECURE (ACTIVE/PASSIVE):   189 (16.1%) -> Protects 98.7% of Traffic
+    VULNERABLE NETWORKS:       758 (64.4%) -> Exposes  1.1% of Traffic
     ------------------------------------------------------------
-    Seen in IPv6:        275 networks (verdict from IPv6 providers only, column v6_verdict)
-      SECURE     main verdict    61 (22.2%)   IPv6 verdict    78 (28.4%)
-      VULNERABLE main verdict   200 (72.7%)   IPv6 verdict   188 (68.4%)
+    Seen in IPv6:        295 networks (verdict from IPv6 providers only, column v6_verdict)
+      SECURE     main verdict    51 (17.3%)   IPv6 verdict    68 (23.1%)
+      VULNERABLE main verdict   229 (77.6%)   IPv6 verdict   215 (72.9%)
 
     ====================================================================================================
      THE ES CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS29119  | REGRESSED                      | REGRESSED                      | 338      | 0%     | AIRE NETWORKS DEL MEDITERRANEO SL UNIPER
-    AS12357  | REGRESSED                      | REGRESSED                      | 96       | 0%     | VODAFONE ESPANA S.A.U.
-    AS12479  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 85       | 99%    | Orange Espagne SA
+    AS12956  | CORE: ACTIVE PROTECTOR         | CORE: ACTIVE PROTECTOR         | 71771    | -      | Telxius (Telefonica Global)
+    AS29119  | REGRESSED                      | REGRESSED                      | 335      | 0%     | AIRE NETWORKS DEL MEDITERRANEO SL UNIPER
+    AS60171  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 199      | 85%    | AFR-IX TELECOM S.A.
+    AS12357  | REGRESSED                      | REGRESSED                      | 95       | 3%     | VODAFONE ESPANA S.A.U.
+    AS12479  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 86       | 99%    | Orange Espagne SA
     AS3352   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 78       | 98%    | TELEFONICA DE ESPANA S.A.U.
     AS8903   | REGRESSED                      | REGRESSED                      | 76       | 0%     | LYNTIA NETWORKS S.A.
     AS12541  | VULNERABLE                     | Unverified (Transit/Peer?)     | 61       | -      | LYNTIA NETWORKS S.A.
     AS35699  | REGRESSED                      | REGRESSED                      | 55       | 0%     | Adamo Telecom Iberia S.A.
-    AS3262   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 30       | 99%    | SAREnet, S.A.
-    AS15704  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 25       | 97%    | XFERA Moviles S.A.
-    AS766    | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 21       | 8%     | Entidad Publica Empresarial Red.es
-    AS13287  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 20       | -      | FALBOX S.L. trading as NIXVAL
-    AS8637   | PASSIVE (Clean Pipe)           | PASSIVE (Clean Pipe)           | 20       | -      | SpainWISP, S.L.
+    AS49600  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 35       | -      | NEAR IP, S.L.
+    AS3262   | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 30       | 98%    | SAREnet, S.A.
+    AS34696  | REGRESSED                      | REGRESSED                      | 28       | 0%     | MISMELINK NETWORKS, SL
+    AS15704  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 25       | 99%    | XFERA Moviles S.A.
+    AS766    | VULNERABLE (Atlas Verified)    | VULNERABLE (Atlas Verified)    | 21       | 12%    | Entidad Publica Empresarial Red.es
+    AS8637   | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 19       | -      | SpainWISP, S.L.
     AS34471  | REGRESSED                      | REGRESSED                      | 17       | 0%     | Free Technologies Excom S.L.
+    AS13287  | PARTIAL: VULNERABLE (Mixed)    | PARTIAL: VULNERABLE (Mixed)    | 17       | -      | FALBOX S.L. trading as NIXVAL
+    AS49353  | VULNERABLE                     | VULNERABLE                     | 15       | -      | Valor Information Technologies, S.L.
     AS201942 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 13       | -      | Soltia Consulting SL
-    AS210321 | REGRESSED                      | REGRESSED                      | 12       | 0%     | Operadors Quilometre Zero S.L.
-    AS201746 | REGRESSED                      | REGRESSED                      | 11       | 11%    | Olivenet Network S.L.
-    AS12338  | ACTIVE LOCAL ROV               | ACTIVE LOCAL ROV               | 10       | 98%    | Euskaltel S.A.
-    AS206276 | PASSIVE (Clean Pipe)           | -                              | 9        | 97%    | Citelia s.a.
-    AS43833  | REGRESSED                      | REGRESSED                      | 8        | -      | OPEN CABLE TELECOMUNICACIONES, S.L.
-    AS39020  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 7        | 1%     | Comvive Servidores S.L.
+    AS210321 | REGRESSED                      | REGRESSED                      | 12       | 6%     | Operadors Quilometre Zero S.L.
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to ES?)
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS29119  | 184        | REGRESSED                      | AIRE NETWORKS DEL MEDITERRANEO SL UNIPER
-    #2   | AS174    | 129        | CORE: ACTIVE PROTECTOR         | Cogent Communications, LLC
+    #1   | AS29119  | 187        | REGRESSED                      | AIRE NETWORKS DEL MEDITERRANEO SL UNIPER
+    #2   | AS174    | 154        | INCONSISTENT                   | Cogent Communications, LLC
     #3   | AS12357  | 90         | REGRESSED                      | VODAFONE ESPANA S.A.U.
-    #4   | AS3352   | 86         | ACTIVE LOCAL ROV               | TELEFONICA DE ESPANA S.A.U.
-    #5   | AS12479  | 81         | ACTIVE LOCAL ROV               | Orange Espagne SA
-    #6   | AS8220   | 70         | ACTIVE LOCAL ROV               | COLT
+    #4   | AS3352   | 87         | ACTIVE LOCAL ROV               | TELEFONICA DE ESPANA S.A.U.
+    #5   | AS8220   | 80         | ACTIVE LOCAL ROV               | COLT
+    #6   | AS12479  | 79         | ACTIVE LOCAL ROV               | Orange Espagne SA
     #7   | AS8903   | 64         | REGRESSED                      | LYNTIA NETWORKS S.A.
     #8   | AS12541  | 53         | VULNERABLE                     | LYNTIA NETWORKS S.A.
     #9   | AS35699  | 50         | REGRESSED                      | Adamo Telecom Iberia S.A.
-    #10  | AS3356   | 39         | CORE: ACTIVE PROTECTOR         | Lumen (Level 3)
-    #11  | AS3257   | 33         | CORE: ACTIVE PROTECTOR         | GTT Communications Inc.
-    #12  | AS1299   | 30         | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
-    #13  | AS3262   | 30         | ACTIVE LOCAL ROV               | SAREnet, S.A.
-    #14  | AS49600  | 30         | PASSIVE (Clean Pipe)           | NEAR IP, S.L.
-    #15  | AS15704  | 29         | ACTIVE LOCAL ROV               | XFERA Moviles S.A.
-    #16  | AS6939   | 28         | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
-    #17  | AS8637   | 21         | PASSIVE (Clean Pipe)           | SpainWISP, S.L.
-    #18  | AS766    | 20         | VULNERABLE (Atlas Verified)    | Entidad Publica Empresarial Red.es
-    #19  | AS12956  | 18         | CORE: ACTIVE PROTECTOR         | Telxius (Telefonica Global)
-    #20  | AS34471  | 17         | REGRESSED                      | Free Technologies Excom S.L.
+    #10  | AS3356   | 45         | CORE: ACTIVE PROTECTOR         | Lumen (Level 3)
+    #11  | AS3257   | 40         | CORE: ACTIVE PROTECTOR         | GTT Communications Inc.
+    #12  | AS6939   | 34         | ACTIVE (Atlas Verified)        | Hurricane Electric LLC
+    #13  | AS1299   | 32         | CORE: ACTIVE PROTECTOR         | Arelion (fka. Telia Carrier)
+    #14  | AS49600  | 31         | PARTIAL: VULNERABLE (Mixed)    | NEAR IP, S.L.
+    #15  | AS15704  | 30         | ACTIVE LOCAL ROV               | XFERA Moviles S.A.
+    #16  | AS3262   | 30         | ACTIVE LOCAL ROV               | SAREnet, S.A.
+    #17  | AS8637   | 21         | PARTIAL: VULNERABLE (Mixed)    | SpainWISP, S.L.
+    #18  | AS766    | 19         | VULNERABLE (Atlas Verified)    | Entidad Publica Empresarial Red.es
+    #19  | AS6453   | 18         | CORE: UNPROTECTED              | TATA Communications (America) Inc
+    #20  | AS12956  | 18         | CORE: ACTIVE PROTECTOR         | Telxius (Telefonica Global)
 
     ====================================================================================================
      IPv6 DIFFERENCES (ES networks whose IPv6 verdict class differs)
@@ -73,22 +73,25 @@
     ASN      | Verdict                        | IPv6 Verdict                   | v6 dirty/feeds | Name
     ------------------------------------------------------------------------------------------------------------------------
     AS12541  | VULNERABLE                     | Unverified (Transit/Peer?)     | 0/0            | LYNTIA NETWORKS S.A.
-    AS13287  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | FALBOX S.L. trading as NIXVAL
     AS201942 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | Soltia Consulting SL
-    AS39020  | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | Comvive Servidores S.L.
+    AS202766 | PARTIAL: VULNERABLE (Mixed)    | VULNERABLE                     | 1/1            | LYNTIA NETWORKS S.A.
     AS59432  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/3            | GINERNET S.L.
-    AS43160  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | TEMPLUS SPAIN SL
+    AS204861 | VULNERABLE                     | PARTIAL: VULNERABLE (Mixed)    | 1/2            | Codisa Telco Solutions S.L.
     AS48348  | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/1            | Cloud Builders SA
+    AS208591 | PARTIAL: VULNERABLE (Mixed)    | PASSIVE (Clean Pipe)           | 0/2            | Aitire S.L
+    AS197927 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | THEIPBOX, SL
     AS197518 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/2            | Rackmarkt SL
     AS199581 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Data Rush IT Services, S.L.
-    AS197927 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | THEIPBOX, SL
-    AS200165 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Asac Comunicaciones S.L.
+    AS206818 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | ZILEAN SOLUTIONS, SOCIEDAD LIMITADA
     AS206702 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | 7P SERVICIOS INTEGRADOS SLU
+    AS209311 | STUB: UNRELIABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | VERITA NETWORKS SOCIEDAD LIMITADA
     AS209478 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Leyre Rivera Martin
-    AS202207 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/3            | ASPA CLOUD SL
-    AS212190 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | PISTA CERO, S.L.
+    AS203012 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | FIBRITEL TELECOMUNICACIONES SL
     AS212059 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | TESTIGOS CRISTIANOS DE JEHOVA
+    AS212190 | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | PISTA CERO, S.L.
     AS33932  | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | everyWAN
     AS30937  | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/3            | Walhalla Data Center Services SL
     AS60551  | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | D.P.S. Giro-consulting S.L.
     AS48846  | STUB: VULNERABLE               | STUB: PASSIVE (Clean Pipe)     | 0/1            | Inetum Espana, S.A.
+
+Network names and tags: [bgp.tools](https://bgp.tools).

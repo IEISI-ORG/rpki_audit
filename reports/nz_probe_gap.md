@@ -1,11 +1,11 @@
-        - Loading Cones from final_as_rank.csv... OK (88136 ASNs)
+        - Loading Cones from final_as_rank.csv... OK (88189 ASNs)
         - Loading Graph from data/downstream_graph.json... OK
     [*] Fetching connected RIPE Atlas probes for NZ...
 
     ====================================================================================================
      RIPE ATLAS PROBE COVERAGE: NZ (New Zealand)
     ====================================================================================================
-    Connected probes:              117
+    Connected probes:              119
     Distinct IPv4 / IPv6 ASNs:     38 / 30
     Networks in audit:             700
       with a probe inside (v4):    32
@@ -19,15 +19,15 @@
     ====================================================================================================
     ASN        |  Cone |  APNIC n | Verdict                        | Name
     ----------------------------------------------------------------------------------------------------
-    AS18400    |    16 |       34 | VULNERABLE                     | Xtreme Networks Limited
+    AS18400    |    17 |       34 | VULNERABLE                     | Xtreme Networks Limited
     AS17705    |     5 |      657 | REGRESSED                      | InSPire Net Ltd
-    AS17492    |     4 |      121 | VULNERABLE                     | Vector Communications LTD.
-    AS24183    |     4 |       56 | PASSIVE (Clean Pipe)           | DTS LTD
+    AS24183    |     4 |       38 | PASSIVE (Clean Pipe)           | DTS LTD
     AS55561    |     3 |      172 | PARTIAL: VULNERABLE (Mixed)    | 2talk Global IP Network
+    AS17492    |     3 |      121 | VULNERABLE                     | Vector Communications LTD.
     AS132040   |     2 |       77 | VULNERABLE                     | Vital Data Ltd
     AS18119    |     1 |       70 | PARTIAL: VULNERABLE (Mixed)    | ACSData
     AS135889   |     1 |       59 | VULNERABLE                     | Softsource Ltd
-    AS9303     |     1 |       55 | PARTIAL: VULNERABLE (Mixed)    | The Digital Lab 2007 Limited
+    AS9303     |     1 |       50 | PARTIAL: VULNERABLE (Mixed)    | The Digital Lab 2007 Limited
     AS18015    |     1 |       38 | VULNERABLE                     | Fastcom Limited
     AS55872    |     0 |      517 | STUB: VULNERABLE               | ASN for Trusted Partner Peering
     AS132449   |     0 |      508 | STUB: VULNERABLE               | Wireless Nation

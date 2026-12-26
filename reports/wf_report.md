@@ -22,3 +22,5 @@
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
     #1   | AS5511   | 1          | CORE: ACTIVE PROTECTOR         | Orange S.A.
+
+Network names and tags: [bgp.tools](https://bgp.tools).

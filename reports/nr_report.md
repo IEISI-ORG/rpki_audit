@@ -18,9 +18,9 @@
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS140504 | REGRESSED                      | REGRESSED                      | 0        | 1%     | Digicel Nauru Corporation
+    AS140504 | REGRESSED                      | REGRESSED                      | 0        | 0%     | Digicel Nauru Corporation
     AS141368 | STUB: VULNERABLE               | -                              | 0        | -      | ICT
-    AS152706 | STUB: VOLATILE                 | -                              | 0        | 100%   | Neotel
+    AS152706 | STUB: VOLATILE                 | -                              | 0        | 99%    | Neotel
     AS55723  | NOT ROUTED                     | -                              | 0        | -      | Digicel Nauru
     AS55722  | STUB: VULNERABLE               | STUB: VULNERABLE               | 0        | -      | Cenpac Net Inc
 
@@ -29,7 +29,9 @@
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS132528 | 1          | PASSIVE (Clean Pipe)           | DIGICEL (AUS) PTY LTD
-    #2   | AS12684  | 1          | VOLATILE                       | SES ASTRA S.A.
+    #1   | AS132528 | 1          | PARTIAL: VULNERABLE (Mixed)    | DIGICEL (AUS) PTY LTD
+    #2   | AS12684  | 1          | REGRESSED                      | SES ASTRA S.A.
     #3   | AS55722  | 1          | STUB: VULNERABLE               | Cenpac Net Inc
     #4   | AS14593  | 1          | VULNERABLE (Atlas Verified)    | SpaceX Starlink
+
+Network names and tags: [bgp.tools](https://bgp.tools).

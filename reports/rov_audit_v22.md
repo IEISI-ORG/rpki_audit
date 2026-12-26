@@ -1,25 +1,24 @@
     [1] Loading Metadata & Geography...
-        - Fetching BGP.Tools ASN Names... OK (5499 KB)
-        - Fetching IPv4 Geo... FAIL (ConnectionError: HTTPSConnectionPool(host='iptoasn.com', port=443): Max retries exceeded with url: /data/ip2asn-v4.tsv.gz (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fe756c6ae90>: Failed to establish a new connection: [Errno 111] Connection refused')))
-        - Fetching IPv6 Geo... FAIL (ConnectionError: HTTPSConnectionPool(host='iptoasn.com', port=443): Max retries exceeded with url: /data/ip2asn-v6.tsv.gz (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fe756c6a710>: Failed to establish a new connection: [Errno 111] Connection refused')))
-        - Cymru Fallback: resolving 908 ASNs... Fixed 0.
-        - Total ASNs: 123,527, Unique Countries: 238
-    [Sync] APNIC RPKI Data (238 Countries)...
-        - Result: 0 Fetched, 238 Cached.
+        - BGP.Tools ASN Names: using today's copy
+        - Total ASNs: 123,690, Unique Countries: 242
+    [Sync] APNIC RPKI Data (242 Countries)...
+        - Result: 0 Fetched, 242 Cached.
     [2] Loading Security Data...
-        - Fetching BGP.Tools ROV Tags... OK (43 KB)
+        - BGP.Tools ROV Tags: using today's copy
         - Fetching Cloudflare Safe List... OK (20 KB)
-        - Security Data: 1435 ROV Tags, 470 CF-Safe, 19359 APNIC scores
+        - Security Data: 1455 ROV Tags, 470 CF-Safe, 18834 APNIC scores
     [3] Loading Atlas Verification Results...
-        - Atlas Data: 22 Secure, 184 Vulnerable, 478 Stale (queued for re-test)
-    [Sync] APNIC Time Series (14247 ASNs)...
-        - Result: 12984 Analysed, 0 Sparse/skipped, 1263 No data.
-        - Loading Cones from final_as_rank.csv... OK (88136 ASNs)
+        - Atlas Data: 28 Secure, 188 Vulnerable, 474 Stale (queued for re-test)
+    [Sync] APNIC Time Series (14051 ASNs)...
+        - Result: 13301 Analysed, 0 Sparse/skipped, 750 No data.
+        - Loading Cones from final_as_rank.csv... OK (88189 ASNs)
         - Loading Graph from data/downstream_graph.json... OK
         - Loading Graph from data/downstream_graph_v6.json... OK
     [4] Generating Global Audit...
 
     ================================================================================
-    AUDIT COMPLETE: 124,075 ASNs
+    AUDIT COMPLETE: 124,135 ASNs
     File Saved: rov_audit_v22_final.csv
     ================================================================================
+
+Network names and tags: [bgp.tools](https://bgp.tools).

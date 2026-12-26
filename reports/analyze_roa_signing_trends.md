@@ -1,31 +1,31 @@
     [*] Fetching APNIC Labs ROA-coverage snapshots...
-        - Now   (reported date 14/12/2026): 278 countries/regions
-        - 3mo   (reported date 20/09/2026): 278 countries/regions
-        - 6mo   (reported date 20/06/2026): 279 countries/regions
-        - 12mo  (reported date 20/12/2025): 279 countries/regions
-        - 24mo  (reported date 20/12/2024): 275 countries/regions
+        - Now   (reported date 22/12/2026): 278 countries/regions
+        - 3mo   (reported date 27/09/2026): 278 countries/regions
+        - 6mo   (reported date 27/06/2026): 279 countries/regions
+        - 12mo  (reported date 27/12/2025): 278 countries/regions
+        - 24mo  (reported date 27/12/2024): 278 countries/regions
 
     ====================================================================================================
      GLOBAL ROA COVERAGE TREND (IPv4 Route Objects, % Valid)
     ====================================================================================================
     Period   | Reported Date  | % Valid  | Total Route Objects
     ------------------------------------------------------------
-    Now      | 14/12/2026     |   69.2% |  1,323,336
-    3mo      | 20/09/2026     |   68.1% |  1,285,083
-    6mo      | 20/06/2026     |   64.9% |  1,272,682
-    12mo     | 20/12/2025     |   57.5% |  1,222,478
-    24mo     | 20/12/2024     |   48.5% |  1,216,776
+    Now      | 22/12/2026     |   69.1% |  1,326,367
+    3mo      | 27/09/2026     |   68.2% |  1,289,502
+    6mo      | 27/06/2026     |   65.2% |  1,267,643
+    12mo     | 27/12/2025     |   57.4% |  1,231,163
+    24mo     | 27/12/2024     |   48.5% |  1,213,324
 
     ====================================================================================================
      GLOBAL ROA COVERAGE TREND (IPv6 Route Objects, % Valid)
     ====================================================================================================
     Period   | Reported Date  | % Valid  | Total Route Objects
     ------------------------------------------------------------
-    Now      | 14/12/2026     |   76.8% |    331,821
-    3mo      | 20/09/2026     |   75.3% |    311,369
-    6mo      | 20/06/2026     |   73.6% |    311,011
-    12mo     | 20/12/2025     |   60.1% |    292,209
-    24mo     | 20/12/2024     |   52.0% |    165,572
+    Now      | 22/12/2026     |   77.0% |    332,715
+    3mo      | 27/09/2026     |   75.9% |    314,576
+    6mo      | 27/06/2026     |   73.9% |    311,699
+    12mo     | 27/12/2025     |   59.6% |    296,494
+    24mo     | 27/12/2024     |   54.9% |    265,060
 
     NOTE: IPv4 and IPv6 are reported separately because they are measured
     separately by APNIC and can diverge significantly per network — do not
@@ -36,22 +36,22 @@
     ====================================================================================================
     RIR        | ASNs (now) |     Now |     3mo |     6mo |    12mo |    24mo
     -------------------------------------------------------------------------
-    afrinic    | 2,405      |   67.6% |   65.4% |   61.1% |   55.1% |   17.4%
-    apnic      | 31,226     |   76.7% |   76.6% |   72.1% |   54.6% |   52.5%
-    arin       | 36,828     |   54.9% |   54.0% |   50.9% |   46.9% |   35.1%
-    lacnic     | 13,829     |   69.4% |   68.3% |   61.4% |   60.0% |   53.9%
-    ripencc    | 38,190     |   76.3% |   74.4% |   74.3% |   69.7% |   62.3%
+    afrinic    | 2,646      |   67.9% |   65.4% |   61.5% |   56.5% |   17.7%
+    apnic      | 31,662     |   76.7% |   76.7% |   72.6% |   54.3% |   51.7%
+    arin       | 35,825     |   54.8% |   53.8% |   51.3% |   46.7% |   34.8%
+    lacnic     | 14,827     |   69.0% |   68.7% |   61.3% |   60.0% |   55.7%
+    ripencc    | 38,701     |   76.3% |   74.7% |   74.4% |   69.5% |   62.2%
 
     ====================================================================================================
      RIR ROA COVERAGE TREND (IPv6 Route Objects, % Valid, weighted by route-object count)
     ====================================================================================================
     RIR        | ASNs (now) |     Now |     3mo |     6mo |    12mo |    24mo
     -------------------------------------------------------------------------
-    afrinic    | 2,405      |   46.6% |   41.3% |   38.2% |   34.7% |   48.5%
-    apnic      | 31,226     |   84.6% |   83.5% |   81.4% |   47.5% |   39.8%
-    arin       | 36,828     |   76.2% |   77.4% |   76.2% |   69.6% |   58.6%
-    lacnic     | 13,829     |   68.2% |   63.1% |   61.5% |   57.4% |   80.0%
-    ripencc    | 38,190     |   77.8% |   77.5% |   76.0% |   80.4% |   75.6%
+    afrinic    | 2,646      |   46.6% |   41.5% |   38.4% |   34.1% |   42.3%
+    apnic      | 31,662     |   85.0% |   83.8% |   82.0% |   47.5% |   40.2%
+    arin       | 35,825     |   76.1% |   77.4% |   76.3% |   69.6% |   61.2%
+    lacnic     | 14,827     |   68.5% |   65.5% |   61.8% |   56.7% |   54.4%
+    ripencc    | 38,701     |   78.0% |   77.7% |   75.9% |   77.3% |   75.5%
 
     [+] Full per-country trend data (IPv4 + IPv6) saved to roa_signing_trends.csv
 
@@ -61,37 +61,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 3mo     | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    BS   | Bahamas              | arin     | 13     |  73.1% |  26.2% |  +46.9pp
-    TJ   | Tajikistan           | ripencc  | 44     |  84.4% |  40.6% |  +43.8pp
-    VG   | Virgin Islands, Brit | ripencc  | 27     |  81.0% |  46.4% |  +34.6pp
-    MG   | Madagascar           | afrinic  | 7      |  73.3% |  42.4% |  +30.9pp
-    SL   | Sierra Leone         | afrinic  | 20     |  85.1% |  57.7% |  +27.4pp
-    TL   | Timor-Leste          | apnic    | 18     |  96.3% |  70.0% |  +26.3pp
-    AS   | American Samoa       | apnic    | 0      |  42.5% |  18.7% |  +23.8pp
-    SK   | Slovakia             | ripencc  | 227    |  65.5% |  46.0% |  +19.5pp
-    IT   | Italy                | ripencc  | 1284   |  70.2% |  51.3% |  +18.9pp
-    LR   | Liberia              | afrinic  | 10     |  60.0% |  43.0% |  +17.0pp
-    SS   | South Sudan          | afrinic  | 17     |  73.8% |  57.7% |  +16.1pp
-    LY   | Libya                | afrinic  | 22     |  80.5% |  65.3% |  +15.2pp
-    SB   | Solomon Islands      | apnic    | 10     |  95.7% |  83.7% |  +12.0pp
-    TD   | Chad                 | afrinic  | 15     |  65.1% |  55.1% |  +10.0pp
-    KI   | Kiribati             | apnic    | 6      | 100.0% |  90.5% |   +9.5pp
+    BS   | Bahamas              | arin     | 14     |  73.7% |  25.9% |  +47.8pp
+    MG   | Madagascar           | afrinic  | 7      |  73.4% |  42.0% |  +31.4pp
+    SL   | Sierra Leone         | afrinic  | 22     |  85.3% |  58.2% |  +27.1pp
+    TL   | Timor-Leste          | apnic    | 20     |  96.3% |  69.4% |  +26.9pp
+    VG   | Virgin Islands, Brit | ripencc  | 52     |  81.7% |  56.5% |  +25.2pp
+    AS   | American Samoa       | apnic    | 2      |  42.5% |  19.2% |  +23.3pp
+    SK   | Slovakia             | ripencc  | 225    |  65.3% |  43.5% |  +21.8pp
+    IT   | Italy                | ripencc  | 1319   |  70.7% |  51.4% |  +19.3pp
+    SS   | South Sudan          | afrinic  | 22     |  75.9% |  57.7% |  +18.2pp
+    TJ   | Tajikistan           | ripencc  | 45     |  85.0% |  68.7% |  +16.3pp
+    LR   | Liberia              | afrinic  | 16     |  60.0% |  44.6% |  +15.4pp
+    LY   | Libya                | afrinic  | 27     |  79.7% |  65.4% |  +14.3pp
+    TD   | Chad                 | afrinic  | 18     |  65.1% |  54.5% |  +10.6pp
+    RW   | Rwanda               | afrinic  | 29     |  64.4% |  55.6% |   +8.8pp
+    AU   | Australia            | apnic    | 3006   |  57.9% |  49.5% |   +8.4pp
     Decliners:
-    GT   | Guatemala            | lacnic   | 75     |  53.2% |  82.2% |  -29.0pp
-    BQ   | Bonaire, Sint Eustat | lacnic   | 5      |  80.4% |  97.2% |  -16.8pp
-    BD   | Bangladesh           | apnic    | 2041   |  85.1% |  93.5% |   -8.4pp
+    GT   | Guatemala            | lacnic   | 80     |  53.2% |  81.7% |  -28.5pp
+    BD   | Bangladesh           | apnic    | 2046   |  85.4% |  93.1% |   -7.7pp
+    DK   | Denmark              | ripencc  | 470    |  53.5% |  61.0% |   -7.5pp
+    BQ   | Bonaire, Sint Eustat | lacnic   | 6      |  80.4% |  87.5% |   -7.1pp
     ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |  83.3% |   -7.1pp
-    DK   | Denmark              | ripencc  | 426    |  54.3% |  60.6% |   -6.3pp
-    SD   | Sudan                | afrinic  | 10     |  36.1% |  42.1% |   -6.0pp
-    MU   | Mauritius            | afrinic  | 193    |  76.7% |  81.4% |   -4.7pp
-    VE   | Venezuela            | lacnic   | 261    |  90.5% |  95.1% |   -4.6pp
-    VN   | Vietnam              | apnic    | 1040   |  82.8% |  87.1% |   -4.3pp
-    VC   | Saint Vincent and th | arin     | 5      |  38.2% |  42.0% |   -3.8pp
-    DJ   | Djibouti             | afrinic  | 4      |  93.8% |  97.3% |   -3.5pp
-    AZ   | Azerbaijan           | ripencc  | 121    |  84.2% |  87.7% |   -3.5pp
-    PR   | Puerto Rico          | arin     | 120    |  26.7% |  30.1% |   -3.4pp
-    TG   | Togo                 | afrinic  | 7      |  59.2% |  62.3% |   -3.1pp
-    GN   | Guinea               | afrinic  | 15     |  20.2% |  22.9% |   -2.7pp
+    SD   | Sudan                | afrinic  | 12     |  33.5% |  39.7% |   -6.2pp
+    MK   | North Macedonia      | ripencc  | 68     |  41.6% |  46.8% |   -5.2pp
+    VN   | Vietnam              | apnic    | 1044   |  83.2% |  87.8% |   -4.6pp
+    DJ   | Djibouti             | afrinic  | 4      |  93.8% |  97.4% |   -3.6pp
+    GN   | Guinea               | afrinic  | 17     |  20.2% |  23.7% |   -3.5pp
+    AZ   | Azerbaijan           | ripencc  | 125    |  84.2% |  87.4% |   -3.2pp
+    TG   | Togo                 | afrinic  | 11     |  59.8% |  62.3% |   -2.5pp
+    UG   | Uganda               | afrinic  | 65     |  48.5% |  51.0% |   -2.5pp
+    LK   | Sri Lanka            | apnic    | 33     |  93.2% |  95.5% |   -2.3pp
+    AE   | United Arab Emirates | ripencc  | 228    |  82.0% |  84.2% |   -2.2pp
 
     ====================================================================================================
      BIGGEST MOVERS — 6mo WINDOW (IPv4, % Valid, ROA coverage)
@@ -99,37 +99,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 6mo     | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |   5.4% |  +70.8pp
-    TG   | Togo                 | afrinic  | 7      |  59.2% |  10.3% |  +48.9pp
-    TJ   | Tajikistan           | ripencc  | 44     |  84.4% |  37.1% |  +47.3pp
-    BS   | Bahamas              | arin     | 13     |  73.1% |  26.6% |  +46.5pp
-    VG   | Virgin Islands, Brit | ripencc  | 27     |  81.0% |  42.5% |  +38.5pp
-    TT   | Trinidad and Tobago  | lacnic   | 16     |  91.7% |  53.5% |  +38.2pp
+    TG   | Togo                 | afrinic  | 11     |  59.8% |  10.3% |  +49.5pp
+    TJ   | Tajikistan           | ripencc  | 45     |  85.0% |  36.4% |  +48.6pp
+    BS   | Bahamas              | arin     | 14     |  73.7% |  26.6% |  +47.1pp
+    VG   | Virgin Islands, Brit | ripencc  | 52     |  81.7% |  42.5% |  +39.2pp
+    TT   | Trinidad and Tobago  | lacnic   | 17     |  91.7% |  54.0% |  +37.7pp
     KI   | Kiribati             | apnic    | 6      | 100.0% |  63.2% |  +36.8pp
-    JE   | Jersey               | ripencc  | 7      |  92.2% |  55.6% |  +36.6pp
-    MX   | Mexico               | lacnic   | 640    |  75.7% |  44.3% |  +31.4pp
-    MG   | Madagascar           | afrinic  | 7      |  73.3% |  42.2% |  +31.1pp
-    SL   | Sierra Leone         | afrinic  | 20     |  85.1% |  55.2% |  +29.9pp
-    SS   | South Sudan          | afrinic  | 17     |  73.8% |  47.4% |  +26.4pp
-    TL   | Timor-Leste          | apnic    | 18     |  96.3% |  70.1% |  +26.2pp
-    SO   | Somalia              | afrinic  | 22     |  84.5% |  60.1% |  +24.4pp
-    AS   | American Samoa       | apnic    | 0      |  42.5% |  19.7% |  +22.8pp
+    MX   | Mexico               | lacnic   | 693    |  76.1% |  44.6% |  +31.5pp
+    MG   | Madagascar           | afrinic  | 7      |  73.4% |  42.6% |  +30.8pp
+    SL   | Sierra Leone         | afrinic  | 22     |  85.3% |  55.1% |  +30.2pp
+    JE   | Jersey               | ripencc  | 13     |  92.2% |  62.3% |  +29.9pp
+    SS   | South Sudan          | afrinic  | 22     |  75.9% |  47.9% |  +28.0pp
+    TL   | Timor-Leste          | apnic    | 20     |  96.3% |  70.1% |  +26.2pp
+    AS   | American Samoa       | apnic    | 2      |  42.5% |  19.7% |  +22.8pp
+    SK   | Slovakia             | ripencc  | 225    |  65.3% |  42.7% |  +22.6pp
+    GG   | Guernsey             | ripencc  | 12     |  71.8% |  50.0% |  +21.8pp
     Decliners:
-    GT   | Guatemala            | lacnic   | 75     |  53.2% |  82.8% |  -29.6pp
-    BD   | Bangladesh           | apnic    | 2041   |  85.1% |  94.2% |   -9.1pp
-    MK   | North Macedonia      | ripencc  | 69     |  43.2% |  51.4% |   -8.2pp
-    KY   | Cayman Islands       | arin     | 15     |  47.3% |  55.2% |   -7.9pp
-    DK   | Denmark              | ripencc  | 426    |  54.3% |  61.0% |   -6.7pp
-    SC   | Seychelles           | ripencc  | 85     |  81.8% |  88.1% |   -6.3pp
-    MU   | Mauritius            | afrinic  | 193    |  76.7% |  82.6% |   -5.9pp
-    SD   | Sudan                | afrinic  | 10     |  36.1% |  41.4% |   -5.3pp
-    CV   | Cabo Verde           | afrinic  | 7      |  35.4% |  40.6% |   -5.2pp
-    KM   | Comoros              | afrinic  | 3      |  74.3% |  79.3% |   -5.0pp
-    VE   | Venezuela            | lacnic   | 261    |  90.5% |  95.1% |   -4.6pp
-    UZ   | Uzbekistan           | ripencc  | 129    |  73.9% |  77.8% |   -3.9pp
-    VN   | Vietnam              | apnic    | 1040   |  82.8% |  86.6% |   -3.8pp
+    GT   | Guatemala            | lacnic   | 80     |  53.2% |  82.8% |  -29.6pp
+    YT   | Mayotte              | afrinic  | 1      |  65.0% |  77.4% |  -12.4pp
+    MK   | North Macedonia      | ripencc  | 68     |  41.6% |  50.6% |   -9.0pp
+    BD   | Bangladesh           | apnic    | 2046   |  85.4% |  94.1% |   -8.7pp
+    SC   | Seychelles           | ripencc  | 90     |  80.2% |  88.9% |   -8.7pp
+    SD   | Sudan                | afrinic  | 12     |  33.5% |  41.8% |   -8.3pp
+    KY   | Cayman Islands       | arin     | 18     |  47.3% |  55.2% |   -7.9pp
+    ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |  83.8% |   -7.6pp
+    DK   | Denmark              | ripencc  | 470    |  53.5% |  60.7% |   -7.2pp
+    MU   | Mauritius            | afrinic  | 41     |  76.7% |  81.5% |   -4.8pp
+    CV   | Cabo Verde           | afrinic  | 8      |  36.4% |  40.6% |   -4.2pp
+    VE   | Venezuela            | lacnic   | 269    |  90.2% |  94.4% |   -4.2pp
+    UZ   | Uzbekistan           | ripencc  | 133    |  74.1% |  77.8% |   -3.7pp
+    AE   | United Arab Emirates | ripencc  | 228    |  82.0% |  85.7% |   -3.7pp
     DJ   | Djibouti             | afrinic  | 4      |  93.8% |  97.2% |   -3.4pp
-    BQ   | Bonaire, Sint Eustat | lacnic   | 5      |  80.4% |  83.8% |   -3.4pp
 
     ====================================================================================================
      BIGGEST MOVERS — 12mo WINDOW (IPv4, % Valid, ROA coverage)
@@ -137,37 +137,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 12mo    | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    DJ   | Djibouti             | afrinic  | 4      |  93.8% |   2.9% |  +90.9pp
-    CN   | China                | apnic    | 6468   |  87.9% |   3.9% |  +84.0pp
-    ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |   3.1% |  +73.1pp
-    BJ   | Benin                | afrinic  | 16     |  73.0% |   5.7% |  +67.3pp
-    SO   | Somalia              | afrinic  | 22     |  84.5% |  21.8% |  +62.7pp
-    TJ   | Tajikistan           | ripencc  | 44     |  84.4% |  35.6% |  +48.8pp
-    BS   | Bahamas              | arin     | 13     |  73.1% |  26.4% |  +46.7pp
-    KI   | Kiribati             | apnic    | 6      | 100.0% |  53.3% |  +46.7pp
-    TT   | Trinidad and Tobago  | lacnic   | 16     |  91.7% |  51.4% |  +40.3pp
-    JE   | Jersey               | ripencc  | 7      |  92.2% |  52.0% |  +40.2pp
-    VG   | Virgin Islands, Brit | ripencc  | 27     |  81.0% |  46.0% |  +35.0pp
-    MX   | Mexico               | lacnic   | 640    |  75.7% |  41.9% |  +33.8pp
-    SL   | Sierra Leone         | afrinic  | 20     |  85.1% |  52.0% |  +33.1pp
-    ES   | Spain                | ripencc  | 1133   |  86.2% |  55.7% |  +30.5pp
-    MT   | Malta                | ripencc  | 38     |  56.2% |  27.1% |  +29.1pp
+    DJ   | Djibouti             | afrinic  | 4      |  93.8% |   3.8% |  +90.0pp
+    CN   | China                | apnic    | 6494   |  88.0% |   4.1% |  +83.9pp
+    ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |   3.0% |  +73.2pp
+    BJ   | Benin                | afrinic  | 18     |  73.0% |   5.2% |  +67.8pp
+    SO   | Somalia              | afrinic  | 22     |  84.5% |  22.0% |  +62.5pp
+    CM   | Cameroon             | afrinic  | 31     |  94.4% |  35.2% |  +59.2pp
+    BS   | Bahamas              | arin     | 14     |  73.7% |  24.0% |  +49.7pp
+    TJ   | Tajikistan           | ripencc  | 45     |  85.0% |  35.6% |  +49.4pp
+    TT   | Trinidad and Tobago  | lacnic   | 17     |  91.7% |  52.5% |  +39.2pp
+    KI   | Kiribati             | apnic    | 6      | 100.0% |  61.5% |  +38.5pp
+    MX   | Mexico               | lacnic   | 693    |  76.1% |  41.9% |  +34.2pp
+    SL   | Sierra Leone         | afrinic  | 22     |  85.3% |  52.1% |  +33.2pp
+    VG   | Virgin Islands, Brit | ripencc  | 52     |  81.7% |  48.7% |  +33.0pp
+    JE   | Jersey               | ripencc  | 13     |  92.2% |  59.5% |  +32.7pp
+    SS   | South Sudan          | afrinic  | 22     |  75.9% |  44.4% |  +31.5pp
     Decliners:
-    CV   | Cabo Verde           | afrinic  | 7      |  35.4% |  85.5% |  -50.1pp
-    GT   | Guatemala            | lacnic   | 75     |  53.2% |  90.6% |  -37.4pp
-    ME   | Montenegro           | ripencc  | 31     |  48.8% |  84.0% |  -35.2pp
-    KY   | Cayman Islands       | arin     | 15     |  47.3% |  57.4% |  -10.1pp
-    AO   | Angola               | afrinic  | 56     |  49.3% |  59.2% |   -9.9pp
-    MU   | Mauritius            | afrinic  | 193    |  76.7% |  86.2% |   -9.5pp
-    BF   | Burkina Faso         | afrinic  | 28     |  82.4% |  90.9% |   -8.5pp
-    PY   | Paraguay             | lacnic   | 114    |  75.2% |  83.5% |   -8.3pp
-    BA   | Bosnia and Herzegovi | ripencc  | 58     |  81.1% |  88.4% |   -7.3pp
-    GL   | Greenland            | ripencc  | 1      |  76.5% |  83.3% |   -6.8pp
-    KM   | Comoros              | afrinic  | 3      |  74.3% |  80.8% |   -6.5pp
-    AE   | United Arab Emirates | ripencc  | 195    |  82.0% |  88.1% |   -6.1pp
-    VN   | Vietnam              | apnic    | 1040   |  82.8% |  88.7% |   -5.9pp
-    BD   | Bangladesh           | apnic    | 2041   |  85.1% |  90.9% |   -5.8pp
-    DK   | Denmark              | ripencc  | 426    |  54.3% |  59.9% |   -5.6pp
+    CV   | Cabo Verde           | afrinic  | 8      |  36.4% |  88.7% |  -52.3pp
+    GT   | Guatemala            | lacnic   | 80     |  53.2% |  90.6% |  -37.4pp
+    KY   | Cayman Islands       | arin     | 18     |  47.3% |  59.6% |  -12.3pp
+    DK   | Denmark              | ripencc  | 470    |  53.5% |  59.5% |   -6.0pp
+    KM   | Comoros              | afrinic  | 4      |  75.0% |  80.8% |   -5.8pp
+    BD   | Bangladesh           | apnic    | 2046   |  85.4% |  90.8% |   -5.4pp
+    VN   | Vietnam              | apnic    | 1044   |  83.2% |  88.6% |   -5.4pp
+    MP   | Northern Mariana Isl | apnic    | 2      |  93.2% |  98.1% |   -4.9pp
+    PY   | Paraguay             | lacnic   | 124    |  76.5% |  81.1% |   -4.6pp
+    AE   | United Arab Emirates | ripencc  | 228    |  82.0% |  85.7% |   -3.7pp
+    GL   | Greenland            | ripencc  | 1      |  76.5% |  80.0% |   -3.5pp
+    SD   | Sudan                | afrinic  | 12     |  33.5% |  36.8% |   -3.3pp
+    TG   | Togo                 | afrinic  | 11     |  59.8% |  62.9% |   -3.1pp
+    ML   | Mali                 | afrinic  | 8      |  83.3% |  86.3% |   -3.0pp
+    BQ   | Bonaire, Sint Eustat | lacnic   | 6      |  80.4% |  83.3% |   -2.9pp
 
     ====================================================================================================
      BIGGEST MOVERS — 24mo WINDOW (IPv4, % Valid, ROA coverage)
@@ -175,37 +175,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 24mo    | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    CK   | Cook Islands         | apnic    | 1      | 100.0% |   5.3% |  +94.7pp
-    DJ   | Djibouti             | afrinic  | 4      |  93.8% |   1.0% |  +92.8pp
-    EG   | Egypt                | afrinic  | 86     |  95.7% |   7.4% |  +88.3pp
-    CN   | China                | apnic    | 6468   |  87.9% |   3.1% |  +84.8pp
-    IS   | Iceland              | ripencc  | 84     |  82.7% |   1.7% |  +81.0pp
-    CM   | Cameroon             | afrinic  | 26     |  94.5% |  13.9% |  +80.6pp
+    CK   | Cook Islands         | apnic    | 2      | 100.0% |   0.0% | +100.0pp
+    DJ   | Djibouti             | afrinic  | 4      |  93.8% |   3.0% |  +90.8pp
+    EG   | Egypt                | afrinic  | 88     |  95.7% |   7.5% |  +88.2pp
+    CN   | China                | apnic    | 6494   |  88.0% |   3.0% |  +85.0pp
+    CM   | Cameroon             | afrinic  | 31     |  94.4% |  13.5% |  +80.9pp
     ST   | Sao Tome and Princip | afrinic  | 2      |  76.2% |   0.0% |  +76.2pp
-    CI   | Côte d'Ivoire        | afrinic  | 22     |  95.1% |  21.3% |  +73.8pp
+    IS   | Iceland              | ripencc  | 86     |  75.8% |   1.7% |  +74.1pp
+    CI   | Côte d'Ivoire        | afrinic  | 27     |  95.0% |  22.9% |  +72.1pp
     SO   | Somalia              | afrinic  | 22     |  84.5% |  13.0% |  +71.5pp
-    JE   | Jersey               | ripencc  | 7      |  92.2% |  24.7% |  +67.5pp
-    BJ   | Benin                | afrinic  | 16     |  73.0% |   6.1% |  +66.9pp
-    ZA   | South Africa         | afrinic  | 724    |  73.2% |  10.9% |  +62.3pp
-    TJ   | Tajikistan           | ripencc  | 44     |  84.4% |  23.4% |  +61.0pp
-    ML   | Mali                 | afrinic  | 7      |  83.4% |  24.6% |  +58.8pp
-    HT   | Haiti                | lacnic   | 11     |  58.4% |   2.3% |  +56.1pp
+    BJ   | Benin                | afrinic  | 18     |  73.0% |   3.4% |  +69.6pp
+    ZA   | South Africa         | afrinic  | 794    |  73.9% |  11.4% |  +62.5pp
+    TJ   | Tajikistan           | ripencc  | 45     |  85.0% |  25.4% |  +59.6pp
+    ML   | Mali                 | afrinic  | 8      |  83.3% |  25.1% |  +58.2pp
+    HT   | Haiti                | lacnic   | 11     |  58.4% |   1.6% |  +56.8pp
+    JE   | Jersey               | ripencc  | 13     |  92.2% |  36.4% |  +55.8pp
     Decliners:
-    CV   | Cabo Verde           | afrinic  | 7      |  35.4% |  83.0% |  -47.6pp
-    GT   | Guatemala            | lacnic   | 75     |  53.2% |  83.3% |  -30.1pp
-    SD   | Sudan                | afrinic  | 10     |  36.1% |  54.0% |  -17.9pp
-    KM   | Comoros              | afrinic  | 3      |  74.3% |  90.5% |  -16.2pp
-    PE   | Peru                 | lacnic   | 225    |  36.1% |  49.3% |  -13.2pp
-    IE   | Ireland              | ripencc  | 232    |  64.5% |  75.7% |  -11.2pp
-    PY   | Paraguay             | lacnic   | 114    |  75.2% |  84.8% |   -9.6pp
-    AO   | Angola               | afrinic  | 56     |  49.3% |  57.6% |   -8.3pp
-    VN   | Vietnam              | apnic    | 1040   |  82.8% |  91.1% |   -8.3pp
-    ZM   | Zambia               | afrinic  | 19     |  46.9% |  53.3% |   -6.4pp
-    BD   | Bangladesh           | apnic    | 2041   |  85.1% |  91.4% |   -6.3pp
-    ME   | Montenegro           | ripencc  | 31     |  48.8% |  54.5% |   -5.7pp
-    VU   | Vanuatu              | apnic    | 11     |  91.7% |  97.2% |   -5.5pp
-    CG   | Congo                | afrinic  | 14     |  16.2% |  21.7% |   -5.5pp
-    LK   | Sri Lanka            | apnic    | 31     |  93.4% |  98.3% |   -4.9pp
+    CV   | Cabo Verde           | afrinic  | 8      |  36.4% |  80.4% |  -44.0pp
+    GT   | Guatemala            | lacnic   | 80     |  53.2% |  84.9% |  -31.7pp
+    SD   | Sudan                | afrinic  | 12     |  33.5% |  57.0% |  -23.5pp
+    KM   | Comoros              | afrinic  | 4      |  75.0% |  90.5% |  -15.5pp
+    PE   | Peru                 | lacnic   | 236    |  35.8% |  49.2% |  -13.4pp
+    IE   | Ireland              | ripencc  | 292    |  64.5% |  76.1% |  -11.6pp
+    AO   | Angola               | afrinic  | 78     |  49.1% |  58.9% |   -9.8pp
+    VN   | Vietnam              | apnic    | 1044   |  83.2% |  91.0% |   -7.8pp
+    CG   | Congo                | afrinic  | 15     |  16.2% |  23.7% |   -7.5pp
+    PY   | Paraguay             | lacnic   | 124    |  76.5% |  83.9% |   -7.4pp
+    BD   | Bangladesh           | apnic    | 2046   |  85.4% |  91.6% |   -6.2pp
+    AE   | United Arab Emirates | ripencc  | 228    |  82.0% |  88.0% |   -6.0pp
+    ME   | Montenegro           | ripencc  | 30     |  48.8% |  53.8% |   -5.0pp
+    LK   | Sri Lanka            | apnic    | 33     |  93.2% |  98.0% |   -4.8pp
+    GL   | Greenland            | ripencc  | 1      |  76.5% |  80.6% |   -4.1pp
 
     ====================================================================================================
      BIGGEST MOVERS — 3mo WINDOW (IPv6, % Valid, ROA coverage)
@@ -213,37 +213,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 3mo     | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    BS   | Bahamas              | arin     | 13     | 100.0% |   4.9% |  +95.1pp
-    ZW   | Zimbabwe             | afrinic  | 23     |  57.1% |  12.8% |  +44.3pp
-    CL   | Chile                | lacnic   | 385    |  93.2% |  64.4% |  +28.8pp
-    TJ   | Tajikistan           | ripencc  | 44     |  81.8% |  60.7% |  +21.1pp
-    ZA   | South Africa         | afrinic  | 724    |  53.9% |  34.1% |  +19.8pp
-    ID   | Indonesia            | apnic    | 4175   |  75.4% |  57.3% |  +18.1pp
-    MX   | Mexico               | lacnic   | 640    |  81.2% |  63.4% |  +17.8pp
-    RO   | Romania              | ripencc  | 1057   |  78.2% |  64.0% |  +14.2pp
-    PH   | Philippines          | apnic    | 666    |  85.4% |  73.2% |  +12.2pp
-    KH   | Cambodia             | apnic    | 137    |  95.5% |  84.8% |  +10.7pp
-    AM   | Armenia              | ripencc  | 153    |  94.6% |  84.1% |  +10.5pp
-    VE   | Venezuela            | lacnic   | 261    |  96.5% |  86.1% |  +10.4pp
-    SD   | Sudan                | afrinic  | 10     |  80.0% |  71.4% |   +8.6pp
-    MM   | Myanmar              | apnic    | 175    |  99.0% |  90.6% |   +8.4pp
-    VI   | Virgin Islands, U.S. | arin     | 11     |  73.7% |  65.4% |   +8.3pp
+    BS   | Bahamas              | arin     | 14     | 100.0% |   5.2% |  +94.8pp
+    CL   | Chile                | lacnic   | 411    |  93.1% |  64.7% |  +28.4pp
+    ID   | Indonesia            | apnic    | 4192   |  76.3% |  57.3% |  +19.0pp
+    ZA   | South Africa         | afrinic  | 794    |  54.0% |  35.3% |  +18.7pp
+    RO   | Romania              | ripencc  | 1086   |  80.2% |  63.6% |  +16.6pp
+    KH   | Cambodia             | apnic    | 139    |  95.5% |  84.8% |  +10.7pp
+    VE   | Venezuela            | lacnic   | 269    |  96.5% |  86.2% |  +10.3pp
+    OM   | Oman                 | ripencc  | 24     |  58.7% |  51.1% |   +7.6pp
+    AO   | Angola               | afrinic  | 78     |  89.2% |  83.3% |   +5.9pp
+    LK   | Sri Lanka            | apnic    | 33     |  97.0% |  91.2% |   +5.8pp
+    AM   | Armenia              | ripencc  | 160    |  93.6% |  88.0% |   +5.6pp
+    BD   | Bangladesh           | apnic    | 2046   |  91.1% |  86.0% |   +5.1pp
+    CZ   | Czechia              | ripencc  | 723    |  81.0% |  76.2% |   +4.8pp
+    DZ   | Algeria              | afrinic  | 14     |  15.4% |  11.1% |   +4.3pp
+    NP   | Nepal                | apnic    | 213    |  96.5% |  92.3% |   +4.2pp
     Decliners:
-    TK   | Tokelau              | ripencc  | 2      |   7.7% |  33.3% |  -25.6pp
-    ME   | Montenegro           | ripencc  | 31     |  53.8% |  77.8% |  -24.0pp
-    LA   | Laos                 | apnic    | 38     |  77.3% |  94.4% |  -17.1pp
-    HR   | Croatia              | ripencc  | 179    |  67.2% |  83.3% |  -16.1pp
-    IL   | Israel               | ripencc  | 387    |  67.6% |  75.4% |   -7.8pp
-    CM   | Cameroon             | afrinic  | 26     |  88.9% |  95.5% |   -6.6pp
-    GE   | Georgia              | ripencc  | 162    |  83.3% |  89.7% |   -6.4pp
-    HK   | Hong Kong            | apnic    | 1339   |  45.0% |  50.0% |   -5.0pp
-    AL   | Albania              | ripencc  | 130    |  66.2% |  71.2% |   -5.0pp
-    PT   | Portugal             | ripencc  | 151    |  89.1% |  93.9% |   -4.8pp
-    MA   | Morocco              | afrinic  | 33     |  39.2% |  43.5% |   -4.3pp
-    SC   | Seychelles           | ripencc  | 85     |  80.9% |  85.1% |   -4.2pp
-    SN   | Senegal              | afrinic  | 19     |  90.5% |  94.7% |   -4.2pp
-    HN   | Honduras             | lacnic   | 102    |  91.1% |  95.0% |   -3.9pp
-    MC   | Monaco               | ripencc  | 4      |  87.5% |  91.3% |   -3.8pp
+    ME   | Montenegro           | ripencc  | 30     |  53.8% |  77.8% |  -24.0pp
+    LA   | Laos                 | apnic    | 43     |  77.3% |  94.4% |  -17.1pp
+    IL   | Israel               | ripencc  | 389    |  67.1% |  74.4% |   -7.3pp
+    GE   | Georgia              | ripencc  | 180    |  82.0% |  89.1% |   -7.1pp
+    CM   | Cameroon             | afrinic  | 31     |  89.3% |  95.8% |   -6.5pp
+    SO   | Somalia              | afrinic  | 22     |  79.3% |  85.2% |   -5.9pp
+    PT   | Portugal             | ripencc  | 166    |  88.2% |  94.0% |   -5.8pp
+    HK   | Hong Kong            | apnic    | 1409   |  44.9% |  50.2% |   -5.3pp
+    MA   | Morocco              | afrinic  | 33     |  39.2% |  44.4% |   -5.2pp
+    TJ   | Tajikistan           | ripencc  | 45     |  80.6% |  85.2% |   -4.6pp
+    UG   | Uganda               | afrinic  | 65     |  85.7% |  89.8% |   -4.1pp
+    PY   | Paraguay             | lacnic   | 124    |  52.9% |  56.9% |   -4.0pp
+    MC   | Monaco               | ripencc  | 5      |  87.5% |  91.3% |   -3.8pp
+    AL   | Albania              | ripencc  | 134    |  67.3% |  71.1% |   -3.8pp
+    SA   | Saudi Arabia         | ripencc  | 203    |  82.7% |  86.4% |   -3.7pp
 
     ====================================================================================================
      BIGGEST MOVERS — 6mo WINDOW (IPv6, % Valid, ROA coverage)
@@ -251,37 +251,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 6mo     | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    BS   | Bahamas              | arin     | 13     | 100.0% |   6.2% |  +93.8pp
-    RO   | Romania              | ripencc  | 1057   |  78.2% |  25.1% |  +53.1pp
-    ZW   | Zimbabwe             | afrinic  | 23     |  57.1% |  10.3% |  +46.8pp
-    TJ   | Tajikistan           | ripencc  | 44     |  81.8% |  47.8% |  +34.0pp
-    TH   | Thailand             | apnic    | 615    |  91.8% |  59.0% |  +32.8pp
-    MD   | Moldova              | ripencc  | 202    |  98.9% |  69.8% |  +29.1pp
-    CL   | Chile                | lacnic   | 385    |  93.2% |  64.4% |  +28.8pp
-    ZA   | South Africa         | afrinic  | 724    |  53.9% |  29.7% |  +24.2pp
-    MX   | Mexico               | lacnic   | 640    |  81.2% |  59.2% |  +22.0pp
-    VI   | Virgin Islands, U.S. | arin     | 11     |  73.7% |  52.4% |  +21.3pp
-    ID   | Indonesia            | apnic    | 4175   |  75.4% |  55.5% |  +19.9pp
+    BS   | Bahamas              | arin     | 14     | 100.0% |   6.5% |  +93.5pp
+    RO   | Romania              | ripencc  | 1086   |  80.2% |  25.8% |  +54.4pp
+    ZW   | Zimbabwe             | afrinic  | 31     |  57.1% |   9.4% |  +47.7pp
+    TH   | Thailand             | apnic    | 624    |  91.9% |  58.8% |  +33.1pp
+    TJ   | Tajikistan           | ripencc  | 45     |  80.6% |  47.8% |  +32.8pp
+    CL   | Chile                | lacnic   | 411    |  93.1% |  64.5% |  +28.6pp
+    ZA   | South Africa         | afrinic  | 794    |  54.0% |  30.1% |  +23.9pp
+    MX   | Mexico               | lacnic   | 693    |  80.9% |  59.3% |  +21.6pp
+    ID   | Indonesia            | apnic    | 4192   |  76.3% |  55.5% |  +20.8pp
     MA   | Morocco              | afrinic  | 33     |  39.2% |  21.6% |  +17.6pp
-    SD   | Sudan                | afrinic  | 10     |  80.0% |  63.6% |  +16.4pp
-    KH   | Cambodia             | apnic    | 137    |  95.5% |  82.2% |  +13.3pp
-    AZ   | Azerbaijan           | ripencc  | 121    |  87.1% |  73.8% |  +13.3pp
+    LK   | Sri Lanka            | apnic    | 33     |  97.0% |  81.4% |  +15.6pp
+    SD   | Sudan                | afrinic  | 12     |  79.2% |  63.6% |  +15.6pp
+    AZ   | Azerbaijan           | ripencc  | 125    |  89.3% |  73.8% |  +15.5pp
+    KH   | Cambodia             | apnic    | 139    |  95.5% |  81.8% |  +13.7pp
+    AO   | Angola               | afrinic  | 78     |  89.2% |  77.1% |  +12.1pp
     Decliners:
-    ME   | Montenegro           | ripencc  | 31     |  53.8% |  85.2% |  -31.4pp
-    AL   | Albania              | ripencc  | 130    |  66.2% |  96.5% |  -30.3pp
-    TK   | Tokelau              | ripencc  | 2      |   7.7% |  33.3% |  -25.6pp
-    HR   | Croatia              | ripencc  | 179    |  67.2% |  82.7% |  -15.5pp
-    PR   | Puerto Rico          | arin     | 120    |  32.1% |  47.1% |  -15.0pp
-    LA   | Laos                 | apnic    | 38     |  77.3% |  91.4% |  -14.1pp
-    FJ   | Fiji                 | apnic    | 18     |  87.0% | 100.0% |  -13.0pp
-    MO   | Macao                | apnic    | 13     |  67.0% |  75.0% |   -8.0pp
-    GE   | Georgia              | ripencc  | 162    |  83.3% |  91.2% |   -7.9pp
-    SA   | Saudi Arabia         | ripencc  | 197    |  82.9% |  89.2% |   -6.3pp
-    ES   | Spain                | ripencc  | 1133   |  79.7% |  85.9% |   -6.2pp
-    SC   | Seychelles           | ripencc  | 85     |  80.9% |  86.6% |   -5.7pp
-    BB   | Barbados             | arin     | 9      |  13.6% |  18.2% |   -4.6pp
-    PY   | Paraguay             | lacnic   | 114    |  53.6% |  58.2% |   -4.6pp
-    HN   | Honduras             | lacnic   | 102    |  91.1% |  95.6% |   -4.5pp
+    ME   | Montenegro           | ripencc  | 30     |  53.8% |  85.2% |  -31.4pp
+    AL   | Albania              | ripencc  | 134    |  67.3% |  96.6% |  -29.3pp
+    TK   | Tokelau              | ripencc  | 3      |   7.7% |  33.3% |  -25.6pp
+    PR   | Puerto Rico          | arin     | 124    |  32.1% |  46.7% |  -14.6pp
+    LA   | Laos                 | apnic    | 43     |  77.3% |  91.4% |  -14.1pp
+    FJ   | Fiji                 | apnic    | 20     |  87.0% | 100.0% |  -13.0pp
+    GE   | Georgia              | ripencc  | 180    |  82.0% |  91.2% |   -9.2pp
+    MO   | Macao                | apnic    | 14     |  67.0% |  75.3% |   -8.3pp
+    ES   | Spain                | ripencc  | 1177   |  79.8% |  85.9% |   -6.1pp
+    PY   | Paraguay             | lacnic   | 124    |  52.9% |  58.8% |   -5.9pp
+    PT   | Portugal             | ripencc  | 166    |  88.2% |  93.5% |   -5.3pp
+    BB   | Barbados             | arin     | 10     |  13.6% |  18.2% |   -4.6pp
+    HN   | Honduras             | lacnic   | 116    |  91.5% |  95.7% |   -4.2pp
+    MP   | Northern Mariana Isl | apnic    | 2      |  15.0% |  19.0% |   -4.0pp
+    UZ   | Uzbekistan           | ripencc  | 133    |  85.5% |  89.1% |   -3.6pp
 
     ====================================================================================================
      BIGGEST MOVERS — 12mo WINDOW (IPv6, % Valid, ROA coverage)
@@ -289,37 +289,37 @@
     CC   | Country              | RIR      | ASNs   | Now     | 12mo    | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    CN   | China                | apnic    | 6468   |  97.0% |   2.2% |  +94.8pp
-    BS   | Bahamas              | arin     | 13     | 100.0% |   5.5% |  +94.5pp
-    SO   | Somalia              | afrinic  | 22     |  82.1% |  21.4% |  +60.7pp
-    SD   | Sudan                | afrinic  | 10     |  80.0% |  29.2% |  +50.8pp
-    ZW   | Zimbabwe             | afrinic  | 23     |  57.1% |  12.7% |  +44.4pp
-    JM   | Jamaica              | arin     | 19     |  68.2% |  37.1% |  +31.1pp
-    CL   | Chile                | lacnic   | 385    |  93.2% |  65.6% |  +27.6pp
-    MX   | Mexico               | lacnic   | 640    |  81.2% |  56.9% |  +24.3pp
+    BS   | Bahamas              | arin     | 14     | 100.0% |   4.9% |  +95.1pp
+    CN   | China                | apnic    | 6494   |  97.2% |   2.1% |  +95.1pp
+    SO   | Somalia              | afrinic  | 22     |  79.3% |  12.0% |  +67.3pp
+    SD   | Sudan                | afrinic  | 12     |  79.2% |  19.0% |  +60.2pp
+    JM   | Jamaica              | arin     | 16     |  68.2% |  33.3% |  +34.9pp
+    VI   | Virgin Islands, U.S. | arin     | 12     |  73.0% |  42.1% |  +30.9pp
+    CL   | Chile                | lacnic   | 411    |  93.1% |  64.4% |  +28.7pp
+    TJ   | Tajikistan           | ripencc  | 45     |  80.6% |  52.2% |  +28.4pp
+    BD   | Bangladesh           | apnic    | 2046   |  91.1% |  66.8% |  +24.3pp
+    MX   | Mexico               | lacnic   | 693    |  80.9% |  56.7% |  +24.2pp
     MA   | Morocco              | afrinic  | 33     |  39.2% |  15.1% |  +24.1pp
-    BD   | Bangladesh           | apnic    | 2041   |  87.8% |  66.6% |  +21.2pp
-    ID   | Indonesia            | apnic    | 4175   |  75.4% |  54.4% |  +21.0pp
-    PH   | Philippines          | apnic    | 666    |  85.4% |  64.4% |  +21.0pp
-    NI   | Nicaragua            | lacnic   | 29     |  98.7% |  83.0% |  +15.7pp
-    AZ   | Azerbaijan           | ripencc  | 121    |  87.1% |  71.9% |  +15.2pp
-    ZM   | Zambia               | afrinic  | 19     | 100.0% |  85.7% |  +14.3pp
+    ID   | Indonesia            | apnic    | 4192   |  76.3% |  54.5% |  +21.8pp
+    ZW   | Zimbabwe             | afrinic  | 31     |  57.1% |  36.8% |  +20.3pp
+    PH   | Philippines          | apnic    | 677    |  84.9% |  65.0% |  +19.9pp
+    ZM   | Zambia               | afrinic  | 24     | 100.0% |  83.3% |  +16.7pp
     Decliners:
-    AE   | United Arab Emirates | ripencc  | 195    |  51.0% |  91.0% |  -40.0pp
-    KE   | Kenya                | afrinic  | 200    |  33.5% |  73.2% |  -39.7pp
-    OM   | Oman                 | ripencc  | 24     |  58.9% |  91.5% |  -32.6pp
-    AL   | Albania              | ripencc  | 130    |  66.2% |  96.1% |  -29.9pp
-    MT   | Malta                | ripencc  | 38     |  44.8% |  74.4% |  -29.6pp
-    TK   | Tokelau              | ripencc  | 2      |   7.7% |  33.3% |  -25.6pp
-    BT   | Bhutan               | apnic    | 43     |  72.4% |  97.7% |  -25.3pp
-    ME   | Montenegro           | ripencc  | 31     |  53.8% |  76.5% |  -22.7pp
-    HR   | Croatia              | ripencc  | 179    |  67.2% |  85.6% |  -18.4pp
-    SA   | Saudi Arabia         | ripencc  | 197    |  82.9% |  97.3% |  -14.4pp
-    LA   | Laos                 | apnic    | 38     |  77.3% |  91.1% |  -13.8pp
-    FJ   | Fiji                 | apnic    | 18     |  87.0% | 100.0% |  -13.0pp
-    PS   | Palestine, State of  | ripencc  | 68     |  87.0% | 100.0% |  -13.0pp
-    PR   | Puerto Rico          | arin     | 120    |  32.1% |  45.0% |  -12.9pp
-    MC   | Monaco               | ripencc  | 4      |  87.5% | 100.0% |  -12.5pp
+    AE   | United Arab Emirates | ripencc  | 228    |  51.0% |  87.0% |  -36.0pp
+    AL   | Albania              | ripencc  | 134    |  67.3% |  98.1% |  -30.8pp
+    BT   | Bhutan               | apnic    | 43     |  71.4% |  97.6% |  -26.2pp
+    ME   | Montenegro           | ripencc  | 30     |  53.8% |  77.8% |  -24.0pp
+    SA   | Saudi Arabia         | ripencc  | 203    |  82.7% |  96.9% |  -14.2pp
+    PR   | Puerto Rico          | arin     | 124    |  32.1% |  45.9% |  -13.8pp
+    LA   | Laos                 | apnic    | 43     |  77.3% |  91.1% |  -13.8pp
+    FJ   | Fiji                 | apnic    | 20     |  87.0% | 100.0% |  -13.0pp
+    HK   | Hong Kong            | apnic    | 1409   |  44.9% |  57.6% |  -12.7pp
+    ES   | Spain                | ripencc  | 1177   |  79.8% |  91.8% |  -12.0pp
+    NG   | Nigeria              | afrinic  | 290    |  44.4% |  53.3% |   -8.9pp
+    UY   | Uruguay              | lacnic   | 45     |  45.9% |  54.8% |   -8.9pp
+    MO   | Macao                | apnic    | 14     |  67.0% |  75.6% |   -8.6pp
+    PS   | Palestine, State of  | ripencc  | 70     |  87.0% |  95.0% |   -8.0pp
+    LY   | Libya                | afrinic  | 27     |  90.4% |  98.2% |   -7.8pp
 
     ====================================================================================================
      BIGGEST MOVERS — 24mo WINDOW (IPv6, % Valid, ROA coverage)
@@ -327,51 +327,53 @@
     CC   | Country              | RIR      | ASNs   | Now     | 24mo    | Delta
     -------------------------------------------------------------------------------------
     Improvers:
-    SY   | Syria                | ripencc  | 17     | 100.0% |   0.0% | +100.0pp
-    ZM   | Zambia               | afrinic  | 19     | 100.0% |   0.0% | +100.0pp
-    BS   | Bahamas              | arin     | 13     | 100.0% |   0.4% |  +99.6pp
-    CN   | China                | apnic    | 6468   |  97.0% |   1.6% |  +95.4pp
-    LY   | Libya                | afrinic  | 22     |  90.4% |   0.0% |  +90.4pp
-    TJ   | Tajikistan           | ripencc  | 44     |  81.8% |   0.0% |  +81.8pp
-    SC   | Seychelles           | ripencc  | 85     |  80.9% |   0.0% |  +80.9pp
-    SD   | Sudan                | afrinic  | 10     |  80.0% |   0.0% |  +80.0pp
-    JP   | Japan                | apnic    | 969    |  84.1% |  15.1% |  +69.0pp
-    BM   | Bermuda              | arin     | 25     |  79.2% |  14.3% |  +64.9pp
-    JM   | Jamaica              | arin     | 19     |  68.2% |   4.0% |  +64.2pp
-    EG   | Egypt                | afrinic  | 86     |  99.3% |  36.2% |  +63.1pp
-    CI   | Côte d'Ivoire        | afrinic  | 22     |  80.9% |  25.0% |  +55.9pp
-    FJ   | Fiji                 | apnic    | 18     |  87.0% |  32.0% |  +55.0pp
-    GP   | Guadeloupe           | arin     | 10     |  91.7% |  40.0% |  +51.7pp
+    BS   | Bahamas              | arin     | 14     | 100.0% |   2.8% |  +97.2pp
+    CN   | China                | apnic    | 6494   |  97.2% |   1.6% |  +95.6pp
+    IS   | Iceland              | ripencc  | 86     |  91.4% |  17.7% |  +73.7pp
+    JP   | Japan                | apnic    | 986    |  84.0% |  18.1% |  +65.9pp
+    GH   | Ghana                | afrinic  | 117    |  91.2% |  33.3% |  +57.9pp
+    FJ   | Fiji                 | apnic    | 20     |  87.0% |  32.0% |  +55.0pp
+    VI   | Virgin Islands, U.S. | arin     | 12     |  73.0% |  20.0% |  +53.0pp
+    JM   | Jamaica              | arin     | 16     |  68.2% |  17.2% |  +51.0pp
+    SD   | Sudan                | afrinic  | 12     |  79.2% |  28.6% |  +50.6pp
+    MC   | Monaco               | ripencc  | 5      |  87.5% |  41.7% |  +45.8pp
+    SN   | Senegal              | afrinic  | 18     |  95.0% |  50.0% |  +45.0pp
+    UZ   | Uzbekistan           | ripencc  | 133    |  85.5% |  45.0% |  +40.5pp
+    SC   | Seychelles           | ripencc  | 90     |  80.3% |  40.4% |  +39.9pp
+    SO   | Somalia              | afrinic  | 22     |  79.3% |  42.9% |  +36.4pp
+    CL   | Chile                | lacnic   | 411    |  93.1% |  58.0% |  +35.1pp
     Decliners:
-    RW   | Rwanda               | afrinic  | 26     |  19.2% | 100.0% |  -80.8pp
-    DZ   | Algeria              | afrinic  | 14     |  15.0% |  85.7% |  -70.7pp
-    MU   | Mauritius            | afrinic  | 193    |   1.8% |  68.4% |  -66.6pp
-    MT   | Malta                | ripencc  | 38     |  44.8% | 100.0% |  -55.2pp
-    ME   | Montenegro           | ripencc  | 31     |  53.8% | 100.0% |  -46.2pp
-    ZW   | Zimbabwe             | afrinic  | 23     |  57.1% | 100.0% |  -42.9pp
-    MK   | North Macedonia      | ripencc  | 69     |  58.3% | 100.0% |  -41.7pp
-    KE   | Kenya                | afrinic  | 200    |  33.5% |  71.4% |  -37.9pp
-    TN   | Tunisia              | afrinic  | 24     |   0.2% |  33.3% |  -33.1pp
-    PY   | Paraguay             | lacnic   | 114    |  53.6% |  85.9% |  -32.3pp
-    UY   | Uruguay              | lacnic   | 39     |  45.9% |  75.4% |  -29.5pp
-    BT   | Bhutan               | apnic    | 43     |  72.4% | 100.0% |  -27.6pp
-    IM   | Isle of Man          | ripencc  | 17     |  72.7% | 100.0% |  -27.3pp
-    MO   | Macao                | apnic    | 13     |  67.0% |  93.3% |  -26.3pp
-    HK   | Hong Kong            | apnic    | 1339   |  45.0% |  70.9% |  -25.9pp
+    CD   | Congo, The Democrati | afrinic  | 52     |  27.7% |  85.2% |  -57.5pp
+    KE   | Kenya                | afrinic  | 269    |  33.0% |  84.0% |  -51.0pp
+    AE   | United Arab Emirates | ripencc  | 228    |  51.0% |  83.8% |  -32.8pp
+    AL   | Albania              | ripencc  | 134    |  67.3% |  97.5% |  -30.2pp
+    MA   | Morocco              | afrinic  | 33     |  39.2% |  69.2% |  -30.0pp
+    BT   | Bhutan               | apnic    | 43     |  71.4% | 100.0% |  -28.6pp
+    MO   | Macao                | apnic    | 14     |  67.0% |  93.9% |  -26.9pp
+    MZ   | Mozambique           | afrinic  | 34     |  47.8% |  72.7% |  -24.9pp
+    NG   | Nigeria              | afrinic  | 290    |  44.4% |  62.4% |  -18.0pp
+    PR   | Puerto Rico          | arin     | 124    |  32.1% |  50.0% |  -17.9pp
+    LA   | Laos                 | apnic    | 43     |  77.3% |  95.0% |  -17.7pp
+    IL   | Israel               | ripencc  | 389    |  67.1% |  83.6% |  -16.5pp
+    TZ   | Tanzania             | afrinic  | 130    |  33.6% |  48.9% |  -15.3pp
+    MU   | Mauritius            | afrinic  | 41     |   1.8% |  16.7% |  -14.9pp
+    SA   | Saudi Arabia         | ripencc  | 203    |  82.7% |  96.5% |  -13.8pp
 
     ====================================================================================================
      SPOTLIGHT: CHINA (CN)
     ====================================================================================================
-    ASNs: 6468  |  RIR: apnic
+    ASNs: 6494  |  RIR: apnic
     IPv4:
-      Now  : 87.9% of IPv4 route objects covered by a valid ROA
-      3mo  : 89.3% of IPv4 route objects covered by a valid ROA
-      6mo  : 84.2% of IPv4 route objects covered by a valid ROA
-      12mo : 3.9% of IPv4 route objects covered by a valid ROA
-      24mo : 3.1% of IPv4 route objects covered by a valid ROA
+      Now  : 88.0% of IPv4 route objects covered by a valid ROA
+      3mo  : 89.5% of IPv4 route objects covered by a valid ROA
+      6mo  : 86.6% of IPv4 route objects covered by a valid ROA
+      12mo : 4.1% of IPv4 route objects covered by a valid ROA
+      24mo : 3.0% of IPv4 route objects covered by a valid ROA
     IPv6:
-      Now  : 97.0% of IPv6 route objects covered by a valid ROA
-      3mo  : 97.5% of IPv6 route objects covered by a valid ROA
-      6mo  : 94.7% of IPv6 route objects covered by a valid ROA
-      12mo : 2.2% of IPv6 route objects covered by a valid ROA
+      Now  : 97.2% of IPv6 route objects covered by a valid ROA
+      3mo  : 97.6% of IPv6 route objects covered by a valid ROA
+      6mo  : 95.6% of IPv6 route objects covered by a valid ROA
+      12mo : 2.1% of IPv6 route objects covered by a valid ROA
       24mo : 1.6% of IPv6 route objects covered by a valid ROA
+
+Network names and tags: [bgp.tools](https://bgp.tools).

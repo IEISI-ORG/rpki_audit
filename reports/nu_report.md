@@ -3,24 +3,24 @@
     ====================================================================================================
      NATIONAL ROUTING SECURITY: NU (Niue)
     ====================================================================================================
-    Total Networks:      2
+    Total Networks:      1
     Total Cone Gravity:  0
     ------------------------------------------------------------
     SECURE (ACTIVE/PASSIVE):     0 ( 0.0%) -> Protects 0.0% of Traffic
-    VULNERABLE NETWORKS:         2 (100.0%) -> Exposes  0.0% of Traffic
+    VULNERABLE NETWORKS:         1 (100.0%) -> Exposes  0.0% of Traffic
 
     ====================================================================================================
      THE NU CORE (Top 20 Networks)
     ====================================================================================================
     ASN      | Verdict                        | IPv6 Verdict                   | Cone     | APNIC% | Name
     -------------------------------------------------------------------------------------------------------------------------------------
-    AS10025  | STUB: VULNERABLE               | -                              | 0        | -      | The IUSN Foundation
-    AS55885  | STUB: VULNERABLE               | -                              | 0        | -      | No. 1 Commercial Center
+    AS55885  | STUB: VULNERABLE               | -                              | 0        | 49%    | No. 1 Commercial Center
 
     ====================================================================================================
      TRANSIT SUPPLY CHAIN (Who provides to NU?)
     ====================================================================================================
     Rank | Upstream | Dependents | Global Status                  | Name
     ----------------------------------------------------------------------------------------------------
-    #1   | AS135409 | 1          | REGRESSED                      | Kacific Broadband Satellites Pte Ltd
-    #2   | AS38800  | 1          | STUB: VOLATILE                 | Digicel Samoa Ltd
+    #1   | AS38800  | 1          | STUB: VOLATILE                 | Digicel Samoa Ltd
+
+Network names and tags: [bgp.tools](https://bgp.tools).
